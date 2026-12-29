@@ -1,6 +1,6 @@
 # Absence of spin-singlet pair and local even-charge condensates in extended half-filled Hubbard models
 
-**Analytical proof record, 29 December 2026.** The zero-temperature main theorems A and B below are the scope of this release; corresponding machine-checked statements are listed in the repository's [README](../README.md) and [statement audit](../evidence/statements.txt). The Lean implementation may follow a different equivalent argument and is not a line-by-line transcription of this note. The original optional finite-temperature appendix is not included in this release. This is an extension of Fauseweh (2026); see [provenance](../PROVENANCE.md) for attribution and exact source revisions.
+Zero-temperature proof of Theorems 1 and 2. These results extend Fauseweh (2026); see [source attribution](../PROVENANCE.md) and [formal statements](../evidence/statements.txt).
 
 ## 1. Statement, physical scope and prior
 

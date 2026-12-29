@@ -1,53 +1,76 @@
-# Absence of superconducting off-diagonal long-range order in extended half-filled Hubbard models
+# Superconducting order in the extended half-filled Hubbard model: no-go theorems
 
-**Zero-temperature theorems and Lean 4 formalization** · 29 December 2026
+Xiangyu Ma · 29 December 2026
 
-This repository presents two related analytical works and their machine-checked main statements. The common model is a connected, bipartite lattice graph permitting arbitrary complex orbital hopping phases and spatially extended repulsive density interactions. No numerical calculation is needed for the theorems.
+## Abstract
 
-## The model
+We extend the zero-temperature exclusion of superconducting off-diagonal long-range order in the half-filled repulsive Hubbard model to a class of bipartite Hamiltonians with complex hopping amplitudes and finite-range density interactions. Spin-singlet pair condensation is excluded without a restriction on the internal pair distance. We also exclude condensation of local charged spin scalars, including charge-$4e$ and higher even-charge composites, and triplet pairs of fixed internal range. The results do not require a charge gap, magnetic order, or translation invariance. The main statements have been formalized in Lean 4.
 
-For a finite connected bipartite graph \(\Lambda\) with \(V\) vertices, consider the centered spin-independent Hamiltonian
+## Model
 
-\[
-H=\sum_{ij,\sigma}K_{ij}c^\dagger_{i\sigma}c_{j\sigma}
-+\frac12\sum_{ij}W_{ij}(n_i-1)(n_j-1).
-\]
+Let $\Lambda$ be a finite connected bipartite graph with $V$ sites. We consider
 
-We assume a sequence of graphs with uniformly bounded degree and volume tending to infinity; Hermitian hopping supported on opposite-sublattice edges, with uniform positive lower and finite upper bounds on its edge magnitudes but arbitrary complex phases; real symmetric density matrix \(W\) of fixed finite graph range, uniformly bounded absolute row sums, and \(W\succeq w_{\min}I\) for a fixed \(w_{\min}>0\). The state is any ground state of the full half-filled total-particle-number sector \(N=V\), without fixing magnetization. These conditions include the ordinary repulsive nearest-neighbor Hubbard model and selected extended-interaction and magnetic-flux variants.
+$$
+H=\sum_{i,j,\sigma}K_{ij}c_{i\sigma}^{\dagger}c_{j\sigma}
++\frac{1}{2}\sum_{i,j}W_{ij}(n_i-1)(n_j-1).
+$$
 
-## Results
+The assumptions are:
 
-| Theorem | Scope | Main Lean declaration |
-|---|---|---|
-| Singlet pair ODLRO exclusion | All spin-singlet two-electron pair modes, with **no restriction** on the internal distance | `Hubbard.GraphPair.Singlet.eigenvalue_limit` |
-| Pure local even-charge condensate exclusion | Any fixed positive integer \(p\) and fixed graph radius \(r\); spin-scalar pure \(2p\)-electron annihilation families, including charge-4e and higher even charge | `Hubbard.GraphPair.Reflect.Extended.pure_sup_limit` |
-| Dressed local even-charge scalar exclusion | Any fixed nonzero integer charge parameter and fixed graph radius; local spin-scalar operators, including neutral density/spin dressing | `Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_sup_limit` |
-| Local triplet pair ODLRO exclusion | All triplet components with fixed maximum internal graph distance, including equal-spin and nonunitary combinations | `Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_gram_limit`, `local_triplet_unit_gram_limit` |
+- The vertex degree is uniformly bounded. The spin-independent Hermitian hopping matrix $K$ connects only opposite sublattices; its nonzero edge amplitudes obey $0<t_{\min}\leq |K_{ij}|\leq t_{\max}<\infty$. Their complex phases are arbitrary.
+- The real symmetric matrix $W$ has uniformly bounded absolute row sums and fixed finite graph range, and $W\succeq w_{\min}I$ with $w_{\min}>0$.
+- $\psi$ is any normalized ground state in the total-particle-number sector $N=V$. No magnetization sector is fixed.
 
-The mathematical content is a subextensive maximum pair/charged-operator Gram occupation: its largest eigenvalue, or the corresponding supremum for normalized collective local modes, divided by \(V\), tends to zero. This is Yang-type ODLRO exclusion in the stated operator families. It is **not** an exclusion of arbitrary unrestricted nonlocal triplet or higher-order RDMs, not a charge-gap theorem, not a theorem about doped/same-sublattice-hopping models, and not a finite-temperature BKT or stiffness result.
+All bounds above are independent of $V$. The assumptions allow bond disorder, orbital magnetic flux, and strictly positive extended charge-interaction matrices. For example, on the square lattice with nearest-neighbor hopping and density repulsion $W_{ii}=U$, $W_{ij}=V_1$ on nearest-neighbor bonds, the positivity condition holds whenever $U>4V_1\geq0$.
 
-## Analytical proofs and relation to Lean
+## Main results
 
-- [Singlet pair and local composite condensates](proofs/singlet-and-composite.md).
-- [Dressed local scalars and fixed-internal-range triplet condensates](proofs/dressed-and-triplet.md).
-- [Formal statements and axiom audit](evidence/).
+**Theorem 1 (Spin-singlet pairs).** Define
 
-The Lean proof may follow a different equivalent route from the analytical exposition; in particular, the triplet development includes a direct four-electron witness construction. The formal declarations, with all assumptions, are the precise machine-checked statements. Both mathematical proof notes and formal code are provided to make independent checking possible.
+$$
+b_{ij}=\frac{1}{2}(c_{j\downarrow}c_{i\uparrow}-c_{j\uparrow}c_{i\downarrow}),
+\qquad D_{ij,kl}=\langle b_{ij}^{\dagger}b_{kl}\rangle_\psi.
+$$
 
-## Reproducibility
+Then
 
-Install Lean via elan (version pinned in `lean-toolchain`, Lean 4.37.1) and Python 3.10+. The Mathlib version and transitive dependencies are pinned in `lake-manifest.json`.
+$$
+\lim_{V\to\infty}\sup_\psi\frac{\lambda_{\max}(D)}{V}=0.
+$$
 
-```bash
+The indices range over all ordered pairs of sites; the bound is uniform over admissible graphs and couplings. In particular, extended singlet pair orbitals, including spatially modulated or chiral ones, cannot have macroscopic occupation.
+
+**Theorem 2 (Local even-charge condensates).** Fix a positive integer $p$ and a graph radius $r$, independently of $V$. For each site $i$, let $O_i$ be a spin-scalar pure $2p$-electron annihilation operator supported in the radius-$r$ ball about $i$, with $\|O_i\|\leq1$. Then
+
+$$
+\lim_{V\to\infty}\sup_{\psi,\{O_i\}}
+\frac{\lambda_{\max}\big(\langle O_i^{\dagger}O_j\rangle_\psi\big)}{V}=0.
+$$
+
+The same exclusion holds for local spin-scalar operators of any fixed nonzero even net charge, allowing creation operators and neutral dressing (Theorem 3), and for all spin-triplet pair components with a fixed maximum internal graph distance (Theorem 4). In particular, excluding conventional pair condensation need not be the end of the argument: local quartet and higher even-charge condensates are excluded as well.
+
+The latter results do not assert bounds on unrestricted nonlocal triplet or higher-particle density matrices. Same-sublattice hopping, doping and the positive-temperature stiffness problem are outside the present results.
+
+## Proofs
+
+The argument develops the spin-reflection and variational approach of [Fauseweh (2026)](https://arxiv.org/abs/2612.34872). Bipartiteness and the positivity of the charge-interaction matrix yield the reflection structure even for complex hopping. The corresponding low-energy charged trial states, local overlaps, and spin fluctuations are used to exclude macroscopic pair occupation. The local higher-charge and triplet results require additional operator-algebra and compactness arguments.
+
+- [Theorems 1–2: singlet pairs and composite condensates](proofs/singlet-and-composite.md)
+- [Theorems 3–4: dressed operators and triplet pairs](proofs/dressed-and-triplet.md)
+
+## Formal verification
+
+The source files under [`NoGo/`](NoGo/) use Lean 4.37.1 and a pinned Mathlib revision. The [formal statements](evidence/statements.txt) and [verification record](evidence/README.md) specify the precise hypotheses and corresponding declarations. The Lean proof is allowed to use an equivalent argument, rather than following the exposition line by line.
+
+To reproduce the verification:
+
+```sh
 lake exe cache get
-python3 verify.py
+python3 verify.py --snapshot
 ```
 
-The verification script builds the public `NoGo` entry, queries all 29 zero-temperature target declarations and their axioms, then replays all local compiled modules with `leanchecker`. The zero-temperature import closure contains 69 source modules plus the root entry; the finite-temperature working drafts and conditional declarations are intentionally excluded. The [evidence](evidence/) includes the original independent zero-temperature build reports from the pinned source; an additional independent combined-closure replay is in progress, and its results will be linked here.
+## References and attribution
 
-## Attribution and prior work
+B. Fauseweh, [*Absence of superconductivity in the half-filled Hubbard model*](https://arxiv.org/abs/2612.34872) (2026). The original formal source is available on [Zenodo](https://doi.org/10.5281/zenodo.25394137) under CC BY 4.0. That work excludes arbitrary-range pair ODLRO for the ordinary real-hopping, onsite-repulsion model. Here the focus is on extended charge interactions, complex hopping, and local higher-charge order.
 
-This work extends Benedikt Fauseweh, *Lean Proof for Absence of Superconductivity in the Half-Filled Hubbard Model* (2026), [arXiv:2612.34872](https://arxiv.org/abs/2612.34872), whose original formal source is [Zenodo 25394137](https://doi.org/10.5281/zenodo.25394137), licensed CC BY 4.0. We retain the source attribution, licence and adaptation descriptions in [PROVENANCE.md](PROVENANCE.md). The original real-hopping onsite-repulsion result is prior; the extended interaction, complex hopping, higher fixed-local-charge and local triplet results are the scope of this release. No claim of exhaustive literature priority is made.
-
-Maintained by Xiangyu Ma (@sylas12138). The proofs and formalization were developed with AI-assisted mathematical research and independent review.
-
+Source attribution, changes to the upstream formalization, and version information are in [PROVENANCE.md](PROVENANCE.md). The development used AI-assisted mathematical research and independent review.
