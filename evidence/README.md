@@ -20,7 +20,9 @@ The [independent verification record](expanded-linux.json) documents 136 source 
 
 ## Complete four-development release
 
-The weak-breaking theorem and the mean-density BKT limit are now included. The [final verification record](all-four-linux.json) covers 197 local modules and 63 public target declarations, including the actual finite-volume curve, the real Hubbard pressure variance lower bound, and the mean-density limit. The final scope was checked against the physical Hamiltonian, its Peierls phases, the thermodynamic and infrared limit order, and the conventional BKT criterion.
+The weak-breaking theorem and the mean-density BKT limit are now included. The [final verification record](all-four-linux.json) covers 197 local modules and 63 public target declarations, including the actual finite-volume curve, the real Hubbard pressure variance lower bound, and the mean-density limit. The actual combined `lake build NoGo` passed (7787 jobs), and all 63 final target queries passed with only the standard axioms. Source-identical baseline artifacts were reused while changed and normalized modules were built from source. The final scope was checked against the physical Hamiltonian, its Peierls phases, the thermodynamic and infrared limit order, and the conventional BKT criterion.
+
+The additional full-project `leanchecker` replay has not been completed. Its first attempt ended when the execution environment disconnected; a subsequent independently downloaded checkout passed the source hashes and restored the official toolchain/cache, but the cold project build was stopped before the replay. Further replay is deferred to local reproduction. Neither attempt changes the successful combined build and target checks above.
 
 - [All final target statements and axioms](combined-63-targets.txt).
 - [Weak-breaking final physical statements](pr108_final_statements.txt).

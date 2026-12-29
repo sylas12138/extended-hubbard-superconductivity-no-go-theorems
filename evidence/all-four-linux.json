@@ -96,5 +96,27 @@
   "original_retained_byte_identical": 145,
   "new_to_original_upload": 50,
   "build_cache": "Pinned Mathlib cache and byte-identical already freshly Linux-built baseline artifacts retained; new and changed/affected modules built from source; final root built by Lake.",
-  "leanchecker_replay": "Not run for this 197-module union; historical individual zero-temperature replay evidence separate."
+  "leanchecker_replay": "The additional full replay was attempted but not completed. A subsequent low-memory reproduction was stopped before replay; further full replay is deferred to local reproduction. Historical individual zero-temperature replay evidence is separate. The successful 197-module Lake build and 63 target queries above are unchanged.",
+  "additional_reproduction_attempts": [
+    {
+      "attempt": "Full 197-module replay",
+      "status": "incomplete; execution environment disconnected before a final exit status or full module inventory was obtained",
+      "observed_duration_seconds": 871,
+      "observed_peak_process_rss_gib": 6.52,
+      "proof_error_observed": false,
+      "oom_confirmed": false
+    },
+    {
+      "attempt": "Fresh checkout and low-memory reproduction",
+      "status": "stopped by maintainer direction before independent replay; local reproduction planned",
+      "source_snapshot_hashes_passed": 225,
+      "lean_version": "Lean 4.37.1, commit 6be762c4573d467cf3159beda61a8e74cc269a36",
+      "mathlib_cache": "Official pinned Mathlib cache 9211/9211",
+      "partial_local_modules_built": 72,
+      "partial_build_exit": 130,
+      "partial_build_log_sha256": "4dc8254428d6627a7058e96c76d94f9a9c25858cfbed610006b8f07a9632a5ce",
+      "final_root_build_and_target_query_this_attempt": false,
+      "leanchecker_started": false
+    }
+  ]
 }
