@@ -1,0 +1,201 @@
+{
+  "lean": "Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "mathlib_revision": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+  "module_count": 70,
+  "ordinary_source_files_identical": 69,
+  "root_source_sha256": "ba34479eacdce2419d2348f8f1dd67e6bff56fb5fb7706a0f67422a7a0f2bcc3",
+  "lake_build_exit": 0,
+  "build_log_sha256": "2a8982887f8ac1e076ea9b5e3096b3d8892747edcb521889b6d67c967ccbb7d0",
+  "target_count": 29,
+  "target_query_exit": 0,
+  "target_log_sha256": "04cf392a08e97814352084dc0c9f91e8734d833bdad45d4d258e761e1efcb430",
+  "all_targets_standard_axioms": true,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "target_names": [
+    "Hubbard.GraphPair.Singlet.eigenvalue_limit",
+    "Hubbard.GraphPair.Singlet.pair_form_bound",
+    "Hubbard.GraphPair.Singlet.eigenvalue_bound",
+    "Hubbard.GraphPair.Reflect.Extended.pure_dominated",
+    "Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_bound",
+    "Hubbard.GraphPair.Reflect.Extended.pure_uniform",
+    "Hubbard.GraphPair.Reflect.Extended.pure_form_bound",
+    "Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_limit",
+    "Hubbard.GraphPair.Reflect.Extended.pure_sup_limit",
+    "Hubbard.GraphPair.Reflect.Extended.PureSinglet.of_quartet",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_quartic",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.rank_one_rotate",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.compact_gap",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.detOp_block_synth",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.cop_block_synth",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.blockLaw_quiet",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_start",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_large_signal",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_form_bound",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_gram_limit",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_gram_limit",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_unit_gram_limit",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.bundle_dressed_synth",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_synth",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_quiet",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_strong",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_gram_small",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_sup_limit",
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_via_charge_four"
+  ],
+  "target_axioms": {
+    "Hubbard.GraphPair.Singlet.eigenvalue_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Singlet.pair_form_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Singlet.eigenvalue_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.pure_dominated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.pure_uniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.pure_form_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.pure_sup_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.PureSinglet.of_quartet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_quartic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.rank_one_rotate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.compact_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.detOp_block_synth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.cop_block_synth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.blockLaw_quiet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_start": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_large_signal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_form_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_gram_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_gram_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_unit_gram_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.bundle_dressed_synth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_synth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_quiet": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_strong": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_gram_small": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_sup_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_via_charge_four": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "leanchecker_completion": "Combined replay was interrupted before completion; the historical per-development replay reports remain available.",
+  "verify_process_exit": 130,
+  "replay_log_bytes": 0,
+  "replay_success": null,
+  "scope": "Zero-temperature combined dependency closure; freshly Linux-compiled, source-identical baseline dependencies were reused and the restricted public root was rebuilt. Original per-development macOS replay reports are retained separately."
+}
