@@ -3,6 +3,7 @@ public import NoGo.PairGram
 public import NoGo.PureGram
 public import NoGo.TripletComplete
 public import NoGo.TripletGram
+public import NoGo.PhysicalChargeWardActual
 
 #print axioms Hubbard.GraphPair.Singlet.eigenvalue_limit
 #print axioms Hubbard.GraphPair.Singlet.pair_form_bound
@@ -33,3 +34,15 @@ public import NoGo.TripletGram
 #print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_gram_small
 #print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_sup_limit
 #print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_via_charge_four
+#print axioms Hubbard.Ward.Locality.LocalGaugeFamily.kernels_contacts
+#print axioms Hubbard.Ward.Locality.LocalGaugeFamily.kernels_schur
+#print axioms Hubbard.Ward.Locality.torus_locality
+#print axioms Hubbard.Ward.SpinResponse.actualGaugeModel
+#print axioms Hubbard.Ward.Locality.PhysicalGauge.physicalFamily
+#print axioms Hubbard.Ward.Locality.PhysicalGauge.physicalFamily_eq
+#print axioms Hubbard.Ward.Locality.PhysicalGauge.physicalFamily_uniformBound
+#print axioms Hubbard.Ward.Locality.PhysicalGauge.onsite_range_row
+#print axioms Hubbard.Ward.SpinResponse.TorusHubbard.actualChargeContract
+#print axioms Hubbard.Ward.Locality.gaugeModel_locality_of_family
+#print axioms Hubbard.Ward.SpinResponse.TorusHubbard.actualLocality
+#print axioms Hubbard.Ward.SpinResponse.charge_iterated_physical

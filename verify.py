@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the public zero-temperature sources, re-query the public targets and replay each compiled module."""
+"""Build the public theorem sources, re-query the public targets and replay each compiled module."""
 import hashlib
 import json
 import os

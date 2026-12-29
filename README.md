@@ -9,7 +9,7 @@
 
 ## Abstract
 
-We extend the zero-temperature exclusion of superconducting off-diagonal long-range order in the half-filled repulsive Hubbard model to a class of bipartite Hamiltonians with complex hopping amplitudes and finite-range density interactions. Spin-singlet pair condensation is excluded without a restriction on the internal pair distance. We also exclude condensation of local charged spin scalars, including charge-$4e$ and higher even-charge composites, and triplet pairs of fixed internal range. The results do not require a charge gap, magnetic order, or translation invariance. The main statements have been formalized in Lean 4.
+We extend the zero-temperature exclusion of superconducting off-diagonal long-range order in the half-filled repulsive Hubbard model to a class of bipartite Hamiltonians with complex hopping amplitudes and finite-range density interactions. Spin-singlet pair condensation is excluded without a restriction on the internal pair distance. We also exclude condensation of local charged spin scalars, including charge-$4e$ and higher even-charge composites, and triplet pairs of fixed internal range. The results do not require a charge gap, magnetic order, or translation invariance. At every fixed positive temperature, we also bound the equilibrium transverse charge stiffness on the half-filled square torus by zero in the thermodynamic long-wavelength limit. The main statements have been formalized in Lean 4.
 
 ## Model
 
@@ -28,7 +28,7 @@ The assumptions are:
 
 All bounds above are independent of $V$. The assumptions allow bond disorder, orbital magnetic flux, and strictly positive extended charge-interaction matrices. For example, on the square lattice with nearest-neighbor hopping and density repulsion $W_{ii}=U$, $W_{ij}=V_1$ on nearest-neighbor bonds, the positivity condition holds whenever $U>4V_1\geq0$.
 
-## Main results
+## Zero-temperature results
 
 **Theorem 1 (Spin-singlet pairs).** Define
 
@@ -58,7 +58,26 @@ $$
 
 In particular, excluding conventional pair condensation need not be the end of the argument: local quartet and higher even-charge condensates are excluded as well.
 
-The latter results do not assert bounds on unrestricted nonlocal triplet or higher-particle density matrices. Same-sublattice hopping, doping and the positive-temperature stiffness problem are outside the present results.
+The latter results do not assert bounds on unrestricted nonlocal triplet or higher-particle density matrices. Same-sublattice hopping and doping are outside these results.
+
+## Positive-temperature result
+
+**Theorem 5 (Static transverse charge stiffness).** Consider an even square torus of linear size $L$, with nearest-neighbor spin-independent hopping (arbitrary complex coefficients of uniformly bounded magnitude) and centered density interaction $W\succeq0$ of fixed finite range and uniformly bounded absolute row sums. Unlike Theorems 1–4, no strictly positive lower bound on the interaction or the hopping is required here. Work either in the full canonical half-filled sector $N=L^2$ or in the centered grand-canonical ensemble.
+
+Fix $\beta>0$. Couple a charge Peierls field $\theta h$ to the hopping, with $h_{(x,y),\hat x}=L^{-1}\cos(2\pi ny/L)$ and $h_{(x,y),\hat y}=0$. Write
+
+$
+F_{L,n}(\theta)=-\beta^{-1}\log Z_{L,n}(\theta),\qquad
+D_{L,n}=\left.\frac{d^2F_{L,n}}{d\theta^2}\right|_{\theta=0}.
+$
+
+For thermodynamic sequences with $n/L\to q$, followed by $q\downarrow0$,
+
+$
+\limsup_{q\downarrow0}\limsup_{L\to\infty}D_{L,n}\leq0.
+$
+
+Thus a conventional finite-temperature BKT phase with positive static transverse electromagnetic stiffness is excluded in this model. The upper bound alone does not prove convergence to zero, exponential clustering, or the absence of all conceivable algebraic correlations with zero stiffness. The result concerns the square nearest-neighbor torus, not a generic finite-temperature theorem on all graphs or at arbitrary doping.
 
 ## Proofs
 
@@ -66,10 +85,13 @@ The argument develops the spin-reflection and variational approach of [Fauseweh 
 
 - [Theorems 1–2: singlet pairs and composite condensates](proofs/singlet-and-composite.md)
 - [Theorems 3–4: dressed operators and triplet pairs](proofs/dressed-and-triplet.md)
+- [Theorem 5: finite-temperature non-Abelian Ward identity and charge stiffness](proofs/finite-temperature-stiffness.md)
+
+The positive-temperature argument instead uses uniform real-time locality to control derivatives of quantum belief propagation. A fourth-order non-Abelian Ward identity bounds the transverse spin response, and a spin-reflection partition-function comparison transfers the spin bound to the charge response.
 
 ## Formal verification
 
-The source files under [`NoGo/`](NoGo/) use Lean 4.37.1 and a pinned Mathlib revision. The [formal statements](evidence/statements.txt) and [verification record](evidence/README.md) specify the precise hypotheses and corresponding declarations. The Lean proof is allowed to use an equivalent argument, rather than following the exposition line by line.
+The source files under [`NoGo/`](NoGo/) use Lean 4.37.1 and a pinned Mathlib revision. The [formal statements](evidence/combined-41-targets.txt) and [verification record](evidence/README.md) specify the precise hypotheses and corresponding declarations. The Lean proof is allowed to use an equivalent argument, rather than following the exposition line by line.
 
 To reproduce the verification:
 
@@ -80,6 +102,6 @@ python3 verify.py --snapshot
 
 ## References and attribution
 
-B. Fauseweh, [*Absence of superconductivity in the half-filled Hubbard model*](https://arxiv.org/abs/2612.34872) (2026). The original formal source is available on [Zenodo](https://doi.org/10.5281/zenodo.25394137) under CC BY 4.0. That work excludes arbitrary-range pair ODLRO for the ordinary real-hopping, onsite-repulsion model. Here the focus is on extended charge interactions, complex hopping, and local higher-charge order.
+B. Fauseweh, [*Absence of superconductivity in the half-filled Hubbard model*](https://arxiv.org/abs/2612.34872) (2026). The original formal source is available on [Zenodo](https://doi.org/10.5281/zenodo.25394137) under CC BY 4.0. That work excludes arbitrary-range pair ODLRO for the ordinary real-hopping, onsite-repulsion model. Here the focus is on extended charge interactions, complex hopping, local higher-charge order, and finite-temperature charge stiffness.
 
 Source attribution, changes to the upstream formalization, and version information are in [PROVENANCE.md](PROVENANCE.md). The development used AI-assisted mathematical research and independent review.

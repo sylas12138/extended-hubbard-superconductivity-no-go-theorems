@@ -1,0 +1,25 @@
+@Hubbard.Ward.SpinResponse.charge_iterated_physical : ∀ {α κ : Type} {l : Filter α} [l.NeBot] {m_f : Filter κ}
+  [m_f.NeBot] {β b w : ℝ},
+  0 < β →
+    0 ≤ b →
+      0 ≤ w →
+        ∀ {R : ℕ},
+          1 ≤ R →
+            ∀ {Δ : ℕ} {size mode : α → κ → ℕ} [inst : ∀ (i : α) (k : κ), NeZero (size i k)]
+              (Gph : α → κ → Hubbard.GraphPair.Graph Δ)
+              (H : (i : α) → (k : κ) → Hubbard.Ward.SpinResponse.TorusHubbard Δ (Gph i k) (size i k) b),
+              (∀ (i : α) (k : κ), (Gph i k).Bipartite) →
+                ∀ (half : Bool),
+                  (∀ (i : α) (k : κ) (x y : Hubbard.Ward.Torus.Cell (size i k)),
+                      (H i k).W ((H i k).σ x) ((H i k).σ y) ≠ 0 →
+                        (Hubbard.Ward.Locality.torusGraph (size i k)).dist x y ≤ R) →
+                    (∀ (i : α) (k : κ) (x : Hubbard.Ward.Torus.Cell (size i k)),
+                        ∑ y, |(H i k).W ((H i k).σ x) ((H i k).σ y)| ≤ w) →
+                      ∀ {q : α → ℝ},
+                        Filter.Tendsto q l (nhds 0) →
+                          (∀ᶠ (i : α) in l, 0 ≤ q i) →
+                            (∀ᶠ (i : α) in l, Filter.Tendsto (size i) m_f Filter.atTop) →
+                              (∀ᶠ (i : α) in l, Filter.Tendsto (fun k => ↑(mode i k) / ↑(size i k)) m_f (nhds (q i))) →
+                                Filter.limsup
+                                    (fun i => Filter.limsup (fun k => ↑((H i k).chargeCurv half β (mode i k))) m_f) l ≤
+                                  0
