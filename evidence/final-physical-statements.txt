@@ -1,0 +1,157 @@
+@Hubbard.Ward.Weak.actualWeakCurv_phys : ∀ {L : ℕ} [inst : NeZero L],
+  Even L →
+    2 ≤ L →
+      ∀ {β : ℝ},
+        0 < β →
+          ∀ (t t' U_int μ : ℝ) (n : ℕ),
+            Hubbard.Ward.Curvature
+              (Hubbard.Ward.free β (Hubbard.Ward.Weak.Z_phys β t t' U_int μ (Hubbard.Ward.Weak.peierls L n)))
+              (Hubbard.Ward.Weak.actualWeakCurv β t t' U_int μ n)
+'Hubbard.Ward.Weak.actualWeakCurv_phys' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+@Hubbard.Ward.Weak.actual_weak_microscopic_finite_charge : ∀ {L : ℕ} [inst : NeZero L],
+  Even L →
+    2 ≤ L →
+      ∀ {β βmax t t' U_int μ γ J : ℝ} (n : ℕ),
+        0 < β →
+          β ≤ βmax →
+            0 ≤ γ →
+              γ ≤ 1 →
+                Hubbard.Ward.Weak.cut L n γ ≤ 1 →
+                  |t| ≤ J →
+                    |t'| ≤ J * γ ^ 4 →
+                      |μ| ≤ J * γ ^ 4 →
+                        Hubbard.Ward.Weak.actualWeakCurv β t t' U_int μ n ≤
+                          Hubbard.Ward.Weak.weakChargeConst (Hubbard.Ward.Weak.weakTaylorSchurConst βmax J U_int) β J /
+                            (1 + Real.log (1 / Hubbard.Ward.Weak.cut L n γ))
+'Hubbard.Ward.Weak.actual_weak_microscopic_finite_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+@Hubbard.Ward.Weak.actual_weak_microscopic_charge_eps : ∀ {L : ℕ} [inst : NeZero L],
+  Even L →
+    2 ≤ L →
+      ∀ {β βmax t t' U_int μ ε J : ℝ} (n : ℕ),
+        0 < β →
+          β ≤ βmax →
+            0 ≤ ε →
+              ε ≤ 1 →
+                Hubbard.Ward.Weak.cut L n (ε ^ (1 / 4)) ≤ 1 →
+                  |t| ≤ J →
+                    |t'| ≤ J * ε →
+                      |μ| ≤ J * ε →
+                        Hubbard.Ward.Weak.actualWeakCurv β t t' U_int μ n ≤
+                          Hubbard.Ward.Weak.weakChargeConst (Hubbard.Ward.Weak.weakTaylorSchurConst βmax J U_int) β J /
+                            (1 + Real.log (1 / Hubbard.Ward.Weak.cut L n (ε ^ (1 / 4))))
+'Hubbard.Ward.Weak.actual_weak_microscopic_charge_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+@Hubbard.Density.actual_uniform_logBound : ∀ {t U J : ℝ},
+  0 < J →
+    |t| ≤ J →
+      ∀ {T₀ Tmax : ℝ},
+        0 < T₀ →
+          T₀ ≤ Tmax →
+            ∃ K ≥ 0,
+              ∀ (k n : ℕ),
+                ∀ T ∈ Set.Icc T₀ Tmax,
+                  ∀ (μ t' : ℝ),
+                    |μ| ≤ J →
+                      |t'| ≤ J →
+                        Hubbard.Ward.LogBound K
+                          (Hubbard.Ward.Weak.cut (Hubbard.Density.evenSize k) n (Hubbard.Density.gammaBreak J μ t'))
+                          (2 * Hubbard.Density.microscopicCurvature t U (Hubbard.Density.evenSize k) n T μ t')
+'Hubbard.Density.actual_uniform_logBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+@Hubbard.Density.actual_open_neighborhood_excludes_bkt : ∀ {t U J m Dmax T₀ : ℝ} (hJ : 0 < J) (ht : |t| ≤ J),
+  0 < m →
+    0 < Dmax →
+      0 < T₀ →
+        ∃ ε₀ > 0,
+          ε₀ ≤ 1 ∧
+            ∀ T ≥ T₀,
+              ∀ (μ t' : ℝ),
+                max |μ| |t'| / J ≤ ε₀ →
+                  ¬Hubbard.Density.ConventionalBKT m Dmax T
+                      (Hubbard.Density.stiffnessGC (Hubbard.Density.physicalMicroscopicWardBound hJ ht) T μ t')
+'Hubbard.Density.actual_open_neighborhood_excludes_bkt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Hubbard.Ward.Compressibility.Physical.actual_uniformChargeVariance : ∀ (t U : ℝ),
+  Hubbard.Density.UniformChargeVariance t U
+'Hubbard.Ward.Compressibility.Physical.actual_uniformChargeVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Hubbard.Ward.Compressibility.Physical.actual_uniformQuadraticConvexity : ∀ (t U : ℝ),
+  Hubbard.Density.UniformQuadraticConvexity t U
+'Hubbard.Ward.Compressibility.Physical.actual_uniformQuadraticConvexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+@Hubbard.Density.actual_mean_density_stiffness_lt : ∀ {t U J : ℝ} (hJ : 0 < J) (htJ : |t| ≤ J) {T₀ Tmax B : ℝ},
+  0 < T₀ →
+    T₀ ≤ Tmax →
+      0 < B →
+        ∃ δ₀ > 0,
+          ∃ t'₀ > 0,
+            δ₀ ≤ 1 ∧
+              ∃ B' < B,
+                ∀ T ∈ Set.Icc T₀ Tmax,
+                  ∀ (δ t' : ℝ),
+                    |δ| < δ₀ →
+                      |t'| ≤ t'₀ →
+                        Hubbard.Density.stiffnessDensity (Hubbard.Density.physicalMicroscopicWardBound hJ htJ) T δ t' ≤
+                          ↑B'
+'Hubbard.Density.actual_mean_density_stiffness_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+@Hubbard.Density.actual_mean_density_tBKT_tendsto_zero : ∀ {t U J m Dmax : ℝ},
+  0 < t →
+    ∀ (hJ : 0 < J) (htJ : |t| ≤ J),
+      0 < m →
+        0 < Dmax →
+          Filter.Tendsto
+            (fun p => Hubbard.Density.hubbardTBKT (Hubbard.Density.physicalMicroscopicWardBound hJ htJ) m Dmax p.1 p.2)
+            (nhds (0, 0)) (nhds 0)
+'Hubbard.Density.actual_mean_density_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+@Hubbard.Density.actual_charge2e_tBKT_tendsto_zero : ∀ {t U J Dmax : ℝ},
+  0 < t →
+    ∀ (hJ : 0 < J) (htJ : |t| ≤ J),
+      0 < Dmax →
+        Filter.Tendsto
+          (fun p => Hubbard.Density.hubbardTBKT (Hubbard.Density.physicalMicroscopicWardBound hJ htJ) 2 Dmax p.1 p.2)
+          (nhds (0, 0)) (nhds 0)
+'Hubbard.Density.actual_charge2e_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+@Hubbard.Density.actual_charge4e_tBKT_tendsto_zero : ∀ {t U J Dmax : ℝ},
+  0 < t →
+    ∀ (hJ : 0 < J) (htJ : |t| ≤ J),
+      0 < Dmax →
+        Filter.Tendsto
+          (fun p => Hubbard.Density.hubbardTBKT (Hubbard.Density.physicalMicroscopicWardBound hJ htJ) 4 Dmax p.1 p.2)
+          (nhds (0, 0)) (nhds 0)
+'Hubbard.Density.actual_charge4e_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+@Hubbard.Ward.SpinResponse.charge_iterated_physical : ∀ {α κ : Type} {l : Filter α} [l.NeBot] {m_f : Filter κ}
+  [m_f.NeBot] {β b w : ℝ},
+  0 < β →
+    0 ≤ b →
+      0 ≤ w →
+        ∀ {R : ℕ},
+          1 ≤ R →
+            ∀ {Δ : ℕ} {size mode : α → κ → ℕ} [inst : ∀ (i : α) (k : κ), NeZero (size i k)]
+              (Gph : α → κ → Hubbard.GraphPair.Graph Δ)
+              (H : (i : α) → (k : κ) → Hubbard.Ward.SpinResponse.TorusHubbard Δ (Gph i k) (size i k) b),
+              (∀ (i : α) (k : κ), (Gph i k).Bipartite) →
+                ∀ (half : Bool),
+                  (∀ (i : α) (k : κ) (x y : Hubbard.Ward.Torus.Cell (size i k)),
+                      (H i k).W ((H i k).σ x) ((H i k).σ y) ≠ 0 →
+                        (Hubbard.Ward.Locality.torusGraph (size i k)).dist x y ≤ R) →
+                    (∀ (i : α) (k : κ) (x : Hubbard.Ward.Torus.Cell (size i k)),
+                        ∑ y, |(H i k).W ((H i k).σ x) ((H i k).σ y)| ≤ w) →
+                      ∀ {q : α → ℝ},
+                        Filter.Tendsto q l (nhds 0) →
+                          (∀ᶠ (i : α) in l, 0 ≤ q i) →
+                            (∀ᶠ (i : α) in l, Filter.Tendsto (size i) m_f Filter.atTop) →
+                              (∀ᶠ (i : α) in l, Filter.Tendsto (fun k => ↑(mode i k) / ↑(size i k)) m_f (nhds (q i))) →
+                                Filter.limsup
+                                    (fun i => Filter.limsup (fun k => ↑((H i k).chargeCurv half β (mode i k))) m_f) l ≤
+                                  0
+'Hubbard.Ward.SpinResponse.charge_iterated_physical' depends on axioms: [propext, Classical.choice, Quot.sound]

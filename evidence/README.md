@@ -13,9 +13,18 @@ The initial public zero-temperature project contained their combined dependency 
 
 ## Expanded release: finite-temperature stiffness
 
-The [independent verification record](expanded-linux.json) documents 136 source modules in the expanded root, with actual root compilation and all 41 target queries successful (standard axioms only). The original baseline and new physical bridge modules were compiled in Lean 4.37.1, and their source-identical compiled dependencies were used for the integrated root. A fresh standalone full `lake build NoGo` and a full-project `leanchecker` replay of this expanded closure have not yet been run. The mathematical scope of the final declaration was separately reviewed against the original analytical theorem.
+The [independent verification record](expanded-linux.json) documents 136 source modules in the expanded root, with actual root compilation and all 41 target queries successful (standard axioms only). For that earlier expanded release, the original baseline and new physical bridge modules were compiled in Lean 4.37.1; their source-identical compiled dependencies were used for its integrated root. The subsequent complete release below has also passed combined `lake build NoGo`. The mathematical scope of the final declaration was separately reviewed against the original analytical theorem.
 
 - [Exact finite-temperature statement](pr104_final_statement.txt): `Hubbard.Ward.SpinResponse.charge_iterated_physical`.
 - [All 41 target statements and axioms](combined-41-targets.txt).
 
-To reproduce: install the Lean version in `lean-toolchain`, Python 3.10+, then run `lake exe cache get` and `python3 verify.py --snapshot`. The script validates the snapshot hashes, builds the public root, checks every public target and their axioms, and replays all local compiled modules with `leanchecker`. The weak-breaking finite-temperature extension is not included.
+## Complete four-development release
+
+The weak-breaking theorem and the mean-density BKT limit are now included. The [final verification record](all-four-linux.json) covers 197 local modules and 63 public target declarations, including the actual finite-volume curve, the real Hubbard pressure variance lower bound, and the mean-density limit. The final scope was checked against the physical Hamiltonian, its Peierls phases, the thermodynamic and infrared limit order, and the conventional BKT criterion.
+
+- [All final target statements and axioms](combined-63-targets.txt).
+- [Weak-breaking final physical statements](pr108_final_statements.txt).
+- [Exact principal physical statements across the four developments](final-physical-statements.txt).
+- [Source inventory and normalization record](source_public_manifest.json).
+
+To reproduce: install the Lean version in `lean-toolchain`, Python 3.10+, then run `lake exe cache get` and `python3 verify.py --snapshot`. The script validates the snapshot hashes, builds the public root, checks every public target and their axioms, and replays all local compiled modules with `leanchecker`. The original expanded release did not yet include the weak-breaking finite-temperature extension.

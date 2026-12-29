@@ -4,6 +4,9 @@ public import NoGo.PureGram
 public import NoGo.TripletComplete
 public import NoGo.TripletGram
 public import NoGo.PhysicalChargeWardActual
+public import NoGo.WeakTaylorFinite
+public import NoGo.DensityPhysicalResponse
+public import NoGo.DensityActualMain
 
 #print axioms Hubbard.GraphPair.Singlet.eigenvalue_limit
 #print axioms Hubbard.GraphPair.Singlet.pair_form_bound
@@ -46,3 +49,25 @@ public import NoGo.PhysicalChargeWardActual
 #print axioms Hubbard.Ward.Locality.gaugeModel_locality_of_family
 #print axioms Hubbard.Ward.SpinResponse.TorusHubbard.actualLocality
 #print axioms Hubbard.Ward.SpinResponse.charge_iterated_physical
+#print axioms Hubbard.Ward.Weak.weakTaylorFamily_realJet
+#print axioms Hubbard.Ward.Weak.weakTaylorFamily_globalJet
+#print axioms Hubbard.Ward.Weak.weakKernels_eq_taylor
+#print axioms Hubbard.Ward.Weak.weakTaylorFamily_uniform
+#print axioms Hubbard.Ward.Weak.weakTaylor_contacts_schur
+#print axioms Hubbard.Ward.Weak.actualWeakCurv_phys
+#print axioms Hubbard.Ward.Weak.actual_weak_microscopic_finite_charge
+#print axioms Hubbard.Ward.Weak.actual_weak_microscopic_charge_eps
+#print axioms Hubbard.Density.uniformMicroscopicContacts_of_hopping
+#print axioms Hubbard.Density.physicalMicroscopicWardBound
+#print axioms Hubbard.Density.actual_uniform_logBound
+#print axioms Hubbard.Density.actual_curvature_phys
+#print axioms Hubbard.Density.actual_open_neighborhood_excludes_bkt
+#print axioms Hubbard.Density.densityOdd_energy_bound
+#print axioms Hubbard.Ward.Compressibility.Physical.hubbard_endpoint_bound
+#print axioms Hubbard.Ward.Compressibility.Physical.actual_uniformPhysicalFilteredBounds
+#print axioms Hubbard.Ward.Compressibility.Physical.actual_uniformChargeVariance
+#print axioms Hubbard.Ward.Compressibility.Physical.actual_uniformQuadraticConvexity
+#print axioms Hubbard.Density.actual_mean_density_stiffness_lt
+#print axioms Hubbard.Density.actual_mean_density_tBKT_tendsto_zero
+#print axioms Hubbard.Density.actual_charge2e_tBKT_tendsto_zero
+#print axioms Hubbard.Density.actual_charge4e_tBKT_tendsto_zero

@@ -9,7 +9,13 @@
 
 ## Abstract
 
-We extend the zero-temperature exclusion of superconducting off-diagonal long-range order in the half-filled repulsive Hubbard model to a class of bipartite Hamiltonians with complex hopping amplitudes and finite-range density interactions. Spin-singlet pair condensation is excluded without a restriction on the internal pair distance. We also exclude condensation of local charged spin scalars, including charge-$4e$ and higher even-charge composites, and triplet pairs of fixed internal range. The results do not require a charge gap, magnetic order, or translation invariance. At every fixed positive temperature, we also bound the equilibrium transverse charge stiffness on the half-filled square torus by zero in the thermodynamic long-wavelength limit. The main statements have been formalized in Lean 4.
+We extend the zero-temperature exclusion of superconducting off-diagonal long-range order in the half-filled repulsive Hubbard model to a class of bipartite Hamiltonians with complex hopping amplitudes and finite-range density interactions. Spin-singlet pair condensation is excluded without a restriction on the internal pair distance. We also exclude condensation of local charged spin scalars, including charge-$4e$ and higher even-charge composites, and triplet pairs of fixed internal range. The results do not require a charge gap, magnetic order, or translation invariance. At every fixed positive temperature, we also bound the equilibrium transverse charge stiffness on the half-filled square torus by zero in the thermodynamic long-wavelength limit. Finally, for the real square-lattice Hubbard model near the eta-symmetric point, including small diagonal hopping and small density deviations, the conventional BKT transition temperature must tend to zero on approaching half filling and zero diagonal hopping. The main statements have been formalized in Lean 4.
+
+| Regime | Hamiltonian | Ensemble |
+|---|---|---|
+| Zero temperature | Connected bipartite graph, complex opposite-sublattice hopping, strictly positive finite-range charge form | Canonical half filling |
+| Positive temperature | Nearest-neighbor square torus, complex hopping, positive semidefinite finite-range charge form | Canonical half filling or centered grand canonical |
+| Weak symmetry breaking | Real square Hubbard, homogeneous onsite interaction, small real diagonal hopping and centered chemical potential | Grand canonical, including mean-density formulation |
 
 ## Model
 
@@ -66,18 +72,50 @@ The latter results do not assert bounds on unrestricted nonlocal triplet or high
 
 Fix $\beta>0$. Couple a charge Peierls field $\theta h$ to the hopping, with $h_{(x,y),\hat x}=L^{-1}\cos(2\pi ny/L)$ and $h_{(x,y),\hat y}=0$. Write
 
-$
+$$
 F_{L,n}(\theta)=-\beta^{-1}\log Z_{L,n}(\theta),\qquad
 D_{L,n}=\left.\frac{d^2F_{L,n}}{d\theta^2}\right|_{\theta=0}.
-$
+$$
 
 For thermodynamic sequences with $n/L\to q$, followed by $q\downarrow0$,
 
-$
+$$
 \limsup_{q\downarrow0}\limsup_{L\to\infty}D_{L,n}\leq0.
-$
+$$
 
 Thus a conventional finite-temperature BKT phase with positive static transverse electromagnetic stiffness is excluded in this model. The upper bound alone does not prove convergence to zero, exponential clustering, or the absence of all conceivable algebraic correlations with zero stiffness. The result concerns the square nearest-neighbor torus, not a generic finite-temperature theorem on all graphs or at arbitrary doping.
+
+**Theorem 6 (Weakly broken eta symmetry).** Consider the real square-lattice Hubbard model on an even torus with fixed nearest-neighbor hopping $t>0$, homogeneous finite onsite interaction $U$ of either sign, real diagonal hopping $t'$, and centered chemical potential $\mu$, in the full Fock grand-canonical ensemble. Let $J>0$ bound $|t|$, set
+
+$$
+\epsilon=\frac{\max(|\mu|,|t'|)}{J},\qquad
+x=\max(\epsilon^{1/4},n/L,1/L).
+$$
+
+For $\epsilon\leq1$ and $x\leq1$, the actual charge free-energy curvature, including the Peierls phase on the diagonal links, satisfies
+
+$$
+D_{L,n}\leq \frac{C}{1+\log(1/x)},
+$$
+
+with $C$ independent of $L$, $n$, and the weak-breaking parameters, uniformly over any compact interval of positive temperatures. Consequently every fixed positive temperature has a sufficiently small open neighborhood of $(\mu,t')=(0,0)$ in which a conventional charge-$me$ BKT phase is excluded.
+
+A separate finite-volume compressibility result supplies the density conversion: at $t'=0$, for every compact positive-temperature interval and bounded centered chemical-potential interval there exists $c>0$ such that
+
+$$
+\operatorname{Var}_{\beta,\mu}(N)\geq cL^2
+$$
+
+uniformly over the even square tori. No compressibility or clustering hypothesis is imposed. This does not rule out a zero-temperature Mott gap or assert that $c$ stays nonzero as temperature tends to zero.
+
+It follows that in grand-canonical **mean density** $\delta$: for every fixed charge $m$ under the conventional BKT criterion,
+
+$$
+T_{\mathrm{BKT}}(\delta,t')\longrightarrow0
+\quad\text{as}\quad(\delta,t')\longrightarrow(0,0).
+$$
+
+The density statement uses the conventional compact-phase stiffness criterion with a finite microscopic upper bound on the stiffness, and does not assert a fixed-$N$ result or a numerical exclusion region at finite doping. No quantitative $T_c$ at technologically relevant parameters follows from the non-optimized constants.
 
 ## Proofs
 
@@ -86,8 +124,9 @@ The argument develops the spin-reflection and variational approach of [Fauseweh 
 - [Theorems 1–2: singlet pairs and composite condensates](proofs/singlet-and-composite.md)
 - [Theorems 3–4: dressed operators and triplet pairs](proofs/dressed-and-triplet.md)
 - [Theorem 5: finite-temperature non-Abelian Ward identity and charge stiffness](proofs/finite-temperature-stiffness.md)
+- [Theorem 6: weak eta-breaking and the mean-density BKT limit](proofs/weak-eta-breaking.md)
 
-The positive-temperature argument instead uses uniform real-time locality to control derivatives of quantum belief propagation. A fourth-order non-Abelian Ward identity bounds the transverse spin response, and a spin-reflection partition-function comparison transfers the spin bound to the charge response.
+The positive-temperature argument instead uses uniform real-time locality to control derivatives of quantum belief propagation. A fourth-order non-Abelian Ward identity bounds the transverse spin response, and a spin-reflection partition-function comparison transfers the spin bound to the charge response. For the weakly broken model, a local degree-four Taylor replacement controls the rescaled source, while a spectrally filtered CAR argument supplies a strictly positive finite-volume charge susceptibility and the mean-density conversion.
 
 ## Formal verification
 
@@ -102,6 +141,8 @@ python3 verify.py --snapshot
 
 ## References and attribution
 
-B. Fauseweh, [*Absence of superconductivity in the half-filled Hubbard model*](https://arxiv.org/abs/2612.34872) (2026). The original formal source is available on [Zenodo](https://doi.org/10.5281/zenodo.25394137) under CC BY 4.0. That work excludes arbitrary-range pair ODLRO for the ordinary real-hopping, onsite-repulsion model. Here the focus is on extended charge interactions, complex hopping, local higher-charge order, and finite-temperature charge stiffness.
+B. Fauseweh, [*Absence of superconductivity in the half-filled Hubbard model*](https://arxiv.org/abs/2612.34872) (2026). The original formal source is available on [Zenodo](https://doi.org/10.5281/zenodo.25394137) under CC BY 4.0. That work excludes arbitrary-range pair ODLRO for the ordinary real-hopping, onsite-repulsion model. Here the focus is on extended charge interactions, complex hopping, local higher-charge order, finite-temperature charge stiffness, and weak symmetry breaking.
+
+T. Paiva et al., [*Critical temperature for the two-dimensional attractive Hubbard model*](https://doi.org/10.1103/PhysRevB.69.184501) (2004), discuss the inverse-logarithmic suppression expected from the effective attractive model near half filling. The weak-breaking result here is an actual microscopic response inequality and a vanishing-temperature limit, not a new quantitative inverse-logarithmic law for $T_{\mathrm{BKT}}$.
 
 Source attribution, changes to the upstream formalization, and version information are in [PROVENANCE.md](PROVENANCE.md). The development used AI-assisted mathematical research and independent review.
