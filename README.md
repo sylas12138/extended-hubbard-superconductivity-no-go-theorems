@@ -1,6 +1,11 @@
 # Superconducting order in the extended half-filled Hubbard model: no-go theorems
 
-Xiangyu Ma · 29 December 2026
+**Xiangyu Ma**
+
+*ByteDance Seed, Beijing 100098, China*<br>
+*School of Physics and Technology, Wuhan University, Wuhan 430072, China*
+
+29 December 2026
 
 ## Abstract
 
@@ -47,7 +52,11 @@ $$
 \frac{\lambda_{\max}\big(\langle O_i^{\dagger}O_j\rangle_\psi\big)}{V}=0.
 $$
 
-The same exclusion holds for local spin-scalar operators of any fixed nonzero even net charge, allowing creation operators and neutral dressing (Theorem 3), and for all spin-triplet pair components with a fixed maximum internal graph distance (Theorem 4). In particular, excluding conventional pair condensation need not be the end of the argument: local quartet and higher even-charge condensates are excluded as well.
+**Theorem 3 (Dressed local charged scalars).** Fix a nonzero integer $p$ and a radius $r$. The Gram-matrix limit in Theorem 2 also holds for local spin-scalar operators with particle-number change $-2p$ and operator norm at most one, allowing both creation and annihilation operators.
+
+**Theorem 4 (Local triplet pairs).** Fix an internal pair radius $r$. The maximal occupation of spin-triplet pair orbitals with internal graph distance at most $r$, including all three triplet components, is $o(V)$, uniformly over admissible ground states.
+
+In particular, excluding conventional pair condensation need not be the end of the argument: local quartet and higher even-charge condensates are excluded as well.
 
 The latter results do not assert bounds on unrestricted nonlocal triplet or higher-particle density matrices. Same-sublattice hopping, doping and the positive-temperature stiffness problem are outside the present results.
 
