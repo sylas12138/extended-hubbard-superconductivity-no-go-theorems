@@ -1,0 +1,2913 @@
+ℹ [6781/7004] Built NoGo.WardAlgebra (2.8s)
+info: NoGo/WardAlgebra.lean:186:0: 'Hubbard.Ward.Jet4.raw_along' depends on axioms: [propext]
+info: NoGo/WardAlgebra.lean:187:0: 'Hubbard.Ward.Jet4.partition' depends on axioms: [propext, Quot.sound]
+info: NoGo/WardAlgebra.lean:188:0: 'Hubbard.Ward.fourth_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6786/7004] Built NoGo.WardCharge (2.8s)
+info: NoGo/WardCharge.lean:114:0: 'Hubbard.Ward.charge_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6790/7004] Built NoGo.WardIR (748ms)
+info: NoGo/WardIR.lean:91:0: 'Hubbard.Ward.single_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardIR.lean:92:0: 'Hubbard.Ward.iterated_IR' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6795/7004] Built NoGo.WardDExp (982ms)
+info: NoGo/WardDExp.lean:143:0: 'Hubbard.Ward.Spectral.frechet_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6802/7006] Built NoGo.Original.Fock (4.2s)
+ℹ [6806/7006] Built NoGo.WardGauge (684ms)
+info: NoGo/WardGauge.lean:152:0: 'Hubbard.Ward.Links.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6811/7012] Built NoGo.WardFilter (704ms)
+info: NoGo/WardFilter.lean:113:0: 'Hubbard.Ward.Spectral.qbp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardFilter.lean:114:0: 'Hubbard.Ward.Spectral.qbp_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6818/7012] Built NoGo.WardPolar (695ms)
+info: NoGo/WardPolar.lean:165:0: 'Hubbard.Ward.Links.DiagonalWard.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6819/7020] Built NoGo.Tensor (1.3s)
+ℹ [6832/7020] Built NoGo.WardHilbert (681ms)
+info: NoGo/WardHilbert.lean:119:0: 'Hubbard.Ward.sideband_hs' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6838/7020] Built NoGo.Original.Energy (2.1s)
+✔ [6840/7020] Built NoGo.Invariant (874ms)
+ℹ [6850/7020] Built NoGo.WardShell (724ms)
+info: NoGo/WardShell.lean:157:0: 'Hubbard.Ward.cost_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardShell.lean:158:0: 'Hubbard.Ward.infrared_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6853/7020] Built NoGo.WardSchur (685ms)
+info: NoGo/WardSchur.lean:175:0: 'Hubbard.Ward.Schur.allFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardSchur.lean:176:0: 'Hubbard.Ward.Schur.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardSchur.lean:177:0: 'Hubbard.Ward.Schur.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6858/7022] Built NoGo.Matching (1.1s)
+ℹ [6859/7022] Built NoGo.WardThermal (926ms)
+info: NoGo/WardThermal.lean:123:0: 'Hubbard.Ward.Thermal.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6860/7038] Built NoGo.Original.Polar (1.8s)
+ℹ [6872/7044] Built NoGo.WardFields (565ms)
+info: NoGo/WardFields.lean:60:0: 'Hubbard.Ward.Motions.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6874/7044] Built NoGo.WardWeight (725ms)
+info: NoGo/WardWeight.lean:171:0: 'Hubbard.Ward.W4_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardWeight.lean:172:0: 'Hubbard.Ward.W3_sum_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardWeight.lean:173:0: 'Hubbard.Ward.W2_sum_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6880/7046] Built NoGo.WardContact (918ms)
+info: NoGo/WardContact.lean:144:0: 'Hubbard.Ward.sum_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardContact.lean:145:0: 'Hubbard.Ward.sum_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardContact.lean:146:0: 'Hubbard.Ward.sum_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardContact.lean:147:0: 'Hubbard.Ward.sum_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6888/7056] Built NoGo.Reflection (1.7s)
+ℹ [6901/7056] Built NoGo.WardGibbs (1.0s)
+info: NoGo/WardGibbs.lean:134:0: 'Hubbard.Ward.Spectral.state_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardGibbs.lean:135:0: 'Hubbard.Ward.Spectral.current_of_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [6909/7066] Built NoGo.Original.Window (2.5s)
+warning: NoGo/Original/Window.lean:795:37: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+warning: NoGo/Original/Window.lean:802:30: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+warning: NoGo/Original/Window.lean:805:37: `Matrix.toLin'_apply` has been deprecated: Use `Matrix.mulVecLin_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : Fintype n] (M : Matrix m n R)
+    (v : n → R), M.mulVecLin v = M *ᵥ v
+instead of
+  ∀ {R : Type u_1} [inst : CommSemiring R] {m : Type u_4} {n : Type u_5} [inst_1 : DecidableEq n] [inst_2 : Fintype n]
+    (M : Matrix m n R) (v : n → R), (toLin' M) v = M *ᵥ v
+⚠ [6911/7066] Built NoGo.Physical (1.0s)
+warning: NoGo/Physical.lean:169:84: This simp argument is unused:
+  occ_phase
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [wT, Matrix.add_mul, Matrix.mul_add, Matrix.sub_mul, Matrix.mul_sub, mul_smul_comm, smul_mul_assoc,
+    Matrix.mul_one, Matrix.one_mul, Finset.sum_mul, Finset.mul_sum, link_phase]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [6920/7066] Built NoGo.ThermoJet (797ms)
+✔ [6926/7066] Built NoGo.Ground (788ms)
+✔ [6928/7066] Built NoGo.Local (695ms)
+ℹ [6934/7066] Built NoGo.TripletWinding (1.1s)
+info: NoGo/TripletWinding.lean:128:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.winding_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/TripletWinding.lean:129:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.mixed_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6936/7070] Built NoGo.ThermoCurvature (835ms)
+✔ [6942/7072] Built NoGo.Geometry (798ms)
+✔ [6951/7072] Built NoGo.ThermoHessian (767ms)
+✔ [6952/7076] Built NoGo.Derivative (892ms)
+✔ [6960/7076] Built NoGo.Defect (738ms)
+⚠ [6966/7216] Built NoGo.ThermoForm (789ms)
+warning: NoGo/ThermoForm.lean:19:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Spectral.innerD_symm`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/ThermoForm.lean:25:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Spectral.innerD_star`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/ThermoForm.lean:29:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Spectral.innerD_add`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/ThermoForm.lean:33:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Spectral.innerD_scale`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/ThermoForm.lean:106:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Spectral.gauge_forms`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/ThermoForm.lean:113:33: This simp argument is unused:
+  LinearMap.zero_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [zero_add, map_zero] at hz
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [7342/7500] Built NoGo.Motion (835ms)
+✔ [7343/7500] Built NoGo.Paths (843ms)
+✔ [7350/7536] Built NoGo.Euler (790ms)
+ℹ [7352/7536] Built NoGo.WeakTaylor (803ms)
+info: NoGo/WeakTaylor.lean:78:0: 'Hubbard.Ward.Geometry.taylor_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakTaylor.lean:79:0: 'Hubbard.Ward.Geometry.taylor_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7353/7536] Built NoGo.Null (841ms)
+⚠ [7359/7540] Built NoGo.Gibbs (1.4s)
+warning: NoGo/Gibbs.lean:34:0: automatically included section variable(s) unused in theorem `Hubbard.GraphPair.Reflect.inBasis_pow`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/Gibbs.lean:83:66: This simp argument is unused:
+  Complex.ofReal_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [smul_smul, real_as_complex, mul_pow, Complex.ofReal_mul, neg_smul, smul_neg, sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [7363/7540] Built NoGo.WardKernels (1.2s)
+ℹ [7365/7540] Built NoGo.WeakBCH (958ms)
+info: NoGo/WeakBCH.lean:123:0: 'Hubbard.Ward.Geometry.ray_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakBCH.lean:124:0: 'Hubbard.Ward.Geometry.loop_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakBCH.lean:125:0: 'Hubbard.Ward.Geometry.loop_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakBCH.lean:126:0: 'Hubbard.Ward.Geometry.loop_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7368/7540] Built NoGo.LocalityDynamics (1.7s)
+info: NoGo/LocalityDynamics.lean:567:0: 'Hubbard.Ward.Locality.heis_diff_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityDynamics.lean:568:0: 'Hubbard.Ward.Locality.cmt_heis_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityDynamics.lean:569:0: 'Hubbard.Ward.Locality.heis_perturb_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7369/7540] Built NoGo.Propagation (781ms)
+✔ [7378/7544] Built NoGo.Partition (981ms)
+ℹ [7379/7544] Built NoGo.WeakGeometry (940ms)
+info: NoGo/WeakGeometry.lean:128:0: 'Hubbard.Ward.Geometry.unit_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGeometry.lean:129:0: 'Hubbard.Ward.Geometry.coefficients_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7381/7552] Built NoGo.Uniform (723ms)
+✔ [7390/7552] Built NoGo.Normal (840ms)
+ℹ [7392/7552] Built NoGo.WardCalculus (1.1s)
+info: NoGo/WardCalculus.lean:163:0: 'Hubbard.Ward.TraceJet.step_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardCalculus.lean:164:0: 'Hubbard.Ward.TraceJet.fourth_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7395/7556] Built NoGo.Thermal (1.3s)
+✔ [7401/7558] Built NoGo.Original.Cost (11s)
+ℹ [7405/7558] Built NoGo.WeakRotation (1.2s)
+info: NoGo/WeakRotation.lean:182:0: 'Hubbard.Ward.Geometry.real_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakRotation.lean:183:0: 'Hubbard.Ward.Geometry.spin_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakRotation.lean:184:0: 'Hubbard.Ward.Geometry.loop_quaternionic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7407/7558] Built NoGo.WardTorus (1.2s)
+info: NoGo/WardTorus.lean:145:0: 'Hubbard.Ward.Torus.grad_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardTorus.lean:146:0: 'Hubbard.Ward.Torus.grad_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7412/7558] Built NoGo.WardSylvester (993ms)
+info: NoGo/WardSylvester.lean:116:0: 'Hubbard.Ward.TraceJet.phi_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardSylvester.lean:117:0: 'Hubbard.Ward.TraceJet.fourth_gibbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7413/7562] Built NoGo.Twist (711ms)
+info: NoGo/Twist.lean:82:0: 'Hubbard.GraphPair.Reflect.partition_spinful' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/Twist.lean:83:0: 'Hubbard.GraphPair.Reflect.LinkSystem.curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7419/7562] Built NoGo.Products (781ms)
+ℹ [7421/7562] Built NoGo.WeakAxes (1.2s)
+info: NoGo/WeakAxes.lean:120:0: 'Hubbard.Ward.Geometry.lattice_halfComm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakAxes.lean:121:0: 'Hubbard.Ward.Geometry.charge_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7423/7562] Built NoGo.LocalityGraph (1.6s)
+warning: NoGo/LocalityGraph.lean:51:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.MetricGraph.mem_ball`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityGraph.lean:54:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.MetricGraph.self_mem_ball`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityGraph.lean:81:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.MetricGraph.distSet_le`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityGraph.lean:119:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.MetricGraph.dist_le_diam`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityGraph.lean:124:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.MetricGraph.diam_le_iff`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityGraph.lean:246:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: NoGo/LocalityGraph.lean:201:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.MetricGraph.exists_cut_of_diam`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityGraph.lean:513:6: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: NoGo/LocalityGraph.lean:541:12: This simp argument is unused:
+  ZMod.natCast_zmod_val
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/LocalityGraph.lean:609:0: 'Hubbard.Ward.Locality.MetricGraph.exists_cut_of_diam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityGraph.lean:610:0: 'Hubbard.Ward.Locality.MetricGraph.schur_exp_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityGraph.lean:611:0: 'Hubbard.Ward.Locality.torusGraph_polyGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7429/7568] Built NoGo.WardEnvelope (1.0s)
+info: NoGo/WardEnvelope.lean:210:0: 'Hubbard.Ward.Torus.profile_hs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardEnvelope.lean:211:0: 'Hubbard.Ward.Torus.profile_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7433/7568] Built NoGo.Original.Spin (2.9s)
+⚠ [7435/7568] Built NoGo.WardBridgeJet (1.2s)
+warning: NoGo/WardBridgeJet.lean:171:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.TraceJet.starCLM_apply`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/WardBridgeJet.lean:188:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.TraceJet.isHermitian_rho`:
+  [NormedAddCommGroup X]
+  [NormedSpace ℝ X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedAddCommGroup X] [NormedSpace ℝ X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/WardBridgeJet.lean:428:0: 'Hubbard.Ward.TraceJet.delta_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeJet.lean:429:0: 'Hubbard.Ward.TraceJet.isHermitian_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeJet.lean:430:0: 'Hubbard.Ward.TraceJet.taps_eq_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeJet.lean:431:0: 'Hubbard.Ward.TraceJet.kernelsOf_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeJet.lean:432:0: 'Hubbard.Ward.TraceJet.fourth_gibbs_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7437/7568] Built NoGo.Moment (795ms)
+ℹ [7442/7572] Built NoGo.WeakWard (846ms)
+info: NoGo/WeakWard.lean:96:0: 'Hubbard.Ward.Geometry.diagonal_ward' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakWard.lean:97:0: 'Hubbard.Ward.Geometry.ward_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7446/7572] Built NoGo.WardProfile (953ms)
+info: NoGo/WardProfile.lean:120:0: 'Hubbard.Ward.Torus.exact_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardProfile.lean:121:0: 'Hubbard.Ward.Torus.weight_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7447/7572] Built NoGo.SpinComm (899ms)
+ℹ [7449/7576] Built NoGo.TripletNormal (1.1s)
+info: NoGo/TripletNormal.lean:147:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.mixed_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7456/7576] Built NoGo.Upstream (2.5s)
+ℹ [7457/7576] Built NoGo.WardBound (1.0s)
+info: NoGo/WardBound.lean:172:0: 'Hubbard.Ward.Torus.finite_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBound.lean:173:0: 'Hubbard.Ward.Torus.finite_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBound.lean:174:0: 'Hubbard.Ward.Torus.charge_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBound.lean:175:0: 'Hubbard.Ward.Torus.charge_iterated' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7459/7576] Built NoGo.Covariance (1.1s)
+✔ [7460/7576] Built NoGo.PureCoeff (987ms)
+⚠ [7469/7576] Built NoGo.LocalityLR (4.9s)
+warning: NoGo/LocalityLR.lean:72:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalHam.HSub_herm`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityLR.lean:88:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalHam.HRegion_mem`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityLR.lean:97:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalHam.HSub_commute`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityLR.lean:114:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalHam.neg_uniformBound`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityLR.lean:125:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalHam.neg_HSub`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityLR.lean:144:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalHam.touch_strength_le`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/LocalityLR.lean:638:10: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/LocalityLR.lean:737:14: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/LocalityLR.lean:794:10: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/LocalityLR.lean:809:10: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/LocalityLR.lean:872:43: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/LocalityLR.lean:881:8: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/LocalityLR.lean:885:0: 'Hubbard.Ward.Locality.LocalHam.lieb_robinson_interaction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityLR.lean:886:0: 'Hubbard.Ward.Locality.LocalHam.lieb_robinson_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityLR.lean:887:0: 'Hubbard.Ward.Locality.LocalHam.ball_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7471/7576] Built NoGo.WardRemainder (879ms)
+info: NoGo/WardRemainder.lean:112:0: 'Hubbard.Ward.Kernels.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardRemainder.lean:113:0: 'Hubbard.Ward.derived_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7476/7576] Built NoGo.SpinResponsePath (1.4s)
+warning: NoGo/SpinResponsePath.lean:262:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.SpinResponse.state_real_sq_sum`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/SpinResponsePath.lean:474:0: 'Hubbard.Ward.SpinResponse.part_curvature_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponsePath.lean:475:0: 'Hubbard.Ward.SpinResponse.part_curvature_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponsePath.lean:476:0: 'Hubbard.Ward.SpinResponse.part_curvature_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponsePath.lean:477:0: 'Hubbard.Ward.SpinResponse.RealFamily.ray_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponsePath.lean:478:0: 'Hubbard.Ward.SpinResponse.RealFamily.linksResponse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponsePath.lean:479:0: 'Hubbard.Ward.SpinResponse.RealFamily.gibbsCurrent' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7477/7576] Built NoGo.PureInvariant (885ms)
+✔ [7478/7584] Built NoGo.PairCost (1.5s)
+✔ [7482/7584] Built NoGo.Quadrature (971ms)
+✔ [7484/7594] Built NoGo.PairTrial (1000ms)
+⚠ [7488/7594] Built NoGo.SpinResponsePeierls (2.2s)
+warning: NoGo/SpinResponsePeierls.lean:59:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.SpinResponse.bondTerm_zero`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/SpinResponsePeierls.lean:62:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.SpinResponse.bondTerm_neg`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/SpinResponsePeierls.lean:75:28: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/SpinResponsePeierls.lean:75:28: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/SpinResponsePeierls.lean:117:16: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/SpinResponsePeierls.lean:117:16: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/SpinResponsePeierls.lean:122:16: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/SpinResponsePeierls.lean:122:16: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: NoGo/SpinResponsePeierls.lean:125:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.SpinResponse.bondDeriv_zero`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/SpinResponsePeierls.lean:482:0: 'Hubbard.Ward.SpinResponse.AbstractPeierls.ham_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponsePeierls.lean:483:0: 'Hubbard.Ward.SpinResponse.AbstractPeierls.K_spin_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponsePeierls.lean:484:0: 'Hubbard.Ward.SpinResponse.AbstractPeierls.K_gen_pathDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponsePeierls.lean:485:0: 'Hubbard.Ward.SpinResponse.AbstractPeierls.spin_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponsePeierls.lean:486:0: 'Hubbard.Ward.SpinResponse.AbstractPeierls.spin_linksResponse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/SpinResponsePeierls.lean:487:0: 'Hubbard.Ward.SpinResponse.AbstractPeierls.spin_gibbsCurrent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponsePeierls.lean:488:0: 'Hubbard.Ward.SpinResponse.AbstractPeierls.charge_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7491/7596] Built NoGo.Support (957ms)
+ℹ [7498/7596] Built NoGo.WardBridgeComplex (2.8s)
+info: NoGo/WardBridgeComplex.lean:665:0: 'Hubbard.Ward.edgeFour_swap13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeComplex.lean:666:0: 'Hubbard.Ward.edgeFour_swap24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeComplex.lean:667:0: 'Hubbard.Ward.fourth_gibbs_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeComplex.lean:668:0: 'Hubbard.Ward.coupled_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeComplex.lean:669:0: 'Hubbard.Ward.fourthLower_of_diagonalWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7500/7596] Built NoGo.PairMoment (819ms)
+ℹ [7502/7696] Built NoGo.TripletPH (901ms)
+info: NoGo/TripletPH.lean:148:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.pair_ph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/TripletPH.lean:149:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.tensor_ph' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7510/7696] Built NoGo.Range (989ms)
+ℹ [7513/7696] Built NoGo.WardBridgeTaylor (1.3s)
+info: NoGo/WardBridgeTaylor.lean:428:0: 'Hubbard.Ward.TraceJet.second_taylor_along' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeTaylor.lean:429:0: 'Hubbard.Ward.TraceJet.mixed_taylor_along' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7514/7696] Built NoGo.BilinearLocalAlgebra (837ms)
+info: NoGo/BilinearLocalAlgebra.lean:61:0: 'Hubbard.Ward.Locality.bilinearLocalAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7515/7696] Built NoGo.SpinResponseFock (2.6s)
+warning: NoGo/SpinResponseFock.lean:992:26: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/SpinResponseFock.lean:992:52: Variable name `j` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _j
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: NoGo/SpinResponseFock.lean:1146:0: 'Hubbard.Ward.SpinResponse.toMat_thermal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseFock.lean:1147:0: 'Hubbard.Ward.SpinResponse.part_eq_thermalZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseFock.lean:1148:0: 'Hubbard.Ward.SpinResponse.norm_toMat_cre_ann_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseFock.lean:1149:0: 'Hubbard.Ward.SpinResponse.adjointBy_gaugeDiag_cre_ann' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseFock.lean:1150:0: 'Hubbard.Ward.SpinResponse.spinFlipOp_cre_ann' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseFock.lean:1151:0: 'Hubbard.Ward.SpinResponse.fockPeierls_spinZ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseFock.lean:1152:0: 'Hubbard.Ward.SpinResponse.fockPeierls_chargeZ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseFock.lean:1153:0: 'Hubbard.Ward.SpinResponse.fockPeierls_reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseFock.lean:1154:0: 'Hubbard.Ward.SpinResponse.fockPeierls_charge_le_four_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7516/7696] Built NoGo.FockSector (1.2s)
+info: NoGo/FockSector.lean:564:0: 'Hubbard.GraphPair.Reflect.restrict_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/FockSector.lean:565:0: 'Hubbard.GraphPair.Reflect.commute_totalN_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/FockSector.lean:566:0: 'Hubbard.GraphPair.Reflect.preserves_phys' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7517/7696] Built NoGo.WeakInterpolation (1.4s)
+info: NoGo/WeakInterpolation.lean:124:0: 'Hubbard.Ward.Weak.adj_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakInterpolation.lean:125:0: 'Hubbard.Ward.Weak.scale_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakInterpolation.lean:126:0: 'Hubbard.Ward.Weak.scale_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7518/7696] Built NoGo.WeakJoinCAR (1.7s)
+info: NoGo/WeakJoinCAR.lean:745:0: 'Hubbard.Ward.Weak.concrete_car' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinCAR.lean:746:0: 'Hubbard.Ward.Weak.CARFamily.exp_quadGen_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinCAR.lean:747:0: 'Hubbard.Ward.Weak.CARFamily.norm_bilin_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7519/7696] Built NoGo.KernelJetCongr (1.1s)
+warning: NoGo/KernelJetCongr.lean:95:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.TraceJet.kernelsOf_jet_congr`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/KernelJetCongr.lean:115:0: 'Hubbard.Ward.TraceJet.kernelsOf_jet_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7520/7696] Built NoGo.KernelPrecomp (1.0s)
+warning: NoGo/KernelPrecomp.lean:37:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.TraceJet.kernelsOf_precompCLM`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/KernelPrecomp.lean:59:0: 'Hubbard.Ward.TraceJet.delta_precompCLM' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/KernelPrecomp.lean:60:0: 'Hubbard.Ward.TraceJet.phi_precompCLM' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/KernelPrecomp.lean:61:0: 'Hubbard.Ward.TraceJet.kernelsOf_precompCLM' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7521/7696] Built NoGo.PairSpin (918ms)
+ℹ [7534/7698] Built NoGo.DensitySecant (1.2s)
+info: NoGo/DensitySecant.lean:263:0: 'Hubbard.Density.even_strictConvex_gap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensitySecant.lean:264:0: 'Hubbard.Density.abs_lt_of_secants' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensitySecant.lean:265:0: 'Hubbard.Density.uniform_tendsto_of_lipschitz_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensitySecant.lean:266:0: 'Hubbard.Density.uniform_secants_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensitySecant.lean:267:0: 'Hubbard.Density.uniform_mu_localization' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7536/7698] Built NoGo.WeakJoinBridge (3.3s)
+warning: NoGo/WeakJoinBridge.lean:853:47: This simp argument is unused:
+  J_add_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Kernels.eval, Jet4.raw, Jet4.m₁₂, Jet4.m₃, Jet4.m₄, Jet4.m₃₄', P2, W_add, W2_add1, W3_add1,
+    W3_add3, W4_add1, J_add_right, smul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakJoinBridge.lean:860:52: This simp argument is unused:
+  J_add_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Kernels.eval, Jet4.raw, Jet4.m₁₂, Jet4.m₃, Jet4.m₄, Jet4.m₃₄', P2, W_smul, W2_smul1, W3_smul1,
+    W3_smul3, W4_smul1, J_add_right, J_smul_left, J_smul_right, smul_add, smul_comm z]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakJoinBridge.lean:861:4: This simp argument is unused:
+  J_smul_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Kernels.eval, Jet4.raw, Jet4.m₁₂, Jet4.m₃, Jet4.m₄, Jet4.m₃₄', P2, W_smul, W2_smul1, W3_smul1,
+    W3_smul3, W4_smul1, J_add_left, J_add_right, J_smul_right, smul_add, smul_comm z]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakJoinBridge.lean:874:62: This simp argument is unused:
+  J_add_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Kernels.eval, Jet4.raw, Jet4.m₁₂, Jet4.m₃, Jet4.m₄, Jet4.m₃₄', P2, W_smul, W2_smul1, W2_smul2,
+    W3_smul2, W3_smul3, W4_smul2, J_add_right, J_smul_left, J_smul_right, smul_add, smul_comm z]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakJoinBridge.lean:888:62: This simp argument is unused:
+  J_add_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Kernels.eval, Jet4.raw, Jet4.m₁₂, Jet4.m₃, Jet4.m₄, Jet4.m₃₄', P2, W_smul, W2_smul1, W2_smul2,
+    W3_smul1, W3_smul3, W4_smul3, J_add_right, J_smul_left, J_smul_right, smul_add, smul_comm z]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakJoinBridge.lean:902:52: This simp argument is unused:
+  J_add_left
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Kernels.eval, Jet4.raw, Jet4.m₁₂, Jet4.m₃, Jet4.m₄, Jet4.m₃₄', P2, W_smul, W2_smul2, W3_smul2,
+    W3_smul3, W4_smul4, J_add_right, J_smul_left, J_smul_right, smul_add, smul_comm z]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/WeakJoinBridge.lean:1142:0: 'Hubbard.Ward.Bridge.mixed_taylor_of_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinBridge.lean:1143:0: 'Hubbard.Ward.Bridge.taps_eq_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinBridge.lean:1144:0: 'Hubbard.Ward.Bridge.qbpKernels_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinBridge.lean:1145:0: 'Hubbard.Ward.Bridge.evalRawForm_swap13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinBridge.lean:1146:0: 'Hubbard.Ward.Bridge.evalRawForm_swap24' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinBridge.lean:1147:0: 'Hubbard.Ward.Bridge.bridge_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7538/7700] Built NoGo.TripletMoment (879ms)
+info: NoGo/TripletMoment.lean:132:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.quartic_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7541/7700] Built NoGo.LocalCost (892ms)
+⚠ [7542/7700] Built NoGo.SpinResponseTorus (1.0s)
+warning: NoGo/SpinResponseTorus.lean:276:11: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/SpinResponseTorus.lean:292:11: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/SpinResponseTorus.lean:292:13: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: NoGo/SpinResponseTorus.lean:309:0: 'Hubbard.Ward.SpinResponse.ofReal_probeR' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseTorus.lean:310:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.spin_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseTorus.lean:311:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.charge_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseTorus.lean:312:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseTorus.lean:313:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.spinEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseTorus.lean:314:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.gibbsCurrent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseTorus.lean:315:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.charge_le_four_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseTorus.lean:316:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.volume_of_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseTorus.lean:317:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.finite_spin_of_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/SpinResponseTorus.lean:318:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.finite_charge_of_contacts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/SpinResponseTorus.lean:319:0: 'Hubbard.Ward.SpinResponse.charge_single_of_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseTorus.lean:320:0: 'Hubbard.Ward.SpinResponse.charge_iterated_of_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7543/7700] Built NoGo.WardBridgeLie (1.9s)
+warning: NoGo/WardBridgeLie.lean:84:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.contDiff_linkExp`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/WardBridgeLie.lean:307:2: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/WardBridgeLie.lean:483:0: 'Hubbard.Ward.contDiff_linkExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeLie.lean:484:0: 'Hubbard.Ward.loop_eq_gaugeExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeLie.lean:485:0: 'Hubbard.Ward.pureX_eq_gaugeExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeLie.lean:486:0: 'Hubbard.Ward.ray_z_shift_eq_gaugeExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeLie.lean:487:0: 'Hubbard.Ward.second_partition_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeLie.lean:488:0: 'Hubbard.Ward.current_of_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7544/7700] Built NoGo.FockSectorExp (1.9s)
+info: NoGo/FockSectorExp.lean:205:0: 'Hubbard.GraphPair.Reflect.restrict_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/FockSectorExp.lean:206:0: 'Hubbard.GraphPair.Reflect.sectorZ_eq_trace_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/FockSectorExp.lean:207:0: 'Hubbard.GraphPair.Reflect.thermalZ_eq_trace_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/FockSectorExp.lean:208:0: 'Hubbard.GraphPair.Reflect.thermalZ_phys_eq_trace_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7545/7700] Built NoGo.WeakCarrier (1.1s)
+info: NoGo/WeakCarrier.lean:119:0: 'Hubbard.Ward.Weak.carrier_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakCarrier.lean:120:0: 'Hubbard.Ward.Weak.mode_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakCarrier.lean:121:0: 'Hubbard.Ward.Weak.mode_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7557/7732] Built NoGo.KernelTaylorBasis (1.0s)
+warning: NoGo/KernelTaylorBasis.lean:53:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.TraceJet.realTaylor_finite`:
+  [CompleteSpace Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/KernelTaylorBasis.lean:64:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/KernelTaylorBasis.lean:64:36: `ContinuousMultilinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵M̵u̵l̵t̵i̵l̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+warning: NoGo/KernelTaylorBasis.lean:78:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.TraceJet.realBasis_expansion`:
+  [CompleteSpace Y]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace Y] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/KernelTaylorBasis.lean:122:54: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: NoGo/KernelTaylorBasis.lean:127:29: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/KernelTaylorBasis.lean:128:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: NoGo/KernelTaylorBasis.lean:128:29: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: NoGo/KernelTaylorBasis.lean:154:0: 'Hubbard.Ward.TraceJet.basisTaylor4_complexPoly_realJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7563/7732] Built NoGo.PairReadout (1.1s)
+⚠ [7564/7732] Built NoGo.SpinResponseSU2 (4.5s)
+warning: NoGo/SpinResponseSU2.lean:209:34: This simp argument is unused:
+  Fin.mk_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Fin.sum_univ_two, Matrix.one_apply, ↓reduceIte, one_smul, zero_smul, add_zero, zero_add, number,
+    show (0 : Spin) ≠ 1 by decide, show (1 : Spin) ≠ 0 by decide]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/SpinResponseSU2.lean:766:46: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [az]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/SpinResponseSU2.lean:770:10: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Pi.exp_def, Complex.exp_eq_exp_ℂ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/SpinResponseSU2.lean:848:38: Variable name `hW` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hW
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: NoGo/SpinResponseSU2.lean:888:4: Try this:
+  [apply] abel_nf
+warning: NoGo/SpinResponseSU2.lean:1043:4: Unused tactic linter: `change
+  TraceJet.syl (NormedSpace.exp (Spectral.diag k)) (dress k (adjointBy U B)) =
+    TraceJet.syl (NormedSpace.exp (Spectral.diag k)) (adjointBy U (dress k B))` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: NoGo/SpinResponseSU2.lean:1079:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.SpinResponse.axisCurrent_z_eq`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/SpinResponseSU2.lean:1107:12: This simp argument is unused:
+  map_div₀
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [map_neg, Complex.conj_I]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/SpinResponseSU2.lean:1107:22: This simp argument is unused:
+  map_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [map_div₀, Complex.conj_I]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/SpinResponseSU2.lean:1109:12: This simp argument is unused:
+  map_div₀
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.conj_I]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/SpinResponseSU2.lean:1131:8: automatically included section variable(s) unused in theorem `_private.NoGo.SpinResponseSU2.0.Hubbard.Ward.SpinResponse.adjointBy_axisCurrent`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/SpinResponseSU2.lean:1241:0: 'Hubbard.Ward.SpinResponse.cre_ann_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseSU2.lean:1242:0: 'Hubbard.Ward.SpinResponse.adjointBy_siteU_densityInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseSU2.lean:1243:0: 'Hubbard.Ward.SpinResponse.adjointBy_siteU_hopMat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseSU2.lean:1244:0: 'Hubbard.Ward.SpinResponse.su2W_symmetries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseSU2.lean:1245:0: 'Hubbard.Ward.SpinResponse.su2W_planePath' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseSU2.lean:1246:0: 'Hubbard.Ward.SpinResponse.su2W_secondTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpinResponseSU2.lean:1247:0: 'Hubbard.Ward.SpinResponse.axisCurrent_gibbsCurrent_x_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7565/7732] Built NoGo.TripletCovariance (891ms)
+info: NoGo/TripletCovariance.lean:164:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.center_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7566/7732] Built NoGo.Compressibility (1.5s)
+warning: NoGo/Compressibility.lean:30:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.halfWeight_star`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/Compressibility.lean:36:39: This simp argument is unused:
+  Matrix.diagonal_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [halfWeight, Matrix.star_apply, h, Ne.symm h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/Compressibility.lean:102:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.balance_herm`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/Compressibility.lean:174:31: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: NoGo/Compressibility.lean:241:0: 'Hubbard.Ward.Compressibility.partner_mul_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/Compressibility.lean:242:0: 'Hubbard.Ward.Compressibility.kms_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/Compressibility.lean:243:0: 'Hubbard.Ward.Compressibility.balanceSum_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/Compressibility.lean:244:0: 'Hubbard.Ward.Compressibility.balance_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7567/7732] Built NoGo.Boost (1.4s)
+⚠ [7568/7732] Built NoGo.WardBridgeWard (2.5s)
+warning: NoGo/WardBridgeWard.lean:358:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.GaugeModel.W_linkExp_diag`:
+  [Nonempty ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/WardBridgeWard.lean:384:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.GaugeModel.Zs_eq_diag`:
+  [Nonempty ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/WardBridgeWard.lean:430:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.GaugeModel.zPath_even`:
+  [Nonempty ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/WardBridgeWard.lean:576:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.GaugeModel.conjugate_diag`:
+  [Nonempty ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/WardBridgeWard.lean:876:0: 'Hubbard.Ward.edgeSum_cross_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeWard.lean:877:0: 'Hubbard.Ward.coupled_lower_of_weakWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeWard.lean:878:0: 'Hubbard.Ward.GaugeModel.diagonalWard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeWard.lean:879:0: 'Hubbard.Ward.GaugeModel.response' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeWard.lean:880:0: 'Hubbard.Ward.GaugeModel.currents_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeWard.lean:881:0: 'Hubbard.Ward.GaugeModel.spinCurvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeWard.lean:882:0: 'Hubbard.Ward.GaugeModel.fourthLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeWard.lean:883:0: 'Hubbard.Ward.GaugeModel.finite_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeWard.lean:884:0: 'Hubbard.Ward.GaugeModel.finite_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeWard.lean:885:0: 'Hubbard.Ward.charge_single_of_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WardBridgeWard.lean:886:0: 'Hubbard.Ward.charge_iterated_of_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7569/7732] Built NoGo.FockSectorNorm (1.3s)
+warning: NoGo/FockSectorNorm.lean:140:42: This simp argument is unused:
+  sq_nonneg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hP, hQ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/FockSectorNorm.lean:180:78: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: NoGo/FockSectorNorm.lean:180:74: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: NoGo/FockSectorNorm.lean:180:78: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: NoGo/FockSectorNorm.lean:241:12: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Complex.mul_re]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/FockSectorNorm.lean:504:0: 'Hubbard.GraphPair.Reflect.norm_restrict_le_of_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/FockSectorNorm.lean:505:0: 'Hubbard.GraphPair.Reflect.norm_restrict_le_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/FockSectorNorm.lean:506:0: 'Hubbard.GraphPair.Reflect.restrict_phys_isHermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/FockSectorNorm.lean:507:0: 'Hubbard.GraphPair.Reflect.restrict_unitary_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/FockSectorNorm.lean:508:0: 'Hubbard.GraphPair.Reflect.sectorZ_unitary_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/FockSectorNorm.lean:509:0: 'Hubbard.GraphPair.Reflect.thermalZ_unitary_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7582/7736] Built NoGo.LocalityGraded (4.8s)
+warning: NoGo/LocalityGraded.lean:24:8: automatically included section variable(s) unused in theorem `_private.NoGo.LocalityGraded.0.Hubbard.Ward.Locality.acmt_smul_left`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityGraded.lean:46:8: automatically included section variable(s) unused in theorem `_private.NoGo.LocalityGraded.0.Hubbard.Ward.Locality.continuous_acmt_right`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityGraded.lean:383:57: Variable name `hdisj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hdisj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: NoGo/LocalityGraded.lean:524:0: 'Hubbard.Ward.Locality.acmt_heis_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityGraded.lean:525:0: 'Hubbard.Ward.Locality.LocalHam.lieb_robinson_interaction_of_commutes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/LocalityGraded.lean:526:0: 'Hubbard.Ward.Locality.LocalHam.lieb_robinson_anticommutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7584/7736] Built NoGo.WeakProfile (1.1s)
+info: NoGo/WeakProfile.lean:129:0: 'Hubbard.Ward.Weak.interp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakProfile.lean:130:0: 'Hubbard.Ward.Weak.pair_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakProfile.lean:131:0: 'Hubbard.Ward.Weak.exact_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7585/7736] Built NoGo.PhysicalLocalAlgebra (945ms)
+warning: NoGo/PhysicalLocalAlgebra.lean:26:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/PhysicalLocalAlgebra.lean:26:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: NoGo/PhysicalLocalAlgebra.lean:67:0: 'Hubbard.Ward.Locality.sectorLocalAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalLocalAlgebra.lean:68:0: 'Hubbard.Ward.Locality.sectorChargeProduct_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7586/7736] Built NoGo.PairExclude (1.9s)
+✔ [7588/7736] Built NoGo.Exclusion (937ms)
+⚠ [7598/7736] Built NoGo.PhysicalGaugeModel (1.4s)
+warning: NoGo/PhysicalGaugeModel.lean:53:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/PhysicalGaugeModel.lean:48:8: automatically included section variable(s) unused in theorem `_private.NoGo.PhysicalGaugeModel.0.Hubbard.Ward.SpinResponse.linkExp_genDir`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/PhysicalGaugeModel.lean:68:30: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/PhysicalGaugeModel.lean:70:30: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/PhysicalGaugeModel.lean:68:30: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [linkExp_genDir, Pi.single_eq_same]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/PhysicalGaugeModel.lean:73:8: automatically included section variable(s) unused in theorem `_private.NoGo.PhysicalGaugeModel.0.Hubbard.Ward.SpinResponse.linkExp_genDeriv2`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/PhysicalGaugeModel.lean:100:36: This simp argument is unused:
+  Finset.sum_ite_eq'
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.one_apply, ite_smul, Finset.sum_ite_eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/PhysicalGaugeModel.lean:152:30: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/PhysicalGaugeModel.lean:283:0: 'Hubbard.Ward.SpinResponse.actualGaugeModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7599/7736] Built NoGo.WeakAugment (901ms)
+info: NoGo/WeakAugment.lean:148:0: 'Hubbard.Ward.Weak.sq_aug' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakAugment.lean:149:0: 'Hubbard.Ward.Weak.aug_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakAugment.lean:150:0: 'Hubbard.Ward.Weak.aug_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7600/7736] Built NoGo.WeakJoinNambu (4.3s)
+warning: NoGo/WeakJoinNambu.lean:168:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Weak.tail_ne_head`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/WeakJoinNambu.lean:275:17: This simp argument is unused:
+  Matrix.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [P, hk.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakJoinNambu.lean:526:25: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [siteBilin, Fin.sum_univ_two, σz, Matrix.of_apply, Matrix.cons_val_zero, Matrix.cons_val_one,
+    zero_smul, one_smul, neg_one_smul, add_zero, zero_add, hdown]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakJoinNambu.lean:542:27: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [siteBilin, Fin.sum_univ_two, σz, Matrix.of_apply, Matrix.cons_val_zero, Matrix.cons_val_one,
+    zero_smul, one_smul, neg_one_smul, add_zero, zero_add, n0, n1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakJoinNambu.lean:779:49: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [auxHopEdge, hM_eq, siteBilin, Fin.sum_univ_two, Matrix.diagonal_apply, zero_ne_one, one_ne_zero,
+    ite_true, ite_false, zero_smul, add_zero, zero_add, Matrix.cons_val_zero, Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakJoinNambu.lean:749:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: NoGo/WeakJoinNambu.lean:748:77: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: NoGo/WeakJoinNambu.lean:749:10: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: NoGo/WeakJoinNambu.lean:1059:0: 'Hubbard.Ward.Weak.H_phys_eq_H_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinNambu.lean:1060:0: 'Hubbard.Ward.Weak.H_aux_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinNambu.lean:1061:0: 'Hubbard.Ward.Weak.W_link_symmetries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinNambu.lean:1062:0: 'Hubbard.Ward.Weak.Z_link_charge_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinNambu.lean:1063:0: 'Hubbard.Ward.Weak.Z_phys_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7601/7744] Built NoGo.PairWeight (782ms)
+ℹ [7610/7744] Built NoGo.WeakPeierls (950ms)
+info: NoGo/WeakPeierls.lean:127:0: 'Hubbard.Ward.Weak.lineInt_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakPeierls.lean:128:0: 'Hubbard.Ward.Weak.probe_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakPeierls.lean:129:0: 'Hubbard.Ward.Weak.exact_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7611/7744] Built NoGo.Trial (877ms)
+ℹ [7613/7744] Built NoGo.WeakModes (1.1s)
+info: NoGo/WeakModes.lean:126:0: 'Hubbard.Ward.Weak.profile_hs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakModes.lean:127:0: 'Hubbard.Ward.Weak.profile_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7618/7787] Built NoGo.DensityStrip (2.1s)
+info: NoGo/DensityStrip.lean:493:0: 'Hubbard.Density.strip_eq_zero_of_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityStrip.lean:494:0: 'Hubbard.Density.strip_eq_zero_of_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityStrip.lean:495:0: 'Hubbard.Density.kms_inconsistent_of_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityStrip.lean:496:0: 'Hubbard.Density.VariationalKMS.strictConvexOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityStrip.lean:497:0: 'Hubbard.Density.VariationalKMS.even_gap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7623/7787] Built NoGo.PairUniform (960ms)
+⚠ [7625/7787] Built NoGo.LocalityQBP (2.7s)
+info: NoGo/LocalityQBP.lean:82:13: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: NoGo/LocalityQBP.lean:82:4: Unused tactic linter: `congr 1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: NoGo/LocalityQBP.lean:94:36: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: NoGo/LocalityQBP.lean:94:27: Unused tactic linter: `congr 1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: NoGo/LocalityQBP.lean:125:24: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/LocalityQBP.lean:131:24: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: NoGo/LocalityQBP.lean:125:4: Unused tactic linter: `congr 1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: NoGo/LocalityQBP.lean:131:4: Unused tactic linter: `congr 1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: NoGo/LocalityQBP.lean:386:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/LocalityQBP.lean:1078:0: 'Hubbard.Ward.Locality.integral_qbpKernel_cexp_eq_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityQBP.lean:1079:0: 'Hubbard.Ward.Locality.phi_eq_qbpInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityQBP.lean:1080:0: 'Hubbard.Ward.Locality.qbpInt_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7627/7787] Built NoGo.Composite (1.1s)
+ℹ [7631/7787] Built NoGo.WeakBound (1.3s)
+info: NoGo/WeakBound.lean:162:0: 'Hubbard.Ward.Weak.family_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakBound.lean:163:0: 'Hubbard.Ward.Weak.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakBound.lean:164:0: 'Hubbard.Ward.Weak.finite_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakBound.lean:165:0: 'Hubbard.Ward.Weak.charge_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7635/7787] Built NoGo.WeakJoinResponse (1.9s)
+warning: NoGo/WeakJoinResponse.lean:524:59: Variable name `hβ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hβ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: NoGo/WeakJoinResponse.lean:638:0: 'Hubbard.Ward.Weak.W_link_secondTaylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinResponse.lean:639:0: 'Hubbard.Ward.Weak.chargeR_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinResponse.lean:640:0: 'Hubbard.Ward.Weak.phys_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinResponse.lean:641:0: 'Hubbard.Ward.Weak.phys_probe_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7639/7787] Built NoGo.CompressibilityBounds (1.2s)
+info: NoGo/CompressibilityBounds.lean:73:0: 'Hubbard.Ward.Compressibility.partner_mul_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/CompressibilityBounds.lean:74:0: 'Hubbard.Ward.Compressibility.kms_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/CompressibilityBounds.lean:75:0: 'Hubbard.Ward.Compressibility.balanceSum_variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/CompressibilityBounds.lean:76:0: 'Hubbard.Ward.Compressibility.balanceSum_charge_CS' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7642/7787] Built NoGo.SpectralMass (1.3s)
+warning: NoGo/SpectralMass.lean:30:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.filt_add`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/SpectralMass.lean:33:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.filt_sub`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/SpectralMass.lean:36:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.filt_smul`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/SpectralMass.lean:110:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.filt_mass_lower`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/SpectralMass.lean:121:65: This simp argument is unused:
+  ← Finset.sum_div
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mul_sub, Finset.sum_sub_distrib, Finset.mul_sum]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/SpectralMass.lean:162:0: 'Hubbard.Ward.Compressibility.filt_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpectralMass.lean:163:0: 'Hubbard.Ward.Compressibility.filt_mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/SpectralMass.lean:164:0: 'Hubbard.Ward.Compressibility.car_mass_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7643/7787] Built NoGo.DensityThermo (2.5s)
+info: NoGo/DensityThermo.lean:349:22: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/DensityThermo.lean:1034:0: 'Hubbard.Density.partOp_mono_posSemidef' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityThermo.lean:1035:0: 'Hubbard.Density.gcPressure_lip_pert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityThermo.lean:1036:0: 'Hubbard.Density.pressure_hasDerivAt_temp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityThermo.lean:1037:0: 'Hubbard.Density.pressure_lip_temp_log4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityThermo.lean:1038:0: 'Hubbard.Density.pressure_hasDerivAt_mu' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityThermo.lean:1039:0: 'Hubbard.Density.meanCharge_hasDerivAt_mu' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityThermo.lean:1040:0: 'Hubbard.Density.pressure_strictConvexOn_mu' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityThermo.lean:1041:0: 'Hubbard.Density.existsUnique_mu_of_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityThermo.lean:1042:0: 'Hubbard.Density.gcPressure_even_of_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityThermo.lean:1043:0: 'Hubbard.Density.finite_gibbs_isKMS' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7644/7787] Built NoGo.TripletBarrier (1.0s)
+info: NoGo/TripletBarrier.lean:181:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.mixed_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7645/7787] Built NoGo.Gram (1.1s)
+⚠ [7650/7787] Built NoGo.LocalityDiff (2.3s)
+warning: NoGo/LocalityDiff.lean:33:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.norm_sub_le_of_deriv_le`:
+  [CompleteSpace E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityDiff.lean:538:18: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/LocalityDiff.lean:538:31: Variable name `hM'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: NoGo/LocalityDiff.lean:763:0: 'Hubbard.Ward.Locality.deriv1_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityDiff.lean:764:0: 'Hubbard.Ward.Locality.deriv2_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityDiff.lean:765:0: 'Hubbard.Ward.Locality.deriv3_of_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityDiff.lean:766:0: 'Hubbard.Ward.Locality.interp_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityDiff.lean:767:0: 'Hubbard.Ward.Locality.qbp_polydisc_deriv4_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7651/7787] Built NoGo.WeakPhysicalLocalAlgebra (825ms)
+warning: NoGo/WeakPhysicalLocalAlgebra.lean:23:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/WeakPhysicalLocalAlgebra.lean:23:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: NoGo/WeakPhysicalLocalAlgebra.lean:51:0: 'Hubbard.Ward.Weak.nambuBilinear_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakPhysicalLocalAlgebra.lean:52:0: 'Hubbard.Ward.Weak.nambuLocalAlgebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakPhysicalLocalAlgebra.lean:53:0: 'Hubbard.Ward.Weak.nambuBilinear_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakPhysicalLocalAlgebra.lean:54:0: 'Hubbard.Ward.Weak.siteBilin_diag_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7655/7787] Built NoGo.DensityBKT (1.4s)
+info: NoGo/DensityBKT.lean:397:0: 'Hubbard.Density.logBound_mono_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityBKT.lean:398:0: 'Hubbard.Density.iterated_weak_limsup_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityBKT.lean:399:0: 'Hubbard.Density.ConventionalBKT.temp_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityBKT.lean:400:0: 'Hubbard.Density.ConventionalBKT.stiffness_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityBKT.lean:401:0: 'Hubbard.Density.not_conventionalBKT_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityBKT.lean:402:0: 'Hubbard.Density.tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7658/7787] Built NoGo.FilteredRowBound (911ms)
+warning: NoGo/FilteredRowBound.lean:42:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.balance_comm_bound`:
+  [Fintype M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/FilteredRowBound.lean:86:44: Variable name `hR` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hR
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: NoGo/FilteredRowBound.lean:109:0: 'Hubbard.Ward.Compressibility.balanceSum_variance_row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7659/7787] Built NoGo.TripletSynthesis (1.4s)
+info: NoGo/TripletSynthesis.lean:200:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.small_of_synth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7660/7787] Built NoGo.DensityHubbard (2.8s)
+info: NoGo/DensityHubbard.lean:1037:0: 'Hubbard.Density.car_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityHubbard.lean:1038:0: 'Hubbard.Density.car_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityHubbard.lean:1039:0: 'Hubbard.Density.norm_hubbardDiag_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityHubbard.lean:1040:0: 'Hubbard.Density.hubbard_pressure_lip_temp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityHubbard.lean:1041:0: 'Hubbard.Density.hubbard_pressure_lip_t'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityHubbard.lean:1042:0: 'Hubbard.Density.hubbard_pressure_strictConvex_mu' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityHubbard.lean:1043:0: 'Hubbard.Density.hubbard_existsUnique_mu' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityHubbard.lean:1044:0: 'Hubbard.Density.hubbard_pressure_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityHubbard.lean:1045:0: 'Hubbard.Density.hubbard_heisenberg_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityHubbard.lean:1046:0: 'Hubbard.Density.hubbard_meanCharge_hasDerivAt_var' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityHubbard.lean:1047:0: 'Hubbard.Density.hubbard_finite_kms_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityHubbard.lean:1048:0: 'Hubbard.Density.hubbard_periodic_vs_open_pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7661/7787] Built NoGo.PairGram (794ms)
+✔ [7665/7787] Built NoGo.Domination (794ms)
+⚠ [7670/7787] Built NoGo.ExtensiveVariance (875ms)
+warning: NoGo/ExtensiveVariance.lean:14:5: Variable name `hE` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/ExtensiveVariance.lean:36:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.extensive_filtered_mass`:
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/ExtensiveVariance.lean:72:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.norm_sum_positive_state`:
+  [DecidableEq ι]
+  [Nonempty ι]
+  [Nonempty M]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] [Nonempty ι] [Nonempty M] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/ExtensiveVariance.lean:127:0: 'Hubbard.Ward.Compressibility.physical_spectral_var_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7671/7787] Built NoGo.WeakJoinSource (5.7s)
+warning: NoGo/WeakJoinSource.lean:264:24: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/WeakJoinSource.lean:264:43: Variable name `hg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/WeakJoinSource.lean:370:24: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/WeakJoinSource.lean:370:43: Variable name `hg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: NoGo/WeakJoinSource.lean:544:8: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/WeakJoinSource.lean:556:6: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: NoGo/WeakJoinSource.lean:1000:0: 'Hubbard.Ward.Weak.K_diag_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinSource.lean:1001:0: 'Hubbard.Ward.Weak.partition_K_diag_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinSource.lean:1002:0: 'Hubbard.Ward.Weak.partition_K_diag_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinSource.lean:1003:0: 'Hubbard.Ward.Weak.norm_K2_axis_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinSource.lean:1004:0: 'Hubbard.Ward.Weak.qbpKernels_currents' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7672/7787] Built NoGo.DensityFilteredRows (827ms)
+info: NoGo/DensityFilteredRows.lean:110:0: 'Hubbard.Ward.Compressibility.physicalGaussian_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFilteredRows.lean:111:0: 'Hubbard.Ward.Compressibility.physicalMode_exp_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFilteredRows.lean:112:0: 'Hubbard.Ward.Compressibility.physical_filtered_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFilteredRows.lean:113:0: 'Hubbard.Ward.Compressibility.physical_filtered_balance_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [7673/7787] Built NoGo.LocalityQuasi (2.5s)
+warning: NoGo/LocalityQuasi.lean:381:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalGaugeFamily.H_smooth`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityQuasi.lean:387:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalGaugeFamily.HRegion_smooth`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/LocalityQuasi.lean:628:0: 'Hubbard.Ward.Locality.QuasiLocal.cmt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityQuasi.lean:629:0: 'Hubbard.Ward.Locality.LocalGaugeFamily.kernels_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityQuasi.lean:630:0: 'Hubbard.Ward.Locality.LocalGaugeFamily.eval_eq_taps' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7674/7787] Built NoGo.TripletReadout (1.2s)
+info: NoGo/TripletReadout.lean:201:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.Law.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/TripletReadout.lean:202:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.Law.gram_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7677/7787] Built NoGo.PhysicalSpectralBridge (1.1s)
+warning: NoGo/PhysicalSpectralBridge.lean:60:56: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Y, star_sub, star_smul, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/PhysicalSpectralBridge.lean:69:4: This simp argument is unused:
+  smul_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Y, sub_mul, mul_sub, smul_mul_assoc, mul_smul_comm, one_mul, mul_one, map_sub, map_smul,
+    smul_eq_mul, state_one, Complex.sub_re, Complex.mul_re, Complex.ofReal_re, Complex.ofReal_im, zero_mul, sub_zero,
+    mul_zero, one_mul, mul_one, hXm, hXX]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/PhysicalSpectralBridge.lean:214:0: 'Hubbard.Ward.Compressibility.Physical.pull_state_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalSpectralBridge.lean:215:0: 'Hubbard.Ward.Compressibility.Physical.pull_centered_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/PhysicalSpectralBridge.lean:216:0: 'Hubbard.Ward.Compressibility.Physical.pull_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalSpectralBridge.lean:217:0: 'Hubbard.Ward.Compressibility.Physical.pull_heis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalSpectralBridge.lean:218:0: 'Hubbard.Ward.Compressibility.Physical.hubbardSpectral_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/PhysicalSpectralBridge.lean:219:0: 'Hubbard.Ward.Compressibility.Physical.hubbardSpectral_ann_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/PhysicalSpectralBridge.lean:220:0: 'Hubbard.Ward.Compressibility.Physical.hubbardSpectral_cre_charge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/PhysicalSpectralBridge.lean:221:0: 'Hubbard.Ward.Compressibility.Physical.hubbardSpectral_car_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [7682/7787] Built NoGo.DensityFockBridge (2.1s)
+warning: NoGo/DensityFockBridge.lean:36:52: This simp argument is unused:
+  Finset.mem_map_equiv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [occupationEquiv, Equiv.finsetCongr_apply, Fin.lt_def, modeEquiv_val]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DensityFockBridge.lean:48:52: `Matrix.reindexAlgEquiv_apply` has been deprecated: Use `Matrix.coe_reindexAlgEquiv` instead
+
+Note: The updated constant has a different type:
+  ∀ {m : Type u_1} {n : Type u_2} (R : Type u_9) (A : Type u_10) [inst : Fintype n] [inst_1 : Fintype m]
+    [inst_2 : AddCommMonoid A] [inst_3 : Mul A] [inst_4 : SMul R A] (e : m ≃ n),
+    ⇑(reindexAlgEquiv R A e) = ⇑(reindex e e)
+instead of
+  ∀ {m : Type u_1} {n : Type u_2} (R : Type u_9) (A : Type u_10) [inst : Fintype n] [inst_1 : Fintype m]
+    [inst_2 : AddCommMonoid A] [inst_3 : Mul A] [inst_4 : SMul R A] (e : m ≃ n) (M : Matrix m m A),
+    (reindexAlgEquiv R A e) M = (reindex e e) M
+warning: NoGo/DensityFockBridge.lean:51:52: This simp argument is unused:
+  Finset.mem_map_equiv
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [occupationEquiv, Equiv.finsetCongr_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DensityFockBridge.lean:68:19: `Matrix.reindexAlgEquiv_apply` has been deprecated: Use `Matrix.coe_reindexAlgEquiv` instead
+
+Note: The updated constant has a different type:
+  ∀ {m : Type u_1} {n : Type u_2} (R : Type u_9) (A : Type u_10) [inst : Fintype n] [inst_1 : Fintype m]
+    [inst_2 : AddCommMonoid A] [inst_3 : Mul A] [inst_4 : SMul R A] (e : m ≃ n),
+    ⇑(reindexAlgEquiv R A e) = ⇑(reindex e e)
+instead of
+  ∀ {m : Type u_1} {n : Type u_2} (R : Type u_9) (A : Type u_10) [inst : Fintype n] [inst_1 : Fintype m]
+    [inst_2 : AddCommMonoid A] [inst_3 : Mul A] [inst_4 : SMul R A] (e : m ≃ n) (M : Matrix m m A),
+    (reindexAlgEquiv R A e) M = (reindex e e) M
+warning: NoGo/DensityFockBridge.lean:68:49: This simp argument is unused:
+  Matrix.conjTranspose_reindex
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [reindexOp, Matrix.reindexAlgEquiv_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DensityFockBridge.lean:93:20: `Matrix.reindexAlgEquiv_apply` has been deprecated: Use `Matrix.coe_reindexAlgEquiv` instead
+
+Note: The updated constant has a different type:
+  ∀ {m : Type u_1} {n : Type u_2} (R : Type u_9) (A : Type u_10) [inst : Fintype n] [inst_1 : Fintype m]
+    [inst_2 : AddCommMonoid A] [inst_3 : Mul A] [inst_4 : SMul R A] (e : m ≃ n),
+    ⇑(reindexAlgEquiv R A e) = ⇑(reindex e e)
+instead of
+  ∀ {m : Type u_1} {n : Type u_2} (R : Type u_9) (A : Type u_10) [inst : Fintype n] [inst_1 : Fintype m]
+    [inst_2 : AddCommMonoid A] [inst_3 : Mul A] [inst_4 : SMul R A] (e : m ≃ n) (M : Matrix m m A),
+    (reindexAlgEquiv R A e) M = (reindex e e) M
+warning: NoGo/DensityFockBridge.lean:113:12: This simp argument is unused:
+  map_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hubbardH0, hubbardDiag, totalCharge, map_add, map_sub, map_neg, reindex_rsmul, map_sum, map_mul,
+    reindex_siteCharge, reindex_hopTerm, H_phys, physHopEdge, hopCoeff, Complex.ofReal_zero, zero_mul, mul_zero,
+    Complex.exp_zero, mul_one, map_neg, Complex.star_def, Complex.conj_ofReal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DensityFockBridge.lean:118:33: This simp argument is unused:
+  Complex.ofReal_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Complex.coe_smul, map_smul, map_sum, map_mul, reindex_siteCharge, reindex_hopTerm, map_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DensityFockBridge.lean:118:53: This simp argument is unused:
+  map_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Complex.coe_smul, Complex.ofReal_neg, map_sum, map_mul, reindex_siteCharge, reindex_hopTerm,
+    map_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DensityFockBridge.lean:118:63: This simp argument is unused:
+  map_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Complex.coe_smul, Complex.ofReal_neg, map_smul, map_mul, reindex_siteCharge, reindex_hopTerm,
+    map_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DensityFockBridge.lean:118:71: This simp argument is unused:
+  map_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Complex.coe_smul, Complex.ofReal_neg, map_smul, map_sum, reindex_siteCharge, reindex_hopTerm,
+    map_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DensityFockBridge.lean:119:4: This simp argument is unused:
+  reindex_siteCharge
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Complex.coe_smul, Complex.ofReal_neg, map_smul, map_sum, map_mul, reindex_hopTerm, map_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DensityFockBridge.lean:119:23: This simp argument is unused:
+  reindex_hopTerm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Complex.coe_smul, Complex.ofReal_neg, map_smul, map_sum, map_mul, reindex_siteCharge, map_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DensityFockBridge.lean:119:39: This simp argument is unused:
+  map_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [← Complex.coe_smul, Complex.ofReal_neg, map_smul, map_sum, map_mul, reindex_siteCharge,
+    reindex_hopTerm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DensityFockBridge.lean:120:75: This simp argument is unused:
+  smul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.smul_sum, Finset.sum_add_distrib, Finset.sum_neg_distrib, neg_smul, sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DensityFockBridge.lean:121:4: This simp argument is unused:
+  neg_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.smul_sum, Finset.sum_add_distrib, Finset.sum_neg_distrib, smul_neg, sub_eq_add_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/DensityFockBridge.lean:135:0: 'Hubbard.Density.FockBridge.reindex_hubbard_zeroField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFockBridge.lean:136:0: 'Hubbard.Density.FockBridge.zeroField_pressure_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFockBridge.lean:137:0: 'Hubbard.Density.FockBridge.reindex_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFockBridge.lean:138:0: 'Hubbard.Density.FockBridge.reindex_cre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFockBridge.lean:139:0: 'Hubbard.Density.FockBridge.reindex_num' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFockBridge.lean:140:0: 'Hubbard.Density.FockBridge.reindex_siteCharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFockBridge.lean:141:0: 'Hubbard.Density.FockBridge.reindex_hopTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFockBridge.lean:142:0: 'Hubbard.Density.FockBridge.reindex_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFockBridge.lean:143:0: 'Hubbard.Density.FockBridge.reindex_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFockBridge.lean:144:0: 'Hubbard.Density.FockBridge.modeEquiv_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFockBridge.lean:145:0: 'Hubbard.Density.FockBridge.occupationEquiv_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFockBridge.lean:146:0: 'Hubbard.Density.FockBridge.reindex_ann' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7685/7787] Built NoGo.DensityMain (1.3s)
+info: NoGo/DensityMain.lean:587:0: 'Hubbard.Density.HubbardThermoLimit.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityMain.lean:588:0: 'Hubbard.Density.HubbardThermoLimit.lip_temp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityMain.lean:589:0: 'Hubbard.Density.HubbardThermoLimit.uniform_tendsto_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityMain.lean:590:0: 'Hubbard.Density.HubbardThermoLimit.strictConvex_mu' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityMain.lean:591:0: 'Hubbard.Density.HubbardThermoLimit.gap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityMain.lean:592:0: 'Hubbard.Density.HubbardThermoLimit.uniform_secants' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityMain.lean:593:0: 'Hubbard.Density.HubbardThermoLimit.uniform_mu_localization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityMain.lean:594:0: 'Hubbard.Density.mean_density_stiffness_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityMain.lean:595:0: 'Hubbard.Density.mean_density_twist_stiffness_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityMain.lean:596:0: 'Hubbard.Density.open_neighborhood_excludes_bkt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityMain.lean:597:0: 'Hubbard.Density.mean_density_excludes_bkt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityMain.lean:598:0: 'Hubbard.Density.mean_density_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityMain.lean:599:0: 'Hubbard.Density.charge2e_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityMain.lean:600:0: 'Hubbard.Density.charge4e_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7686/7787] Built NoGo.PureDominated (1.4s)
+⚠ [7687/7787] Built NoGo.GaussianFilter (1.4s)
+warning: NoGo/GaussianFilter.lean:125:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.spectral_neg_diag_herm`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/GaussianFilter.lean:148:24: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: NoGo/GaussianFilter.lean:148:20: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: NoGo/GaussianFilter.lean:148:24: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: NoGo/GaussianFilter.lean:189:42: This simp argument is unused:
+  smul_mul_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Acmt, mul_smul_comm, smul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/GaussianFilter.lean:189:57: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Acmt, smul_mul_assoc, smul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/GaussianFilter.lean:223:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.acmt_swap`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/GaussianFilter.lean:256:0: 'Hubbard.Ward.Compressibility.gauss_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/GaussianFilter.lean:257:0: 'Hubbard.Ward.Compressibility.timeFilt_eq_filt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/GaussianFilter.lean:258:0: 'Hubbard.Ward.Compressibility.timeFilt_antico_double_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: NoGo/GaussianFilter.lean:262:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.star_filt_neg`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/GaussianFilter.lean:292:0: 'Hubbard.Ward.Compressibility.timeFilt_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/GaussianFilter.lean:293:0: 'Hubbard.Ward.Compressibility.star_filt_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7688/7787] Built NoGo.WeakLocalHam (1.0s)
+info: NoGo/WeakLocalHam.lean:61:0: 'Hubbard.Ward.Weak.weakTerm_herm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakLocalHam.lean:62:0: 'Hubbard.Ward.Weak.weakTerm_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakLocalHam.lean:63:0: 'Hubbard.Ward.Weak.weakLocalHam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakLocalHam.lean:64:0: 'Hubbard.Ward.Weak.weakLocalHam_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7689/7787] Built NoGo.WeakJoinBound (1.1s)
+info: NoGo/WeakJoinBound.lean:176:0: 'Hubbard.Ward.Weak.microscopic_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinBound.lean:177:0: 'Hubbard.Ward.Weak.microscopic_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinBound.lean:178:0: 'Hubbard.Ward.Weak.microscopic_finite_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinBound.lean:179:0: 'Hubbard.Ward.Weak.microscopic_charge_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinBound.lean:180:0: 'Hubbard.Ward.Weak.microscopic_charge_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7690/7787] Built NoGo.WeakRealAnalytic (1.4s)
+info: NoGo/WeakRealAnalytic.lean:72:0: 'Hubbard.Ward.Weak.K_diag_realAnalytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7691/7787] Built NoGo.LocalityTaylor4 (1.1s)
+warning: NoGo/LocalityTaylor4.lean:26:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.taylor4Δ_zero`:
+  [Fintype E]
+  [DecidableEq E]
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [DecidableEq E] [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityTaylor4.lean:35:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.taylor4Δ_holo`:
+  [Fintype E]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityTaylor4.lean:47:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.taylor4Δ_local`:
+  [Fintype V]
+  [DecidableEq V]
+  [Fintype E]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [Fintype E] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityTaylor4.lean:54:8: automatically included section variable(s) unused in theorem `_private.NoGo.LocalityTaylor4.0.Hubbard.Ward.Locality.herm_sum`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityTaylor4.lean:63:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.taylor4Δ_herm`:
+  [Fintype E]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityTaylor4.lean:81:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.taylor4Δ_bound`:
+  [Fintype E]
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityTaylor4.lean:82:13: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/LocalityTaylor4.lean:106:26: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/LocalityTaylor4.lean:147:0: 'Hubbard.Ward.Locality.taylor4Δ_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityTaylor4.lean:148:0: 'Hubbard.Ward.Locality.taylor4Family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityTaylor4.lean:149:0: 'Hubbard.Ward.Locality.taylor4Family_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7692/7787] Built NoGo.PhysicalGaugeLocality (1.9s)
+warning: NoGo/PhysicalGaugeLocality.lean:79:19: This simp argument is unused:
+  Unitary.conjStarAlgAut_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [adjointBy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/PhysicalGaugeLocality.lean:97:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.PhysicalGauge.chargePair_herm`:
+  [DecidablePred P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidablePred P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/PhysicalGaugeLocality.lean:126:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.PhysicalGauge.hop_adjoint`:
+  [DecidablePred P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidablePred P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/PhysicalGaugeLocality.lean:178:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.PhysicalGauge.gaugeDelta_zero`:
+  [DecidablePred P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidablePred P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/PhysicalGaugeLocality.lean:200:20: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/PhysicalGaugeLocality.lean:261:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.PhysicalGauge.hopPhysical_add`:
+  [DecidablePred P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidablePred P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/PhysicalGaugeLocality.lean:314:47: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/PhysicalGaugeLocality.lean:407:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/PhysicalGaugeLocality.lean:407:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/PhysicalGaugeLocality.lean:408:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/PhysicalGaugeLocality.lean:408:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: NoGo/PhysicalGaugeLocality.lean:489:0: 'Hubbard.Ward.Locality.PhysicalGauge.physicalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalGaugeLocality.lean:490:0: 'Hubbard.Ward.Locality.PhysicalGauge.physicalFamily_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalGaugeLocality.lean:491:0: 'Hubbard.Ward.Locality.PhysicalGauge.physicalFamily_uniformBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/PhysicalGaugeLocality.lean:492:0: 'Hubbard.Ward.Locality.PhysicalGauge.onsite_range_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7694/7787] Built NoGo.TripletFields (1.2s)
+info: NoGo/TripletFields.lean:204:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.psi_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7703/7787] Built NoGo.PhysicalSpectralIntegral (1.1s)
+info: NoGo/PhysicalSpectralIntegral.lean:41:0: 'Hubbard.Ward.Compressibility.Physical.pull_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalSpectralIntegral.lean:42:0: 'Hubbard.Ward.Compressibility.Physical.pull_boltzmann_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalSpectralIntegral.lean:43:0: 'Hubbard.Ward.Compressibility.Physical.pull_anticommutator_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [7705/7787] Built NoGo.DensityOddLocal (1.2s)
+warning: NoGo/DensityOddLocal.lean:38:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/DensityOddLocal.lean:38:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/DensityOddLocal.lean:63:57: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/DensityOddLocal.lean:73:47: This simp argument is unused:
+  Matrix.neg_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DensityOddLocal.lean:74:54: This simp argument is unused:
+  Matrix.mul_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Matrix.mul_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DensityOddLocal.lean:113:14: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/DensityOddLocal.lean:258:34: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+info: NoGo/DensityOddLocal.lean:318:0: 'Hubbard.Density.densityCAR' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityOddLocal.lean:319:0: 'Hubbard.Density.ann_commute_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityOddLocal.lean:320:0: 'Hubbard.Density.cre_commute_local_herm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityOddLocal.lean:321:0: 'Hubbard.Density.densityLocalHam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityOddLocal.lean:322:0: 'Hubbard.Density.densityLocalHam_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityOddLocal.lean:323:0: 'Hubbard.Density.densityTerm_norm_hop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityOddLocal.lean:324:0: 'Hubbard.Density.densityTerm_norm_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityOddLocal.lean:325:0: 'Hubbard.Density.densityIncidence_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityOddLocal.lean:327:0: 'Hubbard.Density.densityLocalHam_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityOddLocal.lean:328:0: 'Hubbard.Density.density_gradedLR' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7706/7787] Built NoGo.DensityFiniteSecant (1.0s)
+info: NoGo/DensityFiniteSecant.lean:77:0: 'Hubbard.Density.gap_of_even_quadratic_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFiniteSecant.lean:78:0: 'Hubbard.Density.uniform_mu_localization_of_quadratic_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7707/7787] Built NoGo.PureGram (839ms)
+info: NoGo/PureGram.lean:209:0: 'Hubbard.GraphPair.Reflect.Extended.pure_dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PureGram.lean:210:0: 'Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PureGram.lean:211:0: 'Hubbard.GraphPair.Reflect.Extended.pure_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PureGram.lean:212:0: 'Hubbard.GraphPair.Reflect.Extended.pure_form_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PureGram.lean:213:0: 'Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PureGram.lean:214:0: 'Hubbard.GraphPair.Reflect.Extended.pure_sup_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7708/7787] Built NoGo.LocalitySlice (3.5s)
+warning: NoGo/LocalitySlice.lean:68:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalGaugeFamily.edgeDeriv_holo`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalitySlice.lean:74:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalGaugeFamily.edgeDeriv_mem_alg`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalitySlice.lean:111:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalGaugeFamily.delta_term_eq`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalitySlice.lean:198:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalGaugeFamily.param3C_ofReal`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalitySlice.lean:202:39: This simp argument is unused:
+  Pi.zero_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.single_apply, apply_ite, Complex.ofReal_add, Complex.ofReal_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalitySlice.lean:205:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalGaugeFamily.param3C_holo`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalitySlice.lean:221:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalGaugeFamily.param3C_norm_le`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalitySlice.lean:245:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalGaugeFamily.param3_add_single`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalitySlice.lean:268:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalGaugeFamily.perturbedHam_HFull`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalitySlice.lean:274:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.LocalGaugeFamily.perturbedHam_HRegion`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalitySlice.lean:420:20: Variable name `he₀Γ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he₀Γ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: NoGo/LocalitySlice.lean:661:0: 'Hubbard.Ward.Locality.LocalGaugeFamily.slice_truncation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/LocalitySlice.lean:662:0: 'Hubbard.Ward.Locality.LocalGaugeFamily.slice_deriv_bounds_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [7709/7787] Built NoGo.WeakLocalHamUniform (1.1s)
+warning: NoGo/WeakLocalHamUniform.lean:18:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Weak.weakTermSupp_card`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/WeakLocalHamUniform.lean:49:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Weak.weakTermAnchor_injective`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/WeakLocalHamUniform.lean:153:0: 'Hubbard.Ward.Weak.weakIncident_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakLocalHamUniform.lean:154:0: 'Hubbard.Ward.Weak.weakTerm_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakLocalHamUniform.lean:155:0: 'Hubbard.Ward.Weak.weakLocalHam_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7710/7787] Built NoGo.DensityWardBridge (947ms)
+info: NoGo/DensityWardBridge.lean:88:0: 'Hubbard.Density.microscopicCurvature_phys' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityWardBridge.lean:89:0: 'Hubbard.Density.gammaBreak_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityWardBridge.lean:90:0: 'Hubbard.Density.volume_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityWardBridge.lean:91:0: 'Hubbard.Density.microscopicWardBound_of_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7712/7787] Built NoGo.WeakJoinDerivList (1.6s)
+warning: NoGo/WeakJoinDerivList.lean:334:26: `ContinuousMultilinearMap.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  C̵o̵n̵t̵i̵n̵u̵o̵u̵s̵M̵u̵l̵t̵i̵l̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+info: NoGo/WeakJoinDerivList.lean:395:0: 'Hubbard.Ward.Weak.norm_iteratedFDeriv_exp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinDerivList.lean:396:0: 'Hubbard.Ward.Weak.norm_derivsList_exp_clm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7715/7787] Built NoGo.DressedFields (1.4s)
+⚠ [7721/7787] Built NoGo.PhysicalFilterBridge (867ms)
+warning: NoGo/PhysicalFilterBridge.lean:15:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.Physical.pull_timeFilt_neg`:
+  [Nonempty ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/PhysicalFilterBridge.lean:21:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.Physical.pull_timeFilt_pos`:
+  [Nonempty ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Nonempty ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/PhysicalFilterBridge.lean:60:0: 'Hubbard.Ward.Compressibility.Physical.pull_filt_norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalFilterBridge.lean:61:0: 'Hubbard.Ward.Compressibility.Physical.pull_filt_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7722/7787] Built NoGo.PhysicalOddEndpoints (999ms)
+info: NoGo/PhysicalOddEndpoints.lean:155:0: 'Hubbard.Ward.Compressibility.Physical.heis_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalOddEndpoints.lean:156:0: 'Hubbard.Ward.Compressibility.Physical.physical_twoGen_gradedLR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/PhysicalOddEndpoints.lean:157:0: 'Hubbard.Ward.Compressibility.Physical.spectral_twoGen_gradedLR' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/PhysicalOddEndpoints.lean:158:0: 'Hubbard.Ward.Compressibility.Physical.mode_exp_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7723/7787] Built NoGo.DensityOddEnergy (786ms)
+warning: NoGo/DensityOddEnergy.lean:36:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/DensityOddEnergy.lean:41:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: NoGo/DensityOddEnergy.lean:49:0: 'Hubbard.Density.densityOdd_energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7724/7787] Built NoGo.DensityVarianceConvex (895ms)
+warning: NoGo/DensityVarianceConvex.lean:21:83: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: NoGo/DensityVarianceConvex.lean:21:83: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: NoGo/DensityVarianceConvex.lean:88:0: 'Hubbard.Density.quadratic_convex_of_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityVarianceConvex.lean:89:0: 'Hubbard.Density.uniformQuadraticConvexity_of_chargeVariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7725/7787] Built NoGo.DensityFiniteMain (921ms)
+info: NoGo/DensityFiniteMain.lean:184:0: 'Hubbard.Density.mean_density_stiffness_lt_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFiniteMain.lean:185:0: 'Hubbard.Density.mean_density_excludes_bkt_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFiniteMain.lean:186:0: 'Hubbard.Density.mean_density_tBKT_tendsto_zero_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFiniteMain.lean:187:0: 'Hubbard.Density.charge2e_tBKT_tendsto_zero_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityFiniteMain.lean:188:0: 'Hubbard.Density.charge4e_tBKT_tendsto_zero_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7726/7787] Built NoGo.WeakGroupParamLinear (951ms)
+warning: NoGo/WeakGroupParamLinear.lean:24:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Weak.ungroup_group`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/WeakGroupParamLinear.lean:29:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Weak.group_ungroup`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/WeakGroupParamLinear.lean:60:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Weak.groupParam_axisBasis`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/WeakGroupParamLinear.lean:70:62: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [groupParam, axisBasis, eA, eB, edgeDir, groupedBasis]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakGroupParamLinear.lean:72:62: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [groupParam, axisBasis, eA, eB, edgeDir, groupedBasis, ho]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakGroupParamLinear.lean:74:60: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [groupParam, axisBasis, eA, eB, edgeDir, groupedBasis, hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakGroupParamLinear.lean:86:38: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakGroupParamLinear.lean:89:38: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakGroupParamLinear.lean:104:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Weak.groupedBasis_unit`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/WeakGroupParamLinear.lean:107:61: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [groupedBasis, h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/WeakGroupParamLinear.lean:109:0: 'Hubbard.Ward.Weak.groupParamLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGroupParamLinear.lean:110:0: 'Hubbard.Ward.Weak.groupParam_axisBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGroupParamLinear.lean:111:0: 'Hubbard.Ward.Weak.cellEmbed_groupedBasis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGroupParamLinear.lean:112:0: 'Hubbard.Ward.Weak.groupedBasis_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7727/7787] Built NoGo.TripletTensor (5.7s)
+info: NoGo/TripletTensor.lean:412:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.detOp_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/TripletTensor.lean:413:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.cop_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/TripletTensor.lean:414:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7728/7787] Built NoGo.WeakTaylorCoefficients (1.1s)
+warning: NoGo/WeakTaylorCoefficients.lean:44:12: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [l]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakTaylorCoefficients.lean:89:82: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [IsSelfAdjoint]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakTaylorCoefficients.lean:92:13: Variable name `hB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: NoGo/WeakTaylorCoefficients.lean:104:0: 'Hubbard.Ward.Locality.iteratedFDeriv_mem_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakTaylorCoefficients.lean:105:0: 'Hubbard.Ward.Locality.iteratedFDeriv_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakTaylorCoefficients.lean:106:0: 'Hubbard.Ward.Locality.taylor4Coefficients_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakTaylorCoefficients.lean:107:0: 'Hubbard.Ward.Locality.taylor4Coefficients_hermitian' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakTaylorCoefficients.lean:108:0: 'Hubbard.Ward.Locality.taylor4Coefficients_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7733/7787] Built NoGo.DressedPairs (1.9s)
+warning: NoGo/DressedPairs.lean:132:39: This simp argument is unused:
+  Fin.zero_eta
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pairOp, Fin.sum_univ_two, Fin.mk_one, eps, one_ne_zero, ite_true, ite_false, zero_smul, one_smul,
+    zero_add, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DressedPairs.lean:132:53: This simp argument is unused:
+  Fin.mk_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [pairOp, Fin.sum_univ_two, Fin.zero_eta, eps, one_ne_zero, ite_true, ite_false, zero_smul, one_smul,
+    zero_add, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DressedPairs.lean:158:59: This simp argument is unused:
+  Fin.zero_eta
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [psi, Bool.false_eq_true, ite_false, ite_true, Fin.mk_one, one_ne_zero, op_mul_neg, op_neg_mul,
+    dag_sub, dag_mul, dag_ann]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DressedPairs.lean:158:73: This simp argument is unused:
+  Fin.mk_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [psi, Bool.false_eq_true, ite_false, ite_true, Fin.zero_eta, one_ne_zero, op_mul_neg, op_neg_mul,
+    dag_sub, dag_mul, dag_ann]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DressedPairs.lean:185:59: This simp argument is unused:
+  Fin.zero_eta
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [psi, ite_true, Bool.false_eq_true, ite_false, Fin.mk_one, one_ne_zero, op_neg_mul, sub_neg_eq_add,
+    add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DressedPairs.lean:185:73: This simp argument is unused:
+  Fin.mk_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [psi, ite_true, Bool.false_eq_true, ite_false, Fin.zero_eta, one_ne_zero, op_neg_mul,
+    sub_neg_eq_add, add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DressedPairs.lean:191:59: This simp argument is unused:
+  Fin.zero_eta
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [psi, ite_true, Bool.false_eq_true, ite_false, Fin.mk_one, one_ne_zero, op_mul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DressedPairs.lean:191:73: This simp argument is unused:
+  Fin.mk_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [psi, ite_true, Bool.false_eq_true, ite_false, Fin.zero_eta, one_ne_zero, op_mul_neg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DressedPairs.lean:248:28: This simp argument is unused:
+  Fin.zero_eta
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [psi, ite_true, Fin.mk_one, one_ne_zero, ite_false, op_mul_neg, op_neg_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DressedPairs.lean:248:42: This simp argument is unused:
+  Fin.mk_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [psi, ite_true, Fin.zero_eta, one_ne_zero, ite_false, op_mul_neg, op_neg_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/DressedPairs.lean:420:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.synth_pairOp' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7739/7787] Built NoGo.LocalityKernels (4.2s)
+warning: NoGo/LocalityKernels.lean:100:8: automatically included section variable(s) unused in theorem `_private.NoGo.LocalityKernels.0.Hubbard.Ward.Locality.LocalGaugeFamily.hasDerivAt_dir_line`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/LocalityKernels.lean:201:19: This simp argument is unused:
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:216:19: This simp argument is unused:
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:312:19: This simp argument is unused:
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:313:19: This simp argument is unused:
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.head_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:313:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:342:19: This simp argument is unused:
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:343:19: This simp argument is unused:
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.head_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:343:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:371:19: This simp argument is unused:
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.head_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:371:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:524:19: This simp argument is unused:
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:525:19: This simp argument is unused:
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.head_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:525:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:526:19: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.head_cons, Matrix.tail_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:526:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_two, Matrix.tail_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:526:58: This simp argument is unused:
+  Matrix.tail_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_two, Matrix.head_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:557:19: This simp argument is unused:
+  Matrix.cons_val_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:558:19: This simp argument is unused:
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.head_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:558:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:559:19: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.head_cons, Matrix.tail_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:559:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_two, Matrix.tail_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:559:58: This simp argument is unused:
+  Matrix.tail_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_two, Matrix.head_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:589:19: This simp argument is unused:
+  Matrix.cons_val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.head_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:589:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:590:19: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.head_cons, Matrix.tail_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:590:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_two, Matrix.tail_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:590:58: This simp argument is unused:
+  Matrix.tail_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_two, Matrix.head_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:620:19: This simp argument is unused:
+  Matrix.cons_val_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.head_cons, Matrix.tail_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:620:40: This simp argument is unused:
+  Matrix.head_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_two, Matrix.tail_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:620:58: This simp argument is unused:
+  Matrix.tail_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Matrix.cons_val_two, Matrix.head_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:1046:20: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [T]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:1139:20: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [T]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:1345:19: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernels.lean:1406:19: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/LocalityKernels.lean:1477:0: 'Hubbard.Ward.Locality.LocalGaugeFamily.phi0_quasiLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityKernels.lean:1478:0: 'Hubbard.Ward.Locality.LocalGaugeFamily.phi1_quasiLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityKernels.lean:1479:0: 'Hubbard.Ward.Locality.LocalGaugeFamily.phi2_diam_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityKernels.lean:1480:0: 'Hubbard.Ward.Locality.LocalGaugeFamily.phi3_diam_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityKernels.lean:1481:0: 'Hubbard.Ward.Locality.LocalGaugeFamily.kernels_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityKernels.lean:1482:0: 'Hubbard.Ward.Locality.LocalGaugeFamily.kernels_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/LocalityKernels.lean:1483:0: 'Hubbard.Ward.Locality.torus_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7740/7787] Built NoGo.WeakJoinLocalJets (2.7s)
+warning: NoGo/WeakJoinLocalJets.lean:113:21: This simp argument is unused:
+  smul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [siteGen, axisBasis, axisMat, eA, eB, Bool.false_eq_true, ite_false, ite_true, Pi.zero_apply,
+    mul_zero, zero_smul, add_zero, zero_add, Pi.single_apply, smul_smul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/WeakJoinLocalJets.lean:301:74: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: NoGo/WeakJoinLocalJets.lean:301:70: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: NoGo/WeakJoinLocalJets.lean:301:74: Unused tactic linter: `abel` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: NoGo/WeakJoinLocalJets.lean:649:20: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/WeakJoinLocalJets.lean:812:0: 'Hubbard.Ward.Weak.norm_derivsList_K_src_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalJets.lean:813:0: 'Hubbard.Ward.Weak.norm_derivsList_K_diag_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalJets.lean:814:0: 'Hubbard.Ward.Weak.derivsList_K_src_eq_zero_of_ne_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalJets.lean:815:0: 'Hubbard.Ward.Weak.derivsList_K_src_eq_zero_of_ne_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalJets.lean:816:0: 'Hubbard.Ward.Weak.derivsList_K_src_eq_zero_of_site_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalJets.lean:817:0: 'Hubbard.Ward.Weak.norm_K_diag_d1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalJets.lean:818:0: 'Hubbard.Ward.Weak.norm_K_diag_d2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalJets.lean:819:0: 'Hubbard.Ward.Weak.norm_K_diag_d3_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalJets.lean:820:0: 'Hubbard.Ward.Weak.norm_K_diag_d4_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7742/7787] Built NoGo.PhysicalVarianceAssembly (1.1s)
+warning: NoGo/PhysicalVarianceAssembly.lean:21:43: This simp argument is unused:
+  ← map_star
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [spectralOdd, densityOdd, cre, Matrix.star_eq_conjTranspose, Matrix.mul_assoc]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/PhysicalVarianceAssembly.lean:153:0: 'Hubbard.Ward.Compressibility.Physical.spectralOdd_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalVarianceAssembly.lean:154:0: 'Hubbard.Ward.Compressibility.Physical.spectralOdd_energy_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/PhysicalVarianceAssembly.lean:155:0: 'Hubbard.Ward.Compressibility.Physical.hubbard_variance_of_filtered_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/PhysicalVarianceAssembly.lean:156:0: 'Hubbard.Ward.Compressibility.Physical.uniformChargeVariance_of_filtered' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [7743/7787] Built NoGo.TripletCompact (1.4s)
+info: NoGo/TripletCompact.lean:506:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.rank_one_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/TripletCompact.lean:507:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.compact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/TripletCompact.lean:508:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.detOp_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/TripletCompact.lean:509:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.cop_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7747/7787] Built NoGo.TripletSynth (2.4s)
+info: NoGo/TripletSynth.lean:738:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.detOp_block_synth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/TripletSynth.lean:739:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.cop_block_synth' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7748/7787] Built NoGo.PhysicalChargeWard (1.0s)
+info: NoGo/PhysicalChargeWard.lean:77:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.spinZ_gauge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalChargeWard.lean:78:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.chargeContract_of_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/PhysicalChargeWard.lean:79:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.charge_finite_of_gauge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/PhysicalChargeWard.lean:136:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.gaugeModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalChargeWard.lean:137:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.actualChargeContract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalChargeWard.lean:138:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.charge_finite_of_locality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/PhysicalChargeWard.lean:139:0: 'Hubbard.Ward.SpinResponse.charge_iterated_of_physical_locality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+warning: NoGo/PhysicalChargeWard.lean:156:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.dirX_eq_edgeDir`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/PhysicalChargeWard.lean:161:23: This simp argument is unused:
+  Pi.single_eq_of_ne he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dirX, edgeDir, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/PhysicalChargeWard.lean:163:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.dirY_eq_edgeDir`:
+  [Fintype E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/PhysicalChargeWard.lean:168:23: This simp argument is unused:
+  Pi.single_eq_of_ne he
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [dirY, edgeDir, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/PhysicalChargeWard.lean:178:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Locality.gaugeModel_ker_eq_family`:
+  [Fintype V]
+  [DecidableEq V]
+  [Nonempty ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] [Nonempty ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/PhysicalChargeWard.lean:201:0: 'Hubbard.Ward.Locality.gaugeModel_ker_eq_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalChargeWard.lean:202:0: 'Hubbard.Ward.Locality.gaugeModel_locality_of_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7749/7787] Built NoGo.DressedContract (2.2s)
+warning: NoGo/DressedContract.lean:127:6: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/DressedContract.lean:127:45: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/DressedContract.lean:135:6: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/DressedContract.lean:135:18: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/DressedContract.lean:231:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/DressedContract.lean:233:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/DressedContract.lean:235:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/DressedContract.lean:235:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/DressedContract.lean:237:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/DressedContract.lean:239:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/DressedContract.lean:239:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/DressedContract.lean:241:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/DressedContract.lean:241:23: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/DressedContract.lean:241:34: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: NoGo/DressedContract.lean:869:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.synth_contracted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DressedContract.lean:870:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.synth_spinInvariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [7750/7787] Built NoGo.WeakGroupedReal (1.3s)
+warning: NoGo/WeakGroupedReal.lean:88:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Weak.realGroupSupp_self`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/WeakGroupedReal.lean:90:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Weak.realGroupSupp_edge`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: NoGo/WeakGroupedReal.lean:94:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Weak.realGroupSupp_card`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/WeakGroupedReal.lean:128:0: 'Hubbard.Ward.Weak.realGroupSupp_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGroupedReal.lean:129:0: 'Hubbard.Ward.Weak.realCell_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGroupedReal.lean:130:0: 'Hubbard.Ward.Weak.realGroupedDelta_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGroupedReal.lean:191:0: 'Hubbard.Ward.Weak.realGroupedDelta_basis_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGroupedReal.lean:192:0: 'Hubbard.Ward.Weak.K_diag_realCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGroupedReal.lean:193:0: 'Hubbard.Ward.Weak.realGroupedDelta_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGroupedReal.lean:194:0: 'Hubbard.Ward.Weak.K_diag_grouped_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGroupedReal.lean:195:0: 'Hubbard.Ward.Weak.realGroupedDelta_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGroupedReal.lean:196:0: 'Hubbard.Ward.Weak.realGroupedDelta_herm' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7755/7787] Built NoGo.WeakJoinLocalSupport (1.2s)
+warning: NoGo/WeakJoinLocalSupport.lean:46:5: Variable name `h11` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h11
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/WeakJoinLocalSupport.lean:46:53: Variable name `h22` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h22
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: NoGo/WeakJoinLocalSupport.lean:229:0: 'Hubbard.Ward.Weak.derivsList_K_diag_mem_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: NoGo/WeakJoinLocalSupport.lean:353:14: `Real.exp_nat_mul` has been deprecated: Use `Real.exp_natCast_mul` instead
+
+Hint: Replace the deprecated name:
+  Real.exp_natC̲a̲s̲t̲_mul
+info: NoGo/WeakJoinLocalSupport.lean:428:0: 'Hubbard.Ward.Weak.norm_iteratedFDeriv_exp_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:429:0: 'Hubbard.Ward.Weak.norm_derivsList_exp_clm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:430:0: 'Hubbard.Ward.Weak.derivsList_K_src_eq_zero_of_ne_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:431:0: 'Hubbard.Ward.Weak.derivsList_K_src_eq_zero_of_ne_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:432:0: 'Hubbard.Ward.Weak.derivsList_K_src_eq_zero_of_site_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:433:0: 'Hubbard.Ward.Weak.norm_derivsList_K_src_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:434:0: 'Hubbard.Ward.Weak.norm_derivsList_K_diag_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:435:0: 'Hubbard.Ward.Weak.norm_K_diag_d1_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:436:0: 'Hubbard.Ward.Weak.norm_K_diag_d2_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:437:0: 'Hubbard.Ward.Weak.norm_K_diag_d3_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:438:0: 'Hubbard.Ward.Weak.norm_K_diag_d4_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:439:0: 'Hubbard.Ward.Weak.commute_derivsList_K_src_of_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:440:0: 'Hubbard.Ward.Weak.commute_derivsList_K_diag_of_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:441:0: 'Hubbard.Ward.Weak.augTorus_expWeight_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:442:0: 'Hubbard.Ward.Weak.microscopic_finite_charge_expWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakJoinLocalSupport.lean:443:0: 'Hubbard.Ward.Weak.microscopic_charge_eps_expWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7757/7787] Built NoGo.LocalityKernelPullback (2.2s)
+warning: NoGo/LocalityKernelPullback.lean:116:19: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/LocalityKernelPullback.lean:178:19: This simp argument is unused:
+  or_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/LocalityKernelPullback.lean:184:0: 'Hubbard.Ward.Locality.LocalGaugeFamily.kernels_contacts_pullback' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [7758/7787] Built NoGo.ActualCompressibility (911ms)
+warning: NoGo/ActualCompressibility.lean:33:0: automatically included section variable(s) unused in theorem `Hubbard.Ward.Compressibility.Physical.neg_diag_neg`:
+  [NeZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: NoGo/ActualCompressibility.lean:108:0: 'Hubbard.Ward.Compressibility.Physical.hubbard_endpoint_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/ActualCompressibility.lean:109:0: 'Hubbard.Ward.Compressibility.Physical.actual_uniformPhysicalFilteredBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/ActualCompressibility.lean:110:0: 'Hubbard.Ward.Compressibility.Physical.actual_uniformChargeVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/ActualCompressibility.lean:111:0: 'Hubbard.Ward.Compressibility.Physical.actual_uniformQuadraticConvexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [7759/7787] Built NoGo.PhysicalChargeWardActual (842ms)
+info: NoGo/PhysicalChargeWardActual.lean:79:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.actualLocality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/PhysicalChargeWardActual.lean:80:0: 'Hubbard.Ward.SpinResponse.charge_iterated_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7763/7787] Built NoGo.WeakGroupedGeometry (1.0s)
+info: NoGo/WeakGroupedGeometry.lean:61:0: 'Hubbard.Ward.Weak.realGroupSupp_diam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGroupedGeometry.lean:62:0: 'Hubbard.Ward.Weak.realGroupSupp_deg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGroupedGeometry.lean:63:0: 'Hubbard.Ward.Weak.labelDist_torusGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakGroupedGeometry.lean:64:0: 'Hubbard.Ward.Weak.labelWeight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7765/7787] Built NoGo.WeakTaylorContact (1.3s)
+info: NoGo/WeakTaylorContact.lean:118:0: 'Hubbard.Ward.Weak.weakTaylorFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakTaylorContact.lean:119:0: 'Hubbard.Ward.Weak.weakTaylorFamily_realJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakTaylorContact.lean:120:0: 'Hubbard.Ward.Weak.weakTaylorFamily_globalJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakTaylorContact.lean:121:0: 'Hubbard.Ward.Weak.weakKernels_eq_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakTaylorContact.lean:212:0: 'Hubbard.Ward.Weak.weakTaylorFamily_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakTaylorContact.lean:213:0: 'Hubbard.Ward.Weak.weakTaylor_contacts_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7767/7787] Built NoGo.DressedCAR (2.9s)
+warning: NoGo/DressedCAR.lean:39:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/DressedCAR.lean:166:32: This simp argument is unused:
+  mul_smul_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [heq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: NoGo/DressedCAR.lean:239:64: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/DressedCAR.lean:253:35: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/DressedCAR.lean:268:64: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: NoGo/DressedCAR.lean:287:35: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/DressedCAR.lean:403:5: Variable name `hU` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hU
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/DressedCAR.lean:403:28: Variable name `hV` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hV
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/DressedCAR.lean:415:5: Variable name `hV` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hV
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/DressedCAR.lean:580:24: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: NoGo/DressedCAR.lean:584:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/DressedCAR.lean:589:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/DressedCAR.lean:609:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: NoGo/DressedCAR.lean:618:5: Variable name `hU` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hU
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/DressedCAR.lean:618:28: Variable name `hV` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hV
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: NoGo/DressedCAR.lean:1013:19: This simp argument is unused:
+  hu
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [psiWord]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: NoGo/DressedCAR.lean:1900:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.local_profile_expand' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [7769/7787] Built NoGo.TripletBlocks (4.5s)
+info: NoGo/TripletBlocks.lean:811:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.blockLaw_quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/TripletBlocks.lean:812:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_start_of_dressed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/TripletBlocks.lean:813:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/TripletBlocks.lean:814:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_large_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [7771/7787] Built NoGo.WeakTaylorFinite (844ms)
+info: NoGo/WeakTaylorFinite.lean:59:0: 'Hubbard.Ward.Weak.actualWeakCurv_phys' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakTaylorFinite.lean:60:0: 'Hubbard.Ward.Weak.actual_weak_microscopic_finite_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/WeakTaylorFinite.lean:61:0: 'Hubbard.Ward.Weak.actual_weak_microscopic_charge_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7773/7787] Built NoGo.DensityPhysicalWard (868ms)
+info: NoGo/DensityPhysicalWard.lean:69:0: 'Hubbard.Density.uniformMicroscopicContacts_of_hopping' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityPhysicalWard.lean:70:0: 'Hubbard.Density.physicalMicroscopicWardBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityPhysicalWard.lean:71:0: 'Hubbard.Density.physicalMicroscopicWardBound_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityPhysicalWard.lean:72:0: 'Hubbard.Density.actual_open_neighborhood_excludes_bkt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityPhysicalWard.lean:73:0: 'Hubbard.Density.actual_mean_density_tBKT_tendsto_zero_of_variance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [7775/7787] Built NoGo.DensityPhysicalResponse (784ms)
+info: NoGo/DensityPhysicalResponse.lean:29:0: 'Hubbard.Density.actual_uniform_logBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityPhysicalResponse.lean:30:0: 'Hubbard.Density.actual_curvature_phys' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7777/7787] Built NoGo.DressedSynth (1.5s)
+info: NoGo/DressedSynth.lean:283:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.bundle_dressed_synth_of_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/DressedSynth.lean:284:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.bundle_dressed_synth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/DressedSynth.lean:285:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_synth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DressedSynth.lean:286:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DressedSynth.lean:287:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DressedSynth.lean:288:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_gram_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [7779/7787] Built NoGo.DensityActualMain (795ms)
+info: NoGo/DensityActualMain.lean:47:0: 'Hubbard.Density.actual_mean_density_stiffness_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityActualMain.lean:48:0: 'Hubbard.Density.actual_mean_density_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityActualMain.lean:49:0: 'Hubbard.Density.actual_charge2e_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo/DensityActualMain.lean:50:0: 'Hubbard.Density.actual_charge4e_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7781/7787] Built NoGo.TripletGram (1.7s)
+info: NoGo/TripletGram.lean:815:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_gram_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/TripletGram.lean:816:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_gram_of_dressed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/TripletGram.lean:817:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_form_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/TripletGram.lean:818:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_gram_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/TripletGram.lean:819:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_gram_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/TripletGram.lean:820:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_gram_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/TripletGram.lean:821:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_unit_gram_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/TripletGram.lean:822:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_unit_gram_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [7783/7787] Built NoGo.TripletComplete (602ms)
+info: NoGo/TripletComplete.lean:46:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_sup_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo/TripletComplete.lean:47:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_via_charge_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [7785/7787] Built NoGo (599ms)
+info: NoGo.lean:11:0: 'Hubbard.GraphPair.Singlet.eigenvalue_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:12:0: 'Hubbard.GraphPair.Singlet.pair_form_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:13:0: 'Hubbard.GraphPair.Singlet.eigenvalue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:14:0: 'Hubbard.GraphPair.Reflect.Extended.pure_dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:15:0: 'Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:16:0: 'Hubbard.GraphPair.Reflect.Extended.pure_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:17:0: 'Hubbard.GraphPair.Reflect.Extended.pure_form_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:18:0: 'Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:19:0: 'Hubbard.GraphPair.Reflect.Extended.pure_sup_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:20:0: 'Hubbard.GraphPair.Reflect.Extended.PureSinglet.of_quartet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:21:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:22:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.rank_one_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:23:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.compact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:24:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.detOp_block_synth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:25:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.cop_block_synth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:26:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.blockLaw_quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:27:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:28:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_large_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:29:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_form_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:30:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_gram_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:31:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_gram_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:32:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_unit_gram_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:33:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.bundle_dressed_synth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:34:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_synth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:35:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:36:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:37:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_gram_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:38:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_sup_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:39:0: 'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_via_charge_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:40:0: 'Hubbard.Ward.Locality.LocalGaugeFamily.kernels_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:41:0: 'Hubbard.Ward.Locality.LocalGaugeFamily.kernels_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:42:0: 'Hubbard.Ward.Locality.torus_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:43:0: 'Hubbard.Ward.SpinResponse.actualGaugeModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:44:0: 'Hubbard.Ward.Locality.PhysicalGauge.physicalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:45:0: 'Hubbard.Ward.Locality.PhysicalGauge.physicalFamily_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:46:0: 'Hubbard.Ward.Locality.PhysicalGauge.physicalFamily_uniformBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:47:0: 'Hubbard.Ward.Locality.PhysicalGauge.onsite_range_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:48:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.actualChargeContract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:49:0: 'Hubbard.Ward.Locality.gaugeModel_locality_of_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:50:0: 'Hubbard.Ward.SpinResponse.TorusHubbard.actualLocality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:51:0: 'Hubbard.Ward.SpinResponse.charge_iterated_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:52:0: 'Hubbard.Ward.Weak.weakTaylorFamily_realJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:53:0: 'Hubbard.Ward.Weak.weakTaylorFamily_globalJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:54:0: 'Hubbard.Ward.Weak.weakKernels_eq_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:55:0: 'Hubbard.Ward.Weak.weakTaylorFamily_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:56:0: 'Hubbard.Ward.Weak.weakTaylor_contacts_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:57:0: 'Hubbard.Ward.Weak.actualWeakCurv_phys' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:58:0: 'Hubbard.Ward.Weak.actual_weak_microscopic_finite_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:59:0: 'Hubbard.Ward.Weak.actual_weak_microscopic_charge_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:60:0: 'Hubbard.Density.uniformMicroscopicContacts_of_hopping' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:61:0: 'Hubbard.Density.physicalMicroscopicWardBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:62:0: 'Hubbard.Density.actual_uniform_logBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:63:0: 'Hubbard.Density.actual_curvature_phys' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:64:0: 'Hubbard.Density.actual_open_neighborhood_excludes_bkt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:65:0: 'Hubbard.Density.densityOdd_energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:66:0: 'Hubbard.Ward.Compressibility.Physical.hubbard_endpoint_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:67:0: 'Hubbard.Ward.Compressibility.Physical.actual_uniformPhysicalFilteredBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:68:0: 'Hubbard.Ward.Compressibility.Physical.actual_uniformChargeVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:69:0: 'Hubbard.Ward.Compressibility.Physical.actual_uniformQuadraticConvexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: NoGo.lean:70:0: 'Hubbard.Density.actual_mean_density_stiffness_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:71:0: 'Hubbard.Density.actual_mean_density_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:72:0: 'Hubbard.Density.actual_charge2e_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NoGo.lean:73:0: 'Hubbard.Density.actual_charge4e_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (7787 jobs).

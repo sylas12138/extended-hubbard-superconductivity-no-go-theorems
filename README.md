@@ -130,9 +130,9 @@ The positive-temperature argument instead uses uniform real-time locality to con
 
 ## Formal verification
 
-The source files under [`NoGo/`](NoGo/) use Lean 4.37.1 and a pinned Mathlib revision. The [formal statements](evidence/combined-41-targets.txt) and [verification record](evidence/README.md) specify the precise hypotheses and corresponding declarations. The Lean proof is allowed to use an equivalent argument, rather than following the exposition line by line.
+The [formal statements and axioms](evidence/combined-63-targets.txt) give the hypotheses and conclusions of all 63 target declarations. The [Linux build](evidence/all-four-linux.json) and a fresh macOS build produced byte-identical output for these declarations. Lean 4.37.1's `leanchecker` successfully replayed all 197 project modules on macOS. See the [kernel replay record](evidence/replay-macos/README.md) and [verification history](evidence/README.md).
 
-To reproduce the verification:
+To verify the current checkout with the pinned dependencies, run
 
 ```sh
 lake exe cache get

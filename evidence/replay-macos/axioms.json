@@ -1,0 +1,317 @@
+{
+  "Hubbard.GraphPair.Singlet.eigenvalue_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Singlet.pair_form_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Singlet.eigenvalue_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.pure_dominated": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.pure_uniform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.pure_form_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.pure_sup_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.PureSinglet.of_quartet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_quartic": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.rank_one_rotate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.compact_gap": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.detOp_block_synth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.cop_block_synth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.blockLaw_quiet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_start": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_large_signal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_form_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_gram_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_gram_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_unit_gram_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.bundle_dressed_synth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_synth": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_quiet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_strong": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_gram_small": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_sup_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_via_charge_four": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Locality.LocalGaugeFamily.kernels_contacts": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Locality.LocalGaugeFamily.kernels_schur": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Locality.torus_locality": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.SpinResponse.actualGaugeModel": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Locality.PhysicalGauge.physicalFamily": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Locality.PhysicalGauge.physicalFamily_eq": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Locality.PhysicalGauge.physicalFamily_uniformBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Locality.PhysicalGauge.onsite_range_row": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.SpinResponse.TorusHubbard.actualChargeContract": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Locality.gaugeModel_locality_of_family": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.SpinResponse.TorusHubbard.actualLocality": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.SpinResponse.charge_iterated_physical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Weak.weakTaylorFamily_realJet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Weak.weakTaylorFamily_globalJet": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Weak.weakKernels_eq_taylor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Weak.weakTaylorFamily_uniform": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Weak.weakTaylor_contacts_schur": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Weak.actualWeakCurv_phys": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Weak.actual_weak_microscopic_finite_charge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Weak.actual_weak_microscopic_charge_eps": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Density.uniformMicroscopicContacts_of_hopping": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Density.physicalMicroscopicWardBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Density.actual_uniform_logBound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Density.actual_curvature_phys": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Density.actual_open_neighborhood_excludes_bkt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Density.densityOdd_energy_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Compressibility.Physical.hubbard_endpoint_bound": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Compressibility.Physical.actual_uniformPhysicalFilteredBounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Compressibility.Physical.actual_uniformChargeVariance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Ward.Compressibility.Physical.actual_uniformQuadraticConvexity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Density.actual_mean_density_stiffness_lt": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Density.actual_mean_density_tBKT_tendsto_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Density.actual_charge2e_tBKT_tendsto_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "Hubbard.Density.actual_charge4e_tBKT_tendsto_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
