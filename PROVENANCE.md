@@ -1,0 +1,21 @@
+# Sources, attribution and versions
+
+The upstream proof is Benedikt Fauseweh, *Lean Proof for Absence of superconductivity in the half-filled Hubbard model* (2026), [Zenodo 25394137](https://doi.org/10.5281/zenodo.25394137), file `FullDensity.lean`, MD5 `78820e5138f79917ab397beb1f91dd41`. It is used and modified under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). No endorsement is implied. The companion paper is [arXiv 2612.34872v1](https://arxiv.org/abs/2612.34872v1).
+
+Local modifications by manybody-lab on 2026-12-29 include the Lean/mathlib 4.37.1 port, module boundaries, public access to intermediate lemmas, new weighted complex hopping and real charge interactions, and adaptations of the indicated proof arguments. The original upstream result concerns real unit hopping and on-site repulsion. Recompiling it alone does not establish the extensions.
+
+| Adapted source | Original lines |
+| --- | --- |
+| NoGo/Original/Fock.lean | 1–1417 |
+| NoGo/Original/Energy.lean | 1418–2628 |
+| NoGo/Original/Polar.lean | 2629–4022 |
+| NoGo/Original/Window.lean | 4023–5810 |
+| NoGo/Original/Cost.lean | 5811–6772 |
+| NoGo/Original/Spin.lean | 6773–7831 |
+| NoGo/Upstream.lean | 7832–8849 |
+
+Additional proofs in this project use the same definitions and adapt portions of the upstream proofs where stated. Credit and licence above also apply to these adaptations.
+
+The extensions audited here are the original analytical singlet/composite snapshot `7b456e2e4c34d5f8e8f6eccfd2ab6d04480aee60` and the dressed-scalar/triplet snapshot `5c57ecad191877a2aa29f1badefa0f8c5db771d9`. The mathlib revision is `58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf`. Each source text was read at the specified commit, not a moving branch.
+
+Public release: the exact zero-temperature source modules come from the verified 2026-12-29 source snapshot `322cf73c6a3e3e0441fc20d8d8302fa9884700b0`. The root entry and verification scope are restricted to the 29 zero-temperature targets; the finite-temperature project and unverified drafts are excluded. The accompanying mathematical proof texts reproduce their analytical derivations with release headings and updated scope, and omit the unverified optional finite-temperature appendix. The proof implementation can use equivalent alternative derivations.

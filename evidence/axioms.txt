@@ -1,0 +1,49 @@
+'Hubbard.GraphPair.Singlet.eigenvalue_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Singlet.pair_form_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Singlet.eigenvalue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.pure_dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.pure_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.pure_form_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.pure_sup_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.PureSinglet.of_quartet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.rank_one_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.compact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.detOp_block_synth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.cop_block_synth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.blockLaw_quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_large_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_form_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_gram_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_gram_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_unit_gram_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.bundle_dressed_synth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_synth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_gram_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_sup_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_via_charge_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

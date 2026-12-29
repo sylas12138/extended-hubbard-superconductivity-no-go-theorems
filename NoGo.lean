@@ -1,0 +1,35 @@
+module
+public import NoGo.PairGram
+public import NoGo.PureGram
+public import NoGo.TripletComplete
+public import NoGo.TripletGram
+
+#print axioms Hubbard.GraphPair.Singlet.eigenvalue_limit
+#print axioms Hubbard.GraphPair.Singlet.pair_form_bound
+#print axioms Hubbard.GraphPair.Singlet.eigenvalue_bound
+#print axioms Hubbard.GraphPair.Reflect.Extended.pure_dominated
+#print axioms Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_bound
+#print axioms Hubbard.GraphPair.Reflect.Extended.pure_uniform
+#print axioms Hubbard.GraphPair.Reflect.Extended.pure_form_bound
+#print axioms Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_limit
+#print axioms Hubbard.GraphPair.Reflect.Extended.pure_sup_limit
+#print axioms Hubbard.GraphPair.Reflect.Extended.PureSinglet.of_quartet
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_quartic
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.rank_one_rotate
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.compact_gap
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.detOp_block_synth
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.cop_block_synth
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.blockLaw_quiet
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_start
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_large_signal
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_form_bound
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_gram_limit
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_gram_limit
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_unit_gram_limit
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.bundle_dressed_synth
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_synth
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_quiet
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_strong
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_gram_small
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_sup_limit
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_via_charge_four

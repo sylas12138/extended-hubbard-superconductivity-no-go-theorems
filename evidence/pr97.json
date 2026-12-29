@@ -1,0 +1,19 @@
+{
+  "lean": "Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "modules": 50,
+  "reused": 0,
+  "leanchecker_exit": 0,
+  "same_modules": true,
+  "checked_targets": [
+    "Hubbard.GraphPair.Singlet.eigenvalue_limit",
+    "Hubbard.GraphPair.Singlet.pair_form_bound",
+    "Hubbard.GraphPair.Singlet.eigenvalue_bound",
+    "Hubbard.GraphPair.Reflect.Extended.pure_dominated",
+    "Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_bound",
+    "Hubbard.GraphPair.Reflect.Extended.pure_uniform",
+    "Hubbard.GraphPair.Reflect.Extended.pure_form_bound",
+    "Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_limit",
+    "Hubbard.GraphPair.Reflect.Extended.pure_sup_limit",
+    "Hubbard.GraphPair.Reflect.Extended.PureSinglet.of_quartet"
+  ]
+}

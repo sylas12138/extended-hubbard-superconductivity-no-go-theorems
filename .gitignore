@@ -1,0 +1,8 @@
+/.lake/
+/.scratch/
+*.olean*
+*.ilean
+*.ir
+*.c
+*.trace
+/NoGo/.DS_Store
