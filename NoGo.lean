@@ -3,6 +3,7 @@ public import NoGo.PairGram
 public import NoGo.PureGram
 public import NoGo.TripletComplete
 public import NoGo.TripletGram
+public import NoGo.TripletFull
 public import NoGo.PhysicalChargeWardActual
 public import NoGo.WeakTaylorFinite
 public import NoGo.DensityPhysicalResponse
@@ -71,3 +72,10 @@ public import NoGo.DensityActualMain
 #print axioms Hubbard.Density.actual_mean_density_tBKT_tendsto_zero
 #print axioms Hubbard.Density.actual_charge2e_tBKT_tendsto_zero
 #print axioms Hubbard.Density.actual_charge4e_tBKT_tendsto_zero
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_triplet_gram_bound
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_triplet_form_bound
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_triplet_gram_limit
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.full_pair_le_channels
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_full_gram_bound
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_full_form_bound
+#print axioms Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_full_gram_limit

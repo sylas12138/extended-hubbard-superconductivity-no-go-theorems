@@ -16,9 +16,11 @@ Local modifications by manybody-lab on 2026-12-29 include the Lean/mathlib 4.37.
 
 Additional proofs in this project use the same definitions and adapt portions of the upstream proofs where stated. Credit and licence above also apply to these adaptations.
 
+The unrestricted-pair extension adds an exterior-mode argument, a remote measurement and a spectral estimate. The equal-time CAR, polar decomposition and conditioning steps build on the earlier development. In particular, the shifted square root in `TripletFilter.lean` adapts `measure_root`, and the Hermiticity conversion in `TripletSpectral.lean` follows `root_shift` in `Original/Window.lean`. Both source files identify the upstream work and the changes. The full spin-orbital conclusion uses the original definition of `largestFullEigenvalue`.
+
 The following additional modules in `NoGo/` acknowledge the upstream proof or its arguments in their source comments. These references cover both adaptations and methodological credit.
 
-`Boost.lean`, `Exclusion.lean`, `Gram.lean`, `Ground.lean`, `Local.lean`, `Moment.lean`, `PairCost.lean`, `PairExclude.lean`, `PairMoment.lean`, `PairTrial.lean`, `Reflection.lean`, `SpinComm.lean`, `Trial.lean`, `TripletMoment.lean`, `Uniform.lean`.
+`Boost.lean`, `Exclusion.lean`, `Gram.lean`, `Ground.lean`, `Local.lean`, `Moment.lean`, `PairCost.lean`, `PairExclude.lean`, `PairMoment.lean`, `PairTrial.lean`, `Reflection.lean`, `SpinComm.lean`, `Trial.lean`, `TripletFilter.lean`, `TripletMoment.lean`, `TripletSpectral.lean`, `Uniform.lean`.
 
 For mixed files, the [license scope](LICENSE) distinguishes adapted material from original contributions. The source comments describe how the upstream work is used.
 
