@@ -5,9 +5,9 @@
 *ByteDance Seed, Beijing 100098, China*<br>
 *School of Physics and Technology, Wuhan University, Wuhan 430072, China*
 
-[Earlier release v1.0.0](https://github.com/sylas12138/extended-hubbard-superconductivity-no-go-theorems/releases/tag/v1.0.0) · 30 December 2026
+[v1.1.0](https://github.com/sylas12138/extended-hubbard-superconductivity-no-go-theorems/releases/tag/v1.1.0) · 30 December 2026
 
-**Update on main.** The triplet result now covers all internal distances. Theorem 1 of the revised paper gives the [full two-particle density matrix limit](evidence/replay-unrestricted/targets.txt#L897), including arbitrary spin mixing. The tagged release retains the earlier fixed-range statement.
+**New in v1.1.0.** Theorem 1 covers the [full two-particle density matrix](evidence/replay-unrestricted/targets.txt#L897), including arbitrary spin mixing and pair orbitals whose size grows with the system. Appendix D removes the fixed triplet range used in [v1.0.0](https://github.com/sylas12138/extended-hubbard-superconductivity-no-go-theorems/releases/tag/v1.0.0). The higher-charge results still concern local spin scalars.
 
 **[Rigorous constraints on superconductivity in Hubbard models at and near half filling](paper/hubbard.pdf)**
 
