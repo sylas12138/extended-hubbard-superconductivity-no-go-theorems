@@ -5,7 +5,13 @@
 *ByteDance Seed, Beijing 100098, China*<br>
 *School of Physics and Technology, Wuhan University, Wuhan 430072, China*
 
-29 December 2026
+[v1.0.0](https://github.com/sylas12138/extended-hubbard-superconductivity-no-go-theorems/releases/tag/v1.0.0) · 30 December 2026
+
+**[Rigorous constraints on superconductivity in Hubbard models at and near half filling](paper/hubbard.pdf)**
+
+[Read the paper (PDF)](paper/hubbard.pdf) · [LaTeX source](paper/main.tex) · [Theorem correspondence](#correspondence-with-the-paper) · [Kernel replay](evidence/replay-macos/README.md) · [Licensing](#licensing)
+
+Appendix H compares the analytic and formal proofs. The manuscript builds from the single file [paper/main.tex](paper/main.tex) with pdfLaTeX.
 
 ## Abstract
 
@@ -16,6 +22,20 @@ We extend the zero-temperature exclusion of superconducting off-diagonal long-ra
 | Zero temperature | Connected bipartite graph, complex opposite-sublattice hopping, strictly positive finite-range charge form | Canonical half filling |
 | Positive temperature | Nearest-neighbor square torus, complex hopping, positive semidefinite finite-range charge form | Canonical half filling or centered grand canonical |
 | Weak symmetry breaking | Real square Hubbard, homogeneous onsite interaction, small real diagonal hopping and centered chemical potential | Grand canonical, including mean-density formulation |
+
+## Correspondence with the paper
+
+The paper groups the results by observable. The links below open the exact Lean statements in the [verified source revision](https://github.com/sylas12138/extended-hubbard-superconductivity-no-go-theorems/tree/eb9e7ffbf07a211e908697e1c58ceef1cd72bfeb).
+
+| Paper | Repository | Lean statements |
+| --- | --- | --- |
+| Theorem 1 | 1 and 4 | [Singlets at all distances](evidence/combined-63-targets.txt#L1) and [triplets of fixed range](evidence/combined-63-targets.txt#L260) |
+| Theorem 2 | 2 and 3 | [Pure annihilators](evidence/combined-63-targets.txt#L117) and [dressed charged spin scalars](evidence/combined-63-targets.txt#L373) |
+| Theorem 3 | 5 | [Half-filled transverse charge response](evidence/combined-63-targets.txt#L580) |
+| Theorem 4 | 6 | [Finite-volume charge curvature near half filling](evidence/combined-63-targets.txt#L675) |
+| Corollary 1 | 6 | [BKT temperature limit at prescribed mean density](evidence/combined-63-targets.txt#L786) |
+
+The manuscript and Lean sometimes prove the same estimate differently. Examples include the [discrete product for the thermal trace](NoGo/Gibbs.lean), the [two-frequency interpolation for diagonal hopping](NoGo/WeakInterpolation.lean) and the [finite-volume number variance bound](NoGo/ActualCompressibility.lean). Appendix H of the paper compares the approaches. The [kernel replay](evidence/replay-macos/README.md) covers the Lean declarations. The physical criterion identifying a conventional BKT phase is an input to the [temperature bound](NoGo/DensityBKT.lean).
 
 ## Model
 
@@ -32,7 +52,7 @@ The assumptions are:
 - The real symmetric matrix $W$ has uniformly bounded absolute row sums and fixed finite graph range, and $W\succeq w_{\min}I$ with $w_{\min}>0$.
 - $\psi$ is any normalized ground state in the total-particle-number sector $N=V$. No magnetization sector is fixed.
 
-All bounds above are independent of $V$. The assumptions allow bond disorder, orbital magnetic flux, and strictly positive extended charge-interaction matrices. For example, on the square lattice with nearest-neighbor hopping and density repulsion $W_{ii}=U$, $W_{ij}=V_1$ on nearest-neighbor bonds, the positivity condition holds whenever $U>4V_1\geq0$.
+All bounds above are independent of $V$. The assumptions allow bond disorder, orbital magnetic flux, and strictly positive extended charge-interaction matrices. For example, on the half-filled square lattice let $W=U I+V_1 A$, with $A$ the nearest-neighbor adjacency matrix. Since $\|A\|\le 4$, the bound $W\succeq (U-4|V_1|)I$ applies to either sign of $V_1$. Thus the ground-state results include nearest-neighbor attraction when $U>4|V_1|$. For $U=8t$ and $V_1=-1.5t$ the lower bound is $2t$. The equality $U=4|V_1|$ falls outside this strict positivity argument.
 
 ## Zero-temperature results
 
@@ -89,7 +109,7 @@ Thus a conventional finite-temperature BKT phase with positive static transverse
 
 $$
 \epsilon=\frac{\max(|\mu|,|t'|)}{J},\qquad
-x=\max(\epsilon^{1/4},n/L,1/L).
+x=\max(\epsilon^{1/4},|n|/L,1/L).
 $$
 
 For $\epsilon\leq1$ and $x\leq1$, the actual charge free-energy curvature, including the Peierls phase on the diagonal links, satisfies
@@ -108,7 +128,7 @@ $$
 
 uniformly over the even square tori. No compressibility or clustering hypothesis is imposed. This does not rule out a zero-temperature Mott gap or assert that $c$ stays nonzero as temperature tends to zero.
 
-It follows that in grand-canonical **mean density** $\delta$: for every fixed charge $m$ under the conventional BKT criterion,
+Define the **mean hole doping** by $\delta=1-\langle N\rangle/L^2$ in the grand-canonical ensemble. For every fixed charge $m$ satisfying the conventional BKT criterion we obtain
 
 $$
 T_{\mathrm{BKT}}(\delta,t')\longrightarrow0
@@ -146,3 +166,13 @@ B. Fauseweh, [*Absence of superconductivity in the half-filled Hubbard model*](h
 T. Paiva et al., [*Critical temperature for the two-dimensional attractive Hubbard model*](https://doi.org/10.1103/PhysRevB.69.184501) (2004), discuss the inverse-logarithmic suppression expected from the effective attractive model near half filling. The weak-breaking result here is an actual microscopic response inequality and a vanishing-temperature limit, not a new quantitative inverse-logarithmic law for $T_{\mathrm{BKT}}$.
 
 Source attribution, changes to the upstream formalization, and version information are in [PROVENANCE.md](PROVENANCE.md). The development used AI-assisted mathematical research and independent review.
+
+## Licensing
+
+| Material | License |
+| --- | --- |
+| Paper, LaTeX source, mathematical notes and original documentation | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+| Original Lean code and Python verification script | [Apache 2.0](LICENSES/Apache-2.0.txt) |
+| Benedikt Fauseweh’s upstream Lean proof and adapted portions | [CC BY 4.0](LICENSES/CC-BY-4.0.txt) |
+
+See the [license scope](LICENSE), [upstream notice](LICENSE-UPSTREAM.md) and [provenance](PROVENANCE.md) for mixed-source files and attribution. To cite this release, see [CITATION.cff](CITATION.cff).

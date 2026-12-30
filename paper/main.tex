@@ -1,0 +1,2212 @@
+\documentclass[aps,prb,reprint,superscriptaddress,amsmath,amssymb,nofootinbib,notitlepage,longbibliography]{revtex4-2}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{bm}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{163956}
+\definecolor{blue}{HTML}{145987}
+\definecolor{teal}{HTML}{00766C}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=teal,urlcolor=blue]{hyperref}
+\usepackage{amsthm}
+\hypersetup{pdfauthor={Xiangyu Ma},pdftitle={Rigorous constraints on superconductivity in Hubbard models at and near half filling}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\diam}{\operatorname{diam}}
+\newcommand{\HS}{\mathrm{HS}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\e}{\mathrm{e}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\SU}{\mathrm{SU}(2)}
+\newcommand{\su}{\mathfrak{su}(2)}
+\newcommand{\av}[1]{\langle #1\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\up}{\uparrow}
+\newcommand{\dn}{\downarrow}
+\newcommand{\id}{\mathbf 1}
+\newcommand{\mc}[1]{\mathcal{#1}}
+\newcommand{\Da}{\mathcal D}
+\newcommand{\NN}{\widehat N}
+\newcommand{\ZZ}{\mathcal Z}
+\newcommand{\pt}[1]{\par\textit{#1.---}}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\ZZZ}{\mathbb Z}
+\newcommand{\Tens}{\mathsf T}
+\newcommand{\sfield}{\mathsf S}
+\newcommand{\Cst}{C_{\beta}}
+\newcommand{\sprod}[2]{\langle #1,#2\rangle}
+\newcommand{\cut}{\kappa}
+\newcommand{\var}{\operatorname{Var}}
+\newcommand{\tcr}{T_{\mathrm{BKT}}}
+\newcommand{\limL}{\limsup_{L\to\infty}}
+\newcommand{\lam}{\lambda_{\max}}
+\newcommand{\cod}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\proofrepo}{https://github.com/sylas12138/extended-hubbard-superconductivity-no-go-theorems}
+\newcommand{\proofrev}{eb9e7ffbf07a211e908697e1c58ceef1cd72bfeb}
+\newcommand{\proofblob}{\proofrepo/blob/\proofrev}
+\newcommand{\replayrev}{df191ef3e89b76340a99c6d75c140cd18d50b19f}
+\newcommand{\replayblob}{\proofrepo/blob/\replayrev/evidence/replay-macos}
+\newcommand{\leantarget}[2]{\href{\proofblob/evidence/combined-63-targets.txt\#L#1}{\cod{#2}}}
+\allowdisplaybreaks[1]
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\title{Rigorous constraints on superconductivity in Hubbard models at and near half filling}
+\author{Xiangyu Ma}
+\affiliation{ByteDance Seed, Beijing 100098, China}
+\affiliation{School of Physics and Technology, Wuhan University, Wuhan 430072, China}
+\begin{abstract}
+We bound pair condensation and phase rigidity in Hubbard models.
+At zero temperature and half filling, we extend Fauseweh's argument
+to bipartite graphs with orbital flux and uniformly positive definite
+finite-range density interactions. We exclude off-diagonal long-range
+order for singlet pairs of arbitrary size, triplet pairs of fixed
+range, and bounded local spin scalars of fixed nonzero even charge.
+On the half-filled square lattice with nearest-neighbor hopping
+and positive semidefinite finite-range density interactions, we
+obtain an inverse-logarithmic upper bound on the transverse charge
+curvature at every positive temperature. For uniform real hopping
+and on-site interactions, we control weak particle--hole symmetry
+breaking by a fourth-order rotation estimate. Under the conventional
+vortex stability criterion for a homogeneous phase of fixed charge,
+the Berezinskii--Kosterlitz--Thouless temperature vanishes as the
+mean doping and next-nearest-neighbor hopping $t'$ approach zero.
+This grand-canonical result does not address fixed particle number
+or individual phases at coexistence. All four theorems and this
+corollary are formalized in Lean~4.
+\end{abstract}
+\maketitle
+\pt{Introduction}
+How strong must a nearest-neighbor attraction $V_1<0$ be to allow
+a $d$-wave condensate on the half-filled square torus with
+on-site repulsion $U$? At zero temperature and with
+nearest-neighbor hopping we find the necessary condition
+$4|V_1|\ge U$, even in an orbital magnetic field. The same bound
+holds for local singlet quartets.
+
+A macroscopic eigenvalue of the two-particle density matrix detects
+pair condensation in Yang's sense~\cite{Yang}. Charge-four order
+has been studied in multiorbital models~\cite{Soldini}, and a solvable
+model exhibits quartet condensation without pair condensation~\cite{Jin}.
+In two dimensions a positive superfluid stiffness can persist at
+positive temperature without true long-range order~\cite{KT,NK}.
+A ground-state bound on pair condensation thus leaves open both
+composite order and phase rigidity.
+
+Fauseweh~\cite{Fauseweh} proved the absence of pair off-diagonal
+long-range order (ODLRO) in the half-filled Hubbard model with
+repulsive on-site interaction and real unit hopping on connected
+bipartite graphs of bounded degree. His result covers all pair
+sizes and spin channels without assuming a charge gap.
+Ref.~\cite{Fauseweh} also anticipates nonuniform real hopping and
+site-dependent on-site repulsion. Gap estimates give a complementary
+approach at strong coupling~\cite{Tasaki,Grover}.
+
+Orbital flux and nonlocal density interactions generally break
+the pseudospin symmetry used in Ref.~\cite{Fauseweh} for equal-spin
+pairs. We reflect an equal-spin pair into a neutral spin tensor.
+Contracting this tensor with two pairs gives a charged scalar.
+This controls triplet pairs of fixed internal range.
+
+Known results include susceptibility bounds at half filling~\cite{KuboKishi} and power-law bounds on thermal pair correlations in two dimensions~\cite{KomaTasaki}. We ask whether
+an arbitrarily small change in chemical potential can produce
+a superconducting phase at a fixed positive temperature.
+Continuity of the pressure cannot resolve a twist energy of order
+one. We bound the curvature using noncommuting spin rotations
+and, near particle--hole symmetry, rotations of a particle--hole
+doublet.
+
+\pt{Model}
+Let $\Lambda$ be a connected bipartite graph of $V$ sites and maximum
+degree at most $\Delta$. Write $n_x=n_{x\up}+n_{x\dn}$,
+$Q_x=n_x-1$, and $\NN=\sum_x n_x$. We consider
+\begin{equation}
+ H=\sum_{xy,\sigma} K_{xy}c^\dagger_{x\sigma}c_{y\sigma}
+       +\frac12\sum_{xy} W_{xy}Q_x Q_y .
+ \label{H}
+\end{equation}
+The matrix $K$ is Hermitian and supported on the edges. We assume
+$0<t_0\le |K_{xy}|\le t_1$ on each edge. The phases are arbitrary.
+The real symmetric matrix $W$ has range at most $R_W$ in graph distance,
+$\sup_x\sum_y |W_{xy}|\le w_1$, and
+\begin{equation}
+                  W\ge w_0\id,\qquad w_0>0 .
+ \label{pos}
+\end{equation}
+All these bounds are independent of $V$. The normalized ground states considered
+below minimize $H$ at $\NN=V$ with no restriction on spin. The
+sublattices may have different sizes. No translation symmetry is assumed.
+
+For a family of operators $O=(O_\alpha)$ put
+\begin{equation}
+ G_\psi(O)_{\alpha\beta}
+   =\langle O_\alpha\psi,O_\beta\psi\rangle,\qquad
+ \lambda_\psi(O)=\lam G_\psi(O).
+ \label{Gram}
+\end{equation}
+We use all ordered site pairs for the singlets
+\begin{equation}
+ b_{xy}=\tfrac12(c_{y\dn}c_{x\up}-c_{y\up}c_{x\dn}).
+\end{equation}
+The triplets $D^{(r)}$ use ordered pairs with $d(x,y)\le r$ and three components
+\begin{align}
+ D_{xy,-}&=c_{y\up}c_{x\up},\quad
+ D_{xy,+}=c_{y\dn}c_{x\dn},\nonumber\\
+ D_{xy,0}&=(c_{y\dn}c_{x\up}+c_{y\up}c_{x\dn})/\sqrt2 .
+ \label{pairs}
+\end{align}
+
+\begin{theorem}[Pair order]\label{thpair}
+For \eqref{H} under the above assumptions, uniformly in the graph,
+the couplings and the half-filled ground state,
+\begin{equation}
+ \frac{\lambda_\psi(b)}{V}\longrightarrow0,\qquad
+ \frac{\lambda_\psi(D^{(r)})}{V}\longrightarrow0
+ \label{pairzero}
+\end{equation}
+as $V\to\infty$ for every fixed $r$.
+\end{theorem}
+
+The centers of two triplet pairs may be arbitrarily far apart. Only
+the distance between the electrons of each pair is bounded. For
+example, the theorem includes equal-spin pairs on neighboring sites
+with an arbitrary complex modulation of the condensate.
+
+\begin{theorem}[Composite order]\label{thscalar}
+Fix $r<\infty$ and a nonzero integer $p$. At each site $x$ let $O_x$
+be supported in the ball of radius $r$ about $x$, with
+$\norm{O_x}\le1$, and suppose
+\begin{equation}
+ [\NN,O_x]=-2pO_x,\qquad [\bm S,O_x]=0 ,
+ \label{scalar}
+\end{equation}
+where $\bm S$ is the total spin. Under the hypotheses of
+Theorem~\ref{thpair}, uniformly in the graph and couplings,
+\begin{equation}
+            \sup_{\psi,O}\lambda_\psi(O)/V\longrightarrow0.
+ \label{scalarzero}
+\end{equation}
+\end{theorem}
+
+One may take $O_x=b_{xy}b_{zw}$ on a plaquette or include neutral
+spin and density factors, provided the whole operator is a spin scalar.
+The operators can vary with the system. The theorem places no bound on
+the order of a composite chosen in advance. It does require $p$ and
+$r$ to stay fixed as $V$ grows. In particular \eqref{scalarzero} is
+not a statement about the entire four-particle density matrix.
+
+For $W=U\id+V_1 A$ with $A$ the nearest-neighbor adjacency matrix
+of the square lattice, $\norm A\le4$ gives $w_0=U-4|V_1|$ in the
+region of Fig.~\ref{wedge}. On a regular lattice at fixed half filling
+the centering in \eqref{H} changes the usual $U,V_1$ interaction by a
+constant. The wedge gives a constraint on phase diagrams of the type
+studied in Ref.~\cite{Sousa}. Its edges need not be phase boundaries.
+
+At the marked point $U=8t$, $V_1=-1.5t$, the lower bound on
+the interaction matrix is $2t$. For comparison, with uniform hopping
+$-t$ and zero flux, the sufficient condition for a charge gap in
+Ref.~\cite{Grover}, Appendix~A\,1\,c, reads
+$U/2-4|V_1|>4(1+\sqrt2)t$. Its left side is $-2t$ here.
+Theorems~\ref{thpair} and \ref{thscalar} still apply, leaving the
+charge gap itself undecided.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1.15cm,y=.475cm,>=Latex,font=\small]
+\fill[teal!12] (0,0)--(-2.5,10)--(2.5,10)--cycle;
+\draw[teal,thick,dashed] (-2.5,10)--(0,0)--(2.5,10);
+\draw[->] (-3,0)--(3.03,0) node[right]{$V_1/t$};
+\draw[->] (-3,0)--(-3,10.65) node[above]{$U/t$};
+\foreach \x in {-2,-1,0,1,2}{\draw (\x,.13)--(\x,-.13) node[below]{$\x$};}
+\foreach \y in {2,4,6,8,10}{\draw (-2.95,\y)--(-3.05,\y) node[left]{$\y$};}
+\node[align=center,text=ink,font=\footnotesize] at (0.18,8.18)
+{No condensate of\\singlet pairs, local triplet\\pairs or local spin scalars};
+\node[text=teal] at (0,5.7) {$U>4|V_1|$};
+\fill[ink] (-1.5,8) circle(1.55pt);
+\node[font=\footnotesize,anchor=center] at (-1.95,2.25) {Attraction};
+\node[font=\footnotesize,anchor=center] at (1.95,2.25) {Repulsion};
+\end{tikzpicture}
+\caption{Zero-temperature exclusion region for \eqref{pairzero} and
+\eqref{scalarzero} on the half-filled square lattice. The triplet
+restriction is to fixed internal range. The point $(V_1/t,U/t)=(-1.5,8)$
+has attractive bonds and $w_0=2t$. The dashed lines are excluded from
+the hypotheses. Unshaded regions are undecided by this argument.}
+\label{wedge}
+\end{figure}
+
+\pt{Internal size of a putative condensate}
+Let $\Gamma$ be the Gram matrix of $c_{y\tau}c_{x\sigma}$, and
+let $\Gamma\Phi_V=\lambda_V\Phi_V$ with $\norm{\Phi_V}=1$ and
+$\lambda_V\ge cV$ along a subsequence. Let $P_s$ project onto the
+singlet and $P_{t,r}$ onto triplets of internal distance at most $r$.
+For either projector $P$,
+\begin{equation}
+ \lambda_V\norm{P\Phi_V}^2\le\norm{P\Gamma P}.
+ \label{proj}
+\end{equation}
+Indeed $\Gamma\ge\lambda_V|\Phi_V\rangle\langle\Phi_V|$.
+In the normalized spin basis the two compression norms are
+$2\lambda_\psi(b)$ and $\lambda_\psi(D^{(r)})$, respectively.
+Thus both projections vanish in norm in the limit. Any such pair
+would have to be asymptotically triplet, with vanishing probability
+of finding the two electrons within \emph{any} fixed distance.
+This is the remaining distinction from the unrestricted pair theorem
+of Ref.~\cite{Fauseweh} for the on-site model.
+
+\pt{Phase rigidity}
+Set $k_{\rm B}=1$. Consider an even square torus of side $L$, with
+$L^2$ sites. On an oriented bond $e=(x,x+d)$ put
+\begin{equation}
+ h_e=\frac{d_1}{L}\int_0^1\cos[q(x_2+s d_2)]\,\dd s,
+ \qquad q=2\pi n/L .
+ \label{h}
+\end{equation}
+The reverse bond has opposite sign. Multiply the hopping on each
+oriented bond by $\e^{\ii\theta h_e}$ and denote the total free
+energy by $F_c(\theta)=-T\log Z_c(\theta)$. We write $F_s(\theta)$
+for the corresponding spin twist with multiplier
+$\exp(-\ii\theta h_e\sigma_z/2)$. All derivatives are taken at
+$\theta=0$ in finite volume. For $n=0$ this is a total twist.
+At nonzero small $q$ the transverse response in electron-phase units
+is $2F_c''$, the factor two accounting for the mean square of the
+cosine. We study the static equilibrium response~\cite{Scalapino}.
+
+On the nearest-neighbor square torus at $T>0$ we use the spin estimate
+\begin{equation}
+ F_s''\le \frac{\Cst}{1+\log[L/\max(1,|n|)]},
+ \qquad |n|\le L/16,
+ \label{spin}
+\end{equation}
+for uniformly bounded spin-independent hopping and bounded finite-range
+interactions depending only on the total densities $n_x$. This estimate
+holds in the full trace or at fixed particle number with all spin
+projections. Constants $\Cst$ depend on local bounds and $\beta=1/T$,
+uniformly on compact positive-temperature intervals.
+
+\begin{theorem}[Half filling at positive temperature]\label{thT}
+Consider \eqref{H} on the even square torus with bounded complex
+nearest-neighbor hopping and $W\ge0$ of fixed range and uniformly
+bounded absolute row sums. No positive lower bound on the hopping
+or $W$ is required. At $T>0$, in the canonical half-filled or
+centered grand-canonical trace, for every real bond profile,
+\begin{equation}
+                      F_c''\le4 F_s'' .
+ \label{comparison}
+\end{equation}
+For the transverse field \eqref{h},
+\begin{equation}
+ \limsup_{q\downarrow0}\limsup_{\substack{L\to\infty\\q_L\to q}}
+               2F_c''(q_L,L,T)\le0 .
+ \label{no}
+\end{equation}
+\end{theorem}
+
+The upper bound also holds along any sequence of allowed modes
+$q_L\to0$. No lower bound is asserted.
+
+\pt{Weak breaking of particle--hole symmetry}
+Take real nearest-neighbor hopping $-t$ with $t>0$, both diagonal
+hoppings $-t'$, $W=U\id$ with either sign of $U$, and add
+$-\mu\sum_x Q_x$. We measure $\mu$ from its particle--hole symmetric value at $t'=0$.
+At $t'\ne0$, $\mu=0$ need not give half filling.
+Work in the grand-canonical ensemble. Choose $J>0$ bounding
+$t,|U|,|t'|,|\mu|$ and put
+\begin{align}
+ \epsilon&=\max(|\mu|,|t'|)/J,\quad \gamma=\epsilon^{1/4},\nonumber\\
+ \cut&=\max(L^{-1},|n|/L,\gamma).
+ \label{cut}
+\end{align}
+
+\begin{theorem}[Weak symmetry breaking]\label{thweak}
+For $|n|\le L/16$ and $T>0$, the physical charge curvature with
+\eqref{h} on \emph{all} hopping bonds satisfies
+\begin{equation}
+              F_c''\le\frac{\Cst}{1+\log(1/\cut)} .
+ \label{weak}
+\end{equation}
+The constant is uniform in $L,n,\mu,t'$ within these bounds
+and on compact intervals of positive temperature.
+\end{theorem}
+
+At fixed $T>0$, take $L\to\infty$ first and then $q\to0$.
+For $0<\epsilon\le1$, \eqref{weak} bounds the transverse response
+of \eqref{Dx} by $D_x\le 2\Cst/[1+\tfrac14\log(1/\epsilon)]$.
+This vanishes as $(\mu,t')\to(0,0)$. Stability against unit vortices
+requires a positive minimum stiffness in a conventional homogeneous
+BKT phase at this $T$~\cite{KT,NK}. Under this criterion the bound
+excludes the phase in an open neighborhood of the origin.
+
+\begin{corollary}[Mean density]\label{cor}
+At fixed $t,U$ choose $\mu_L$ at each $T,t'$ so that
+$\av{\NN}/L^2=1-\delta$. In this ensemble, for a single compact phase of fixed charge
+magnitude $m e$ with $m>0$ satisfying the response and vortex
+conditions of Appendix~\ref{appdensity},
+\begin{equation}
+                \lim_{(\delta,t')\to(0,0)}\tcr(\delta,t')=0 .
+ \label{dome}
+\end{equation}
+\end{corollary}
+
+This concerns the grand-canonical trace, with $\mu_L$ held fixed
+during the twist. It neither selects a phase at coexistence nor
+gives a fixed-$N$ result. The excluded neighborhood for $T\ge T_0>0$
+may shrink to a point as $T_0\downarrow0$.
+\pt{Reflection at zero temperature}
+We give the main steps of the proofs. Details are in
+Appendices~\ref{appref}--\ref{apptrip}.
+Write $\eta_x=\pm1$ on the two sublattices and transform the down spins
+to holes. In the spin-reflection representation~\cite{Lieb,Fauseweh}
+a state is a matrix $C$ on the spinless Fock space,
+$\Tr C^\dagger C=1$. If $a_x$ annihilates a spinless fermion and
+$N_x=a_x^\dagger a_x$, the action of $H-E_0$ is
+\begin{equation}
+ \mc L C=T_0 C+C T_0-\sum_{xy} W_{xy}N_x C N_y ,
+ \label{mat}
+\end{equation}
+where $E_0$ is the bottom of the full Fock spectrum. The same
+Hermitian matrix $T_0$ occurs on both sides. The down-spin hopping is
+transposed twice, once on passing to holes and once on acting from
+the right. No reality condition on $K$ is needed.
+
+Consider an average over $k$ sites $I$, and write
+$O_I=k^{-1}\sum_{x\in I} O_x$. Suppose $O_x$ acts as
+$C\mapsto A_x C B_x$, with contracting factors. Its reflection $R_x$
+acts as $C\mapsto A_x C A_x^\dagger$. For fixed $k$ and bounded
+diameter of the union of the supports of the $A_x$, the following estimate holds
+when all the left factors $A_x$ have the same spinless charge,
+\begin{equation}
+    |\av{O_I}_\xi|^4\le 2\norm{R_I\xi}^2+o(1).
+ \label{reflect}
+\end{equation}
+The small parameter is the \emph{total} excess energy
+$\Gamma(\xi)=\av{H-E_0}_\xi$. The error tends to zero as
+$\Gamma\to0$ before $k$ is increased. There is no spatial restriction
+on $B_x$ in this estimate. This asymmetry allows us to treat a
+singlet with one electron in an arbitrary orbital.
+
+A local spin scalar of charge $-2p$ can be expanded in products of
+singlet pairs and their adjoints. We first select a product family
+retaining a nonzero mean. Its reflection is neutral and has spin
+weight $-p$. One can rotate the state so that
+$\av{R_I}=0$. Indeed, a nonvanishing expectation on the rotation
+group would have a phase with nonzero winding on a contractible
+loop. The original scalar expectation is unchanged. Thus a nonzero
+scalar mean would entail a fluctuation in a reflected spin component.
+
+The last step uses the conditioning argument of
+Ref.~\cite{Fauseweh}. A weak measurement of a fluctuating block
+average increases, on average, the squared mean of that component by
+an amount bounded away from zero. Its energy cost is $O(k^{-1})$.
+A near-maximizer of a suitable convex function of the means cannot
+admit such an improvement. This gives Theorem~\ref{thscalar} and the
+singlet part of Theorem~\ref{thpair}.
+
+\pt{Equal-spin pairs}
+The preceding rotation would change the triplet amplitude itself.
+Instead consider the symmetric matrix $d$ of the three triplet
+means on a block. If $\det d\ne0$, the determinant gives the mean of
+a charge-four scalar up to small fluctuation terms. This argument
+fails for a state of pairs polarized along a common spin axis.
+
+Suppose, for example, that only the $\up\up$ amplitude is nonzero.
+The pair $c_{y\up}c_{x\up}$ reflects into
+$\eta_x\eta_y S_x^- S_y^-$. Equation~\eqref{reflect} forces a
+nonzero component of this neutral tensor on a block with small
+fluctuations. Its adjoint can absorb the spin of two polarized pairs.
+The resulting scalar still has charge $-4$. The proof has to produce
+many such blocks of \emph{fixed} size, since Theorem~\ref{thscalar}
+cannot be applied with a growing radius. We do this by conditioning
+the pair and the neutral tensor simultaneously.
+
+\pt{Two rotations}
+At positive temperature the energy excess in \eqref{reflect}
+need not be small. Reflection now bounds the partition function
+for spin-dependent hoppings $K_+,K_-$,
+\begin{align}
+ Z(K_+,K_-)^2
+ \le Z(K_+,K_+)Z(K_-,K_-).
+ \label{partition}
+\end{align}
+At equal hopping there is equality. Taking the hoppings to have
+opposite twists and differentiating gives \eqref{comparison}.
+It remains to bound the spin response.
+
+Let $a,b,c$ be $-\ii/2$ times the three Pauli matrices, so that
+$[a,b]=c$. A spin rotation about one axis removes an exact gradient
+on the links. Two gradients about different axes leave a second-order
+field about the third axis. For vertex functions $f,g$ it is
+\begin{equation}
+ S(f,g)_{xy}=\tfrac12(f_x g_y-g_x f_y).
+ \label{wedgeform}
+\end{equation}
+Its curvature is therefore visible in a fourth variation of the
+partition function. This is the rotation construction used in the
+classical $O(n)$ problem~\cite{Classical}. In the quantum problem
+the differentiated local energies do not commute.
+
+We use the real-time representation of quantum belief
+propagation~\cite{Hastings}. It expresses the derivative of a
+Gibbs weight as an anticommutator. After two derivatives we obtain
+an operator $M_i$ for each pair of test fields. In a sum of fourth
+derivatives the product of two such operators gives the symmetrized
+square of $\sum_i M_i$. The remaining terms contain local derivatives
+and commutators. A crucial feature is their cost. If
+$u_i=\dd f_i$ and $\Tens=\sum_i u_i u_i^\dagger$, the cost is bounded
+by $\Cst\norm{\Tens}_{\HS}^2$. A bound by
+$\Cst(\Tr\Tens)^2$ would lose the infrared estimate.
+
+\pt{Moving away from half filling}
+For the spinor $\chi_x=(c_{x\up},\eta_x c_{x\dn}^\dagger)^{\mathsf t}$,
+the chemical potential and real diagonal hopping both single out
+the third axis. Rotating their orientation as an auxiliary source
+together with the links restores an exact identity for the combined
+variation. Only the links vary in the physical curvature.
+
+Each orientation derivative costs $1/\gamma$. Every term with
+such a derivative contains at least one perturbation factor.
+Four derivatives cost at most $O(\epsilon/\gamma^4)$, motivating
+$\gamma=\epsilon^{1/4}$. The gradients in $\Tens$ become
+\begin{equation}
+                    u_i=(\dd f_i,\gamma f_i).
+ \label{grad}
+\end{equation}
+The site component cuts off wavelengths beyond order $\gamma^{-1}$,
+while \eqref{wedgeform} acts only on the hopping.
+
+Plane waves of amplitude $|p|^{-3/2}$ with opposite momenta and
+envelopes $(1\pm\cos qx_2)/2$ produce the logarithm. Each dyadic
+shell between $\max(1,|n|,\gamma L)$ and order $L$ contributes
+order one to the field. The cost grows linearly in the number of
+shells, the curvature quadratically. Appendix~\ref{appIR} includes
+the diagonal bond integrals.
+
+\pt{Discussion}
+The ground-state bounds leave the charge gap and transport
+undecided. Equation~\eqref{no} allows critical correlations with
+zero stiffness.
+
+For $U<0$ the suppression of $\tcr$ near half filling has been
+discussed in terms of a magnet in a field~\cite{Paiva}. Our bound
+holds for either sign of $U$, but its constants can grow at low $T$.
+It gives no logarithmic law for $\tcr$ versus doping and leaves
+$U/t=8$, $\delta=1/8$, $t'/t=-0.2$ open.
+
+\pt{Formal verification}
+We formalized Theorems~\ref{thpair}--\ref{thweak}
+and Corollary~\ref{cor} in Lean~4~\cite{LeanF,MaLean}.
+All 197 modules passed kernel replay.
+Appendix~\ref{appformal} compares the formal and analytic proofs.
+
+\pt{AI disclosure}
+The author used GPT-6.3 Astra to search for proofs,
+develop the arguments, and generate Lean~4 proofs.
+Gemini 4 Neon assisted with formalization and manuscript review.
+AI tools also assisted with writing and editing.
+The author is responsible for verifying the mathematical
+statements, their proofs, and the scientific conclusions.
+\begin{thebibliography}{99}
+\bibitem{Yang}
+C. N. Yang,
+\href{https://doi.org/10.1103/RevModPhys.34.694}{Rev. Mod. Phys. \textbf{34}, 694 (1962)}.
+\bibitem{Soldini}
+M. O. Soldini, M. H. Fischer, and T. Neupert,
+\href{https://doi.org/10.1103/PhysRevB.109.214509}{Phys. Rev. B \textbf{109}, 214509 (2024)}.
+\bibitem{Jin}
+J.-T. Jin, P. Li, and Y. Zhou,
+\href{https://arxiv.org/abs/2609.24445v2}{arXiv:2609.24445v2} (2026).
+\bibitem{KT}
+J. M. Kosterlitz and D. J. Thouless,
+\href{https://doi.org/10.1088/0022-3719/6/7/010}{J. Phys. C \textbf{6}, 1181 (1973)}.
+\bibitem{NK}
+D. R. Nelson and J. M. Kosterlitz,
+\href{https://doi.org/10.1103/PhysRevLett.39.1201}{Phys. Rev. Lett. \textbf{39}, 1201 (1977)}.
+\bibitem{Fauseweh}
+B. Fauseweh, Absence of superconductivity in the half-filled Hubbard model,
+\href{https://arxiv.org/abs/2612.34872v1}{arXiv:2612.34872v1} (2026).
+\bibitem{Tasaki}
+H. Tasaki and H. Watanabe,
+\href{https://doi.org/10.1103/PhysRevB.104.L180501}{Phys. Rev. B \textbf{104}, L180501 (2021)}.
+\bibitem{Grover}
+T. Grover, \href{https://arxiv.org/abs/2612.19847v1}{arXiv:2612.19847v1} (2026).
+\bibitem{KuboKishi}
+K. Kubo and T. Kishi,
+\href{https://doi.org/10.1103/PhysRevB.41.4866}{Phys. Rev. B \textbf{41}, 4866(R) (1990)}.
+\bibitem{KomaTasaki}
+T. Koma and H. Tasaki,
+\href{https://doi.org/10.1103/PhysRevLett.68.3248}{Phys. Rev. Lett. \textbf{68}, 3248 (1992)}.
+\bibitem{Sousa}
+S. dos Anjos Sousa-J\'unior, N. C. Costa, and R. R. dos Santos,
+\href{https://doi.org/10.1103/PhysRevB.109.165102}{Phys. Rev. B \textbf{109}, 165102 (2024)}.
+\bibitem{Scalapino}
+D. J. Scalapino, S. R. White, and S. C. Zhang,
+\href{https://doi.org/10.1103/PhysRevLett.68.2830}{Phys. Rev. Lett. \textbf{68}, 2830 (1992)}.
+\bibitem{Lieb}
+E. H. Lieb, \href{https://doi.org/10.1103/PhysRevLett.62.1201}{Phys. Rev. Lett. \textbf{62}, 1201 (1989)}.
+\bibitem{Classical}
+OpenAI, \href{https://github.com/openai/math/tree/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Exponential-decay-in-two-dimensional-classical-On-models-September-23-2026/build/sections}{Exponential decay in two-dimensional classical $O(n)$ models}
+(2026), sections on fourth-order rotations and annular twists.
+\bibitem{Hastings}
+M. B. Hastings, \href{https://doi.org/10.1103/PhysRevB.76.201102}{Phys. Rev. B \textbf{76}, 201102(R) (2007)}.
+\bibitem{Paiva}
+T. Paiva, R. R. dos Santos, R. T. Scalettar, and P. J. H. Denteneer,
+\href{https://doi.org/10.1103/PhysRevB.69.184501}{Phys. Rev. B \textbf{69}, 184501 (2004)}.
+\bibitem{LeanF}
+B. Fauseweh, \emph{Lean Proof for Absence of superconductivity in the half-filled Hubbard model},
+\href{https://doi.org/10.5281/zenodo.25394137}{Zenodo 25394137} (2026), CC BY 4.0.
+\bibitem{MaLean}
+X. Ma, \emph{Superconducting order in the extended half-filled
+Hubbard model: no-go theorems}, GitHub,
+\href{\proofrepo/tree/\proofrev}{proofs \cod{eb9e7ff}} and
+\href{\replayblob/README.md}{replay \cod{df191ef}} (2026).
+\bibitem{Sek}
+M. Sekanina, Publ. Fac. Sci. Univ. Brno \textbf{412}, 137 (1960).
+\bibitem{Capel}
+\'A. Capel, M. Moscolari, S. Teufel, and T. Wessel,
+\href{https://doi.org/10.1007/s00220-024-05198-x}{Commun. Math. Phys. \textbf{406}, 43 (2025)}.
+\bibitem{LR}
+B. Nachtergaele, R. Sims, and A. Young,
+\href{https://arxiv.org/abs/1705.08553}{Contemp. Math. \textbf{717}, 93 (2018)}.
+\bibitem{Hazra}
+T. Hazra, N. Verma, and M. Randeria,
+\href{https://doi.org/10.1103/PhysRevX.9.031049}{Phys. Rev. X \textbf{9}, 031049 (2019)}.
+\bibitem{AM}
+H. Araki and H. Moriya,
+\href{https://doi.org/10.1142/S0129055X03001606}{Rev. Math. Phys. \textbf{15}, 93 (2003)}, Theorems 9.3, 11.4, 11.7 and B.
+\end{thebibliography}
+\clearpage
+\onecolumngrid
+\appendix
+\section{Spin reflection and the local overlap estimate}\label{appref}
+
+We use the representation and the block-matrix argument of
+Ref.~\cite{Fauseweh}, Appendices B and E. We give the details that
+allow complex hopping and a nondiagonal interaction matrix. All
+Hilbert--Schmidt inner products in this appendix use the ordinary
+unnormalized trace. Operator norms are unadorned.
+
+\subsection{The bottom of the spectrum}
+
+On the spinless Fock space let $N_0=\sum_x N_x$ and $\Pi=(-1)^{N_0}$.
+The physical Fock space is unitarily isomorphic to the space of matrices
+on this spinless space. Put $u_x=c_{x\up}$ and $h_x=\eta_x c_{x\dn}^\dagger$.
+An explicit choice of action is
+\begin{align}
+ u_x C=\Pi a_x C,\qquad &u_x^\dagger C=a_x^\dagger\Pi C,
+ & h_x C=\Pi C a_x^\dagger,\qquad &h_x^\dagger C=\Pi C a_x .
+ \label{rep}
+\end{align}
+These maps satisfy the canonical anticommutation relations. The
+rank-one vacuum projector for the spinless Fock space is annihilated
+by every $u_x,h_x$. Applying the adjoints gives an orthonormal basis
+of the required dimension. In particular
+\begin{equation}
+ Q_xC=[N_x,C],\qquad
+ \NN C=VC+[N_0,C],\qquad
+ S^z C=(N_0 C+C N_0-VC)/2 .
+ \label{charges}
+\end{equation}
+For an edge, $c_{x\dn}^\dagger c_{y\dn}=h_y^\dagger h_x$ acts by
+$C a_x^\dagger a_y$. Thus \eqref{mat} holds with
+\begin{equation}
+ T_0=\sum_{xy}K_{xy}a_x^\dagger a_y
+       +\tfrac12\sum_{xy}W_{xy}N_xN_y-\tfrac12 E_0\id .
+\end{equation}
+In particular the coefficient of $C a_x^\dagger a_y$ is $K_{xy}$.
+This is essential if the hopping has flux through a cycle.
+
+Write $W=B^{\mathsf t} B$ with $B$ real and put
+$M_\alpha=\sum_i B_{\alpha i}N_i$. For positive matrices $D,D'$ with
+$DD'=0$,
+\begin{equation}
+ \sprod{D}{\mc L D'}=
+ -\sum_\alpha\norm{D^{1/2}M_\alpha D'^{1/2}}_{\HS}^2\le0 .
+ \label{orth}
+\end{equation}
+The same proof works for the entrywise extension to two-by-two
+block matrices, with $M_\alpha$ and $T_0$ repeated on the diagonal.
+No spatial locality of the factors $M_\alpha$ is used.
+
+Let $\xi$ be represented by $C$, put $P=(CC^\dagger)^{1/2}$,
+$Q=(C^\dagger C)^{1/2}$ and write
+\begin{equation}
+ X=\begin{pmatrix}P&C\\ C^\dagger&Q\end{pmatrix},\qquad
+ Y=\begin{pmatrix}P&-C\\-C^\dagger&Q\end{pmatrix}.
+\end{equation}
+The singular value decomposition gives $X,Y\ge0$, $XY=0$ and
+$\norm X_{\HS}=\norm Y_{\HS}=2$. Write
+$\mc E(D)=\sprod D{\mc L D}$. The map $\mc L$ commutes with taking
+adjoints, $\mc E(X)=\mc E(Y)$ and
+$\mc E(X-Y)=8\Gamma(\xi)$. Equation~\eqref{orth} implies
+\begin{equation}
+ \mc E(X)\le4\Gamma(\xi),\qquad
+ \mc E(P)+\mc E(Q)\le2\Gamma(\xi).
+ \label{polarenergy}
+\end{equation}
+For a full-space ground state, $P$ is a nonzero positive ground
+matrix. In the occupation basis it has a nonzero diagonal element.
+Its projection onto $\NN=V$ is therefore nonzero by \eqref{charges}.
+Since $[H,\NN]=0$, the half-filled minimum equals $E_0$.
+In particular every half-filled ground state is a full-space
+minimizer. This conclusion does not require a gap to the adjacent
+sectors.
+
+\subsection{Transport of vanishing overlaps}
+
+For $A$ acting on the spinless space, use the same symbol for
+$\diag(A,A)$ on the doubled space. Define
+\begin{equation}
+ \Theta(A,B)=\Tr(X A Y B^\dagger),\qquad
+ \Theta(A)=\Theta(A,A)=\norm{X^{1/2}AY^{1/2}}_{\HS}^2 .
+\end{equation}
+Then $\Theta(\id)=0$, $\Theta(B)\le4\norm B^2$, and Cauchy--Schwarz
+holds for $\Theta$. Put $E_{xy}=a_x^\dagger a_y$.
+
+\begin{lemma}\label{null}
+Let $A$ be a polynomial in $E_{xy}$ with a bounded number of terms,
+bounded coefficients and bounded degree. If the diameter of its
+support is bounded, then $\Theta(A)\to0$ as $\Gamma(\xi)\to0$,
+uniformly under these bounds and the assumptions of Theorem~\ref{thpair}.
+\end{lemma}
+
+\begin{proof}
+Work along any sequence with $\Gamma\to0$. Call $A$ null when
+$\Theta(A)\to0$. Null sequences are closed under bounded linear
+combinations with a bounded number of summands. For the next two
+steps we bound the number of sites but allow their mutual distances
+to vary.
+
+For $\mc U(D)=A D B^\dagger$ the commutator reads
+\begin{align}
+ [\mc L,\mc U](D)
+  &= [T_0,A]D B^\dagger+A D[T_0,B]^\dagger \nonumber\\
+  &\quad-\sum_{ij} W_{ij}
+   \big(N_i A D B^\dagger N_j-A N_i D N_j B^\dagger\big).
+ \label{commU}
+\end{align}
+The parenthesis in \eqref{commU} equals
+$[N_i,A]D B^\dagger N_j+A N_iD[B^\dagger,N_j]$.
+Only terms touching the support of $A$ or $B$ survive.
+Consequently the commutator has bounded norm on Hilbert--Schmidt
+space. The polynomials $[T_0,A]$ and $[T_0,B]$ satisfy bounds of
+the same kind, with possibly larger constants.
+
+Fix a site $k$ and write $\mc N(D)=N_k D N_k$,
+$\mc L_b=\mc L+b\mc N$, $0\le b\le w_0$. Both $\mc L$ and $\mc N$
+are nonnegative as Hilbert--Schmidt operators. Equation~\eqref{orth}
+holds for $\mc L_b$ since the cross term now contains
+$W-b e_k e_k^{\mathsf t}\ge0$. For $s>0$ the contraction
+$R_b=(1+s\mc L_b)^{-1}$ preserves positive matrices. Indeed, for
+$D\ge0$ decompose $R_b D=D_+-D_-$ into its positive and negative
+parts. Testing the resolvent equation against $D_-$ gives
+$0\le\sprod{D_-}D\le-\norm{D_-}_{\HS}^2$.
+By \eqref{polarenergy},
+$\norm{(R_0-1)X}_{\HS}^2\le4s\Gamma$, and likewise for $Y$.
+
+The resolvent identity
+\begin{equation}
+ \mc U R_0-R_b\mc U=sR_b([\mc L,\mc U]+b\mc N\mc U)R_0
+ \label{res}
+\end{equation}
+with $b=0$, $s=1$, tested between $X,Y$, gives
+$\sprod{X}{[\mc L,\mc U]Y}\to0$. The uniform commutator bound
+justifies replacing the two resolvents on the right by the identity
+in this matrix element.
+
+Suppose $A$ is null and take $B=A$. For fixed $s>0$ and $b=w_0$,
+the matrix element of the left side of \eqref{res} is bounded above
+by $\Theta(A)+o(1)$, since $R_b$ and $\mc U$ preserve positivity.
+After division by $s$, replacing $R_b$ on the right by $R_0$ costs
+at most $4sb\norm{[\mc L,\mc U]+b\mc N\mc U}$ by the resolvent
+identity. The commutator term tends to zero by the preceding step.
+It follows that $b\limsup\Theta(N_k A)\le Csb$. Let $s\downarrow0$.
+Interchanging $X,Y$ and taking adjoints gives the same assertion
+for $A N_k$.
+
+Testing \eqref{commU} now shows that
+$\Theta([T_0,A],B)\to0$ for every allowed $B$ whenever $A$ is
+null. Indeed the other terms have a null first argument $A,N_iA$
+or $AN_i$. Taking $B=[T_0,A]$ proves that $[T_0,A]$ is null.
+Hence left multiplication by $[T_0,N_i]$ preserves nullity, by
+applying the commutator to $N_iA$ and subtracting $N_i[T_0,A]$.
+The same holds for $[N_j,[T_0,N_i]]$. On an edge,
+\begin{equation}
+ [N_j,[T_0,N_i]]=K_{ji}E_{ji}+K_{ij}E_{ij},\qquad
+ N_j[N_j,[T_0,N_i]]=K_{ji}E_{ji}.
+ \label{edge}
+\end{equation}
+The density terms have dropped out. Since $|K_{ji}|\ge t_0$,
+multiplication by either oriented edge preserves nullity.
+Use $[E_{xz},E_{zy}]=E_{xy}$ for distinct sites along a shortest
+path. At bounded distance this requires a bounded number of steps.
+Starting with the identity gives the assertion for every polynomial
+in the lemma. A violation of uniformity would supply a sequence
+contradicting this argument.
+\end{proof}
+
+\subsection{A reflected second moment}
+
+Write $\mc B(D)=k^{-1}\sum_{x\in I} A_x D A_x^\dagger$.
+The singular value decomposition of $C$ and Hilbert--Schmidt
+Cauchy--Schwarz give
+\begin{equation}
+ |\Tr(C^\dagger A C B)|^2
+ \le \Tr(P A P A^\dagger)\Tr(Q B Q B^\dagger)
+ \le \Tr(P A P A^\dagger)\norm B^2 .
+\end{equation}
+Thus $|\av{O_I}_\xi|^4\le \norm{\mc B(P)}_{\HS}^2$ by Jensen's
+inequality and $\norm P_{\HS}=1$. Expanding the four blocks gives
+\begin{equation}
+ \norm{\mc B(P)}_{\HS}^2+\norm{\mc B(Q)}_{\HS}^2
+ -2\norm{\mc B(C)}_{\HS}^2
+ =\frac1{k^2}\sum_{x,y\in I}\Theta(A_x^\dagger A_y).
+ \label{second}
+\end{equation}
+If all $A_x$ have the same spinless charge, the products on the
+right preserve number. For bounded support they are bounded
+polynomials in $E_{ij}$, as follows by normal ordering and induction
+on the number of contractions. This assertion is uniform for
+bounded operators on a fixed maximum number of modes, by finite
+dimensionality. Lemma~\ref{null} gives \eqref{reflect} since
+$\mc B(C)$ represents $R_I\xi$.
+\section{Conditioning and charged spin scalars}\label{apporder}
+
+\subsection{From a Gram eigenvalue to a low-energy mean}
+
+For a local family $O_x$ of contractions of common nonzero charge
+let $\lambda_\psi(O)\ge\rho V$. By the equality of the nonzero spectra
+of a Gram matrix and its frame operator there is a unit vector $\phi$
+with $\sum_x |z_x|^2\ge\rho V$, $z_x=\sprod\phi{O_x\psi}$. Thus
+$F=V^{-1}\sum_x\bar z_x O_x$ satisfies $\norm F\le1$ and
+$\norm{F\psi}\ge\rho$. For
+$\xi=(\psi+F\psi)/(1+\norm{F\psi}^2)^{1/2}$ the particle sectors give
+\begin{align}
+ \av F_\xi&=\frac{\norm{F\psi}^2}{1+\norm{F\psi}^2}\ge\rho^2/2,\\
+ \Gamma(\xi)&\le \sprod{F\psi}{(H-E_0)F\psi}
+ \le\av{[F^\dagger,[H,F]]}_\psi .
+ \label{trial}
+\end{align}
+The last inequality uses the full-space minimum established in
+Appendix~\ref{appref}. For bounded even local operators of fixed
+radius the double commutator is $O(V^{-1})$ in norm. For each local
+term of $H$ only a bounded number of ordered pairs of centers can
+contribute, since even operators with disjoint supports commute.
+
+Use a cyclic ordering of the sites with consecutive graph distances
+at most three~\cite{Sek,Fauseweh}. A segment $I$ of $k$ sites then
+has diameter at most $3(k-1)$. Each site occurs in $k$ segments of
+length $k$. A positive lower bound on the real part of a volume
+mean therefore holds on some segment for each $k\le V$.
+
+\subsection{A block estimate}
+
+We detail the conditioning step since we will use it for a charged
+observable as well as for neutral spins. Let $J_1,\ldots,J_d$ be
+Hermitian contractions obtained by averaging bounded even local
+operators over a segment of length $k$. Let $D$ be one more Hermitian
+contraction, possibly zero. We require
+\begin{equation}
+ \norm{[J_j,[J_j,H]]}+\norm{[J_j,[J_j,D]]}
+       +\sum_l\norm{[J_j,[J_j,J_l]]}\le C/k .
+ \label{disturb}
+\end{equation}
+For local averages with fixed range this follows from the support
+count above. In the energy term there are $O(k)$ nonzero triples
+before division by $k^2$. We use the score
+\begin{equation}
+    s_I=\av D+\sum_{j=1}^d a_j\av{J_j}^2,\qquad a_j>0 ,
+ \label{score}
+\end{equation}
+where the operators and their coefficients restrict to subsegments
+by averaging the same site families.
+
+For a decreasing sequence $\epsilon_k>0$ with $\epsilon_k\to0$, let
+$M_k$ be the supremum of $s_I$ over the allowed models, families,
+segments and normalized states with $V\ge k$ and
+$\Gamma\le\epsilon_k$. In each application we fix the coupling bounds,
+the admissible operator families and the weights for all lengths.
+The families restrict to subsegments. Coefficients chosen using a
+trial state are subsequently held fixed when the state is changed,
+including under conditioning and rotation. Put
+$M_*=\inf_k M_k$. By convexity, a segment of length $k$ split into
+$j$-blocks and a remainder gives
+\begin{equation}
+       s_I\le M_j+C_0 j/k\qquad(\Gamma\le\epsilon_j,\quad k\ge j)
+ \label{blocks}
+\end{equation}
+with $C_0=2(1+\sum_l a_l)$. Consequently $M_k\to M_*$.
+
+\begin{lemma}\label{sharp}
+For any $v>0$ there is $g>0$ such that, at all sufficiently large
+$k$, $\Gamma\le\epsilon_k$ and $s_I\ge M_*-g/4$ imply
+$\var(J_j)<v$ for every $j$.
+\end{lemma}
+\begin{proof}
+For $J=J_j$ set $K_\pm=(\id/2\pm J/4)^{1/2}$,
+$w_\pm=\av{K_\pm^2}\ge1/4$, and let $\av{\cdot}_\pm$ denote the
+states $K_\pm\xi/\sqrt{w_\pm}$. Then
+\begin{equation}
+ w_\pm(\av J_\pm-\av J)=\pm\var(J)/4,\qquad
+ \sum_\pm w_\pm\av O_\pm-\av O
+   =-\tfrac12\sum_\pm\av{[K_\pm,[K_\pm,O]]}.
+ \label{weakmeas}
+\end{equation}
+Since $K_\pm\ge\id/2$, the inverse of $X\mapsto K_\pm X+XK_\pm$,
+given by $\int_0^\infty \e^{-sK_\pm}X\e^{-sK_\pm}\dd s$, has norm
+at most one. It commutes with $[J,\cdot]$ since $[J,K_\pm]=0$.
+Applying it twice to $[K_\pm^2,[K_\pm^2,O]]=[J,[J,O]]/16$
+bounds $\norm{[K_\pm,[K_\pm,O]]}$ by $\norm{[J,[J,O]]}/16$.
+Hence the mean disturbance in the
+energy and in each linear expectation in \eqref{score} is $O(k^{-1})$.
+The gain in the average of $\av J_\pm^2$ is at least
+$\var(J)^2/4$ since $\sum_\pm w_\pm^{-1}\ge4$.
+For the other squares use convexity. If $\var(J)\ge v$, a branch
+therefore satisfies
+\begin{equation}
+         s'_I\ge s_I+g,\qquad
+         \Gamma'\le4(\epsilon_k+C/k),
+ \qquad g=\tfrac18 v^2\min_j a_j
+\end{equation}
+for large $k$. The energy estimate holds on both branches by
+nonnegativity. Fix $j'$ with $M_{j'}<M_*+g/4$ and then take $k$
+so large that $\Gamma'\le\epsilon_{j'}$ and $C_0j'/k<g/4$.
+Equation~\eqref{blocks} contradicts $s'_I\ge M_*+3g/4$.
+\end{proof}
+
+No rate for Lemma~\ref{null} is needed. For each fixed $k$ we can
+choose $\epsilon_k\le1/k$ small enough that the error in
+\eqref{reflect} is at most $1/k$ for all the families under
+consideration, and then take successive minima.
+
+\subsection{Local scalar algebra}
+
+We first prove a stronger assertion about the first moment. For any
+families satisfying \eqref{scalar} with fixed $r,p$ and contiguous
+segments $I$ of the cyclic ordering above,
+\begin{equation}
+ \av{O_I}_\xi\longrightarrow0
+ \quad\text{if}\quad |I|\to\infty,\quad \Gamma(\xi)\to0 .
+ \label{quiet}
+\end{equation}
+The states need not be eigenstates of particle number. Taking adjoints
+reduces this assertion to $p>0$.
+
+Write $c_\sigma(v)=\sum_x v_x c_{x\sigma}$,
+$b(v)=c_\dn(v)c_\up(v)$. Every such local scalar is a linear
+combination of a bounded number of products of $b(v)$ and $b(v)^\dagger$,
+with real unit orbitals on the support. Each product contains $p$
+more annihilating than creating pairs and the coefficients are bounded
+uniformly.
+
+To see this, normal order and project onto the prescribed charge and
+the spin invariants. Dual spinors are converted to spinors by the
+alternating tensor. The invariants of $2l$ spinors are spanned by
+products of alternating contractions. Indeed the spin-zero
+multiplicity is the difference of the weight-zero and weight-one
+multiplicities, $\binom{2l}l-\binom{2l}{l-1}$. There are this many
+noncrossing matchings. Their products are independent, since their
+leading words in the ordered spin basis put the first spin at the
+left endpoint of each arc and the second at the right. Such a word
+determines the matching by the usual last-in first-out rule.
+
+Undoing the dual conversion gives singlet pairs, their adjoints and
+$E^{\rm ph}_{yx}=\sum_\sigma c_{y\sigma}^\dagger c_{x\sigma}$.
+When reordering the factors, each CAR contraction removes a
+creator and an annihilator and contracts their spin indices
+invariantly. The charge is unchanged and the degree drops by two,
+so induction applies. For $B_{xy}=2b_{xy}$,
+the canonical anticommutation relations give
+\begin{equation}
+  [b_{xx}, B_{xy}^\dagger]
+       =2\delta_{xy}\id-(1+\delta_{xy})E^{\rm ph}_{yx}.
+ \label{mixed}
+\end{equation}
+For $x\ne y$,
+$B_{xy}=b((e_x+e_y)/\sqrt2)-b((e_x-e_y)/\sqrt2)$.
+This proves the assertion without using auxiliary sites. To bound
+coefficients, choose a basis from these products for each possible
+support cardinality. There are only finitely many cardinalities by
+the degree and radius bounds. Equivalence of norms on each
+finite-dimensional local algebra gives uniform bounds.
+
+If \eqref{quiet} fails, a phase may be chosen so the real mean is
+bounded below. Expand each operator in the basis just described,
+padding shorter lists by zeros. By the triangle inequality one
+product family, with coefficients of modulus at most one after a
+fixed rescaling, retains a positive lower bound $c$ along a
+subsequence. Call the resulting operators $O_x$ again. The maps of
+$b(v)$ and its adjoint have respective left factors $a(v),a(v)^\dagger$
+and right factors $a(\eta v),a(\eta v)^\dagger$ by \eqref{rep}.
+In a product the right factors occur in reverse order. Assign the
+coefficient to the right factor. The left factor $A_x$ has spinless
+charge $-p$ and the reflection $R_x$ is a local contraction. For
+example the map $C\mapsto a(v) C a(v)^\dagger$ corresponds to
+$\sum_{ij}\eta_i\bar v_i v_j c_{i\dn}^\dagger c_{j\up}$.
+Composition and \eqref{charges} give
+\begin{equation}
+                  [\NN,R_x]=0,\qquad [S^z,R_x]=-p R_x .
+\end{equation}
+
+\subsection{A zero of the rotated mean}
+
+Let $U_g$ be physical spin rotation and set
+$F(g)=\av{U_g^\dagger R_I U_g}_\xi$. If $F$ never vanished, its
+phase on the loop $U_g=\exp(-\ii\theta S^z)$,
+$0\le\theta\le4\pi$, would wind $-2p$ times. This is impossible
+since the loop is contractible in $\SU$. Thus some rotation sets
+the reflected mean to zero. This argument works when $R_I$ is a
+sum of tensors of different ranks.
+
+For clarity we describe a finite set of observables that controls
+all rotations. On a bounded number of sites the functions
+$g\mapsto U_g^\dagger R_x U_g$ have entries in a common
+finite-dimensional right-translation-invariant subspace of $L^2(\SU)$.
+Indeed they are polynomials of bounded degree in the entries of $g$
+and their conjugates. With normalized Haar measure and an orthonormal
+basis $\varphi_\nu$ of this subspace write
+\begin{equation}
+ U_g^\dagger R_x U_g=\sum_\nu\varphi_\nu(g) R_{x,\nu},\qquad
+       \norm{R_{x,\nu}}\le1 .
+\end{equation}
+The bound follows by integrating against $\bar\varphi_\nu$.
+Use the Hermitian real and imaginary parts of $R_{I,\nu}$ for the
+$J_j$, with a common coefficient $a$, and $D=\Re O_I$.
+The quadratic part of \eqref{score} is $a\int |F(g)|^2\dd g$ and
+is spin invariant. Choose $a$ so small that this part is at most $c/4$.
+
+The assumed sequence supplies $M_k\ge c$ for each fixed $k$ by
+partitioning a long segment and discarding a vanishing remainder.
+At near-maximal score the real mean of $O_I$ is at least $c/2$.
+Rotate to a zero of $F$. This preserves the score and the energy,
+so Lemma~\ref{sharp} holds also in the rotated state. Consequently
+$\norm{R_I\xi_{\rm rot}}\le C\sqrt v$ there, by the expansion at
+$g=1$ and the vanishing mean. This contradicts \eqref{reflect}
+for small $v$ and then large $k$. This proves \eqref{quiet}.
+Applying \eqref{trial} and segment averaging to the original
+Gram family proves Theorem~\ref{thscalar}.
+
+\subsection{Singlets of arbitrary internal size}
+
+Suppose $\lambda_\psi(b)\ge\rho V$. Take a unit vector $\phi$ with
+$\sum_{ij}|\sprod\phi{b_{ij}\psi}|^2\ge\rho V$ and put
+$f_{ij}=\overline{\sprod\phi{b_{ij}\psi}}$. The matrix is symmetric.
+Each row, and hence each column, has Euclidean norm at most one,
+since $\norm{\sum_j v_j b_{ij}}\le\norm v_2$. Here $\norm v_2$
+denotes the Euclidean norm of the coefficients. Put
+\begin{equation}
+ O_i=\sum_j f_{ij}b_{ij},\qquad
+ F=V^{-1}\sum_i O_i=V^{-1}\sum_{ij} f_{ij}c_{j\dn}c_{i\up}.
+\end{equation}
+Again $\norm{F\psi}\ge\rho$. In \eqref{trial} the right side is
+$O(V^{-1/2})$. In fact the commutator of $VF$ or its adjoint
+with a single field is a field of bounded norm, by the row and
+column bounds. A second commutator is bounded by $C\sqrt V$ by
+the row or column $\ell^1$ bound. Expanding each term of $H$ by
+Leibniz gives the same bound per monomial, and the absolute sum of
+the coefficients of $H$ is $O(V)$. Division by $V^2$ gives the claim.
+
+Use $D=\Re O_I$ and the three components of
+$\bm J=k^{-1}\sum_{i\in I}\eta_i\bm S_i$ in \eqref{score}.
+Equation~\eqref{disturb} holds since the commutator of any component
+of $\bm J$ with a normalized orbital field has norm at most $1/(2k)$,
+irrespective of its range. The score is spin invariant for a common
+small weight $a$. As before $M_k$ has a strictly positive lower
+bound independent of $k$. Rotate the spin mean to the $z$ axis.
+Write $O_I=(X_I+Y_I)/2$, with $X_i=\sum_j f_{ij}c_{j\dn}c_{i\up}$
+and $Y_i=-\sum_j f_{ij}c_{j\up}c_{i\dn}$. Thus
+$\max(|\av{X_I}|,|\av{Y_I}|)\ge|\av{O_I}|$. A spin flip
+exchanges $X_I,Y_I$ and preserves the zero transverse mean.
+We may therefore use $X_I$ in \eqref{reflect} with $A_i=a_i$,
+$B_i=a(\eta f_i)$ and $R_I=J^x-\ii J^y$. Its norm on the rotated
+state is at most $2\sqrt v$ by Lemma~\ref{sharp}. The contradiction
+proves the first part of Theorem~\ref{thpair}.
+\section{Triplets of fixed internal range}\label{apptrip}
+
+Suppose the second conclusion of \eqref{pairzero} fails. There are
+boundedly many partners at distance at most $r$ from a given site.
+Enumerate them at each site, padding with zeros. Apply the frame
+argument of Appendix~\ref{apporder} to all three components and
+all partners. For some fixed component and partner index the sum
+of squared matrix elements is at least a positive constant times
+$V$, along a subsequence. Multiply each pair in this subfamily by
+the conjugate of its matrix element after normalizing the operators
+to contractions. Apply \eqref{trial}. The following formulation
+keeps track of the spin indices throughout the argument.
+
+\subsection{Two spin tensors}
+
+Use the spinor $c_x=(c_{x\up},c_{x\dn})^{\mathsf t}$ and its dual
+$\tilde c_x=(c_{x\dn}^\dagger,-c_{x\up}^\dagger)^{\mathsf t}$.
+Both transform by the same $g\in\SU$. At site $x$ with chosen
+partner $y\ne x$ introduce
+\begin{align}
+ D_{x,ab}&=\tfrac12 z_x(c_{y,a}c_{x,b}+c_{y,b}c_{x,a}),\\
+ R_{x,abcd}&=|z_x|^2\eta_x\eta_y
+   (\tilde c_{y,a}c_{y,b})(\tilde c_{x,c}c_{x,d}),
+ \qquad a,b,c,d\in\{1,2\}.
+ \label{tensor}
+\end{align}
+Here $|z_x|\le1$ includes a common normalization. Missing partners
+give zero for both tensors. The components are contractions and
+transform by $g^{\otimes2}$ and $g^{\otimes4}$, respectively.
+The trial argument above gives, for every fixed $k$ and arbitrarily
+small excess energy, a segment $I$ of size $k$ with
+$\norm{\av{D_I}}_2\ge c_0>0$, where the norm sums over both matrix
+indices. The factor $1/\sqrt2$ relating the off-diagonal entry to
+$D_{xy,0}$ only changes $c_0$.
+
+By \eqref{rep}, $D_{x,11}$ acts by left multiplication with
+$A_x=-z_x a_y a_x$. Its reflection is exactly $R_{x,1111}$,
+since reflection of $a_x$ is $\eta_x S_x^-$ and the two spin
+operators commute. Thus
+\begin{equation}
+ |\av{D_{I,11}}|^4\le2\norm{R_{I,1111}\xi}^2+1/k
+ \qquad(\Gamma\le\epsilon_k).
+ \label{tripref}
+\end{equation}
+The assertion holds in every rotated state. It is here that
+bounded internal distance is used in applying Lemma~\ref{null}.
+
+\subsection{The two scalar contractions}
+
+Set $d=\av{D_I}$, $r'=\av{R_I}$ and choose the score
+\begin{equation}
+ s_I=\norm d_2^2+a\norm{r'}_2^2,\qquad 0<16a<c_0^2/4 .
+\end{equation}
+This is \eqref{score} with zero linear part and the Hermitian real
+and imaginary parts of the entries as the $J_j$. The score is spin
+invariant and $M_*\ge c_0^2$. For small $v$, Lemma~\ref{sharp}
+applies on all sufficiently large blocks with $s_I\ge M_*-g/4$
+and $\Gamma\le\epsilon_k$. On such a block $\norm d_2\ge c_0/2$,
+and the variance bounds hold after every spin rotation.
+
+With the block index $I$ suppressed on the right, define
+\begin{align}
+ B_I&=\tfrac12(D_{11}D_{22}+D_{22}D_{11})-D_{12}D_{12},\\
+ C_I&=\sum_{a,b,c,d=1}^2 D_{ab}D_{cd}R_{abcd}^\dagger .
+ \label{two}
+\end{align}
+The first is the alternating contraction of two symmetric spinors.
+In the second the four spin indices are contracted with the dual
+tensor. Both are exact spin scalars of charge $-4$.
+Replacing each entry by its mean changes either expectation by at
+most $C\sqrt v$. Indeed the difference of an entry or its adjoint
+from its mean has norm on $\xi$ at most $2\sqrt v$. Replace factors
+from right to left and use the contraction bounds. No factorization
+of correlations in the original ground state has been assumed.
+
+For sufficiently small $v$ and sufficiently large $k$ there is a
+uniform $b_0>0$ with
+\begin{equation}
+                   \max(|\av{B_I}|,|\av{C_I}|)\ge b_0 .
+ \label{either}
+\end{equation}
+Otherwise take $v\downarrow0$, $k\to\infty$ in the range of
+Lemma~\ref{sharp} and pass to a convergent subsequence of the
+two mean tensors. In the limit $\det d=0$ and $d\ne0$. A complex
+symmetric matrix of rank one is a multiple of $u u^{\mathsf t}$.
+Rotate the unit vector $u$ to the first basis vector by an element
+of $\SU$. The only surviving entry is now $d_{11}\ne0$. The second
+contraction in \eqref{two} tends to $d_{11}^2\overline{r'_{1111}}$.
+But \eqref{tripref} and sharpness in this rotated state imply
+$|d_{11}|^4\le2|r'_{1111}|^2$. This proves \eqref{either}, including
+the fully polarized case.
+
+\subsection{Keeping the support fixed}
+
+Fix $v$ and then a single $k$ for which all the preceding estimates
+hold and $M_k\le M_*+g/16$. Take segments of lengths $m\to\infty$
+divisible by $k$, with $\Gamma\le\epsilon_m$ and
+$s_I\ge M_*-g/16$. By convexity their $k$-blocks have average score
+at least $M_*-g/16$. At most $2/5$ can have score below $M_*-g/4$,
+since no block exceeds $M_*+g/16$.
+
+At the first site of each good block put the operator selected by
+\eqref{either}, divided by 16 and multiplied by a phase making its
+expectation positive. Put zero at all other sites. This is a family
+of scalar contractions with radius at most $3(k-1)+r$ and mean on
+the long segment at least $3b_0/(80k)$. This contradicts
+\eqref{quiet} at $p=2$ with a radius fixed before $m\to\infty$,
+and proves Theorem~\ref{thpair}.
+\section{Comparison of twists and local rotations}\label{apptherm}
+
+\subsection{A partition function inequality}
+
+Allow up and down spins to have different hopping matrices $K_+,K_-$
+on the bipartite graph. In \eqref{mat} omit the shift $-E_0/2$ and
+denote the two resulting matrices by $T_+,T_-$. The Hamiltonian acts by
+\begin{equation}
+                C\mapsto T_+C+CT_- -\sum_\alpha M_\alpha C M_\alpha.
+\end{equation}
+This uses only $W\ge0$. Expand the Gibbs operator in its last term.
+For $0<s_1<\ldots<s_l<\beta$ and a string of indices $\alpha_j$, put
+\begin{equation}
+ L_\pm(\omega)=
+ \e^{-(\beta-s_l)T_\pm}M_{\alpha_l}\e^{-(s_l-s_{l-1})T_\pm}
+ \cdots M_{\alpha_1}\e^{-s_1T_\pm}.
+\end{equation}
+There is one evolution for each time interval, with endpoints
+$s_0=0$ and $s_{l+1}=\beta$. The empty string gives
+$\e^{-\beta T_\pm}$. In the convergent Dyson
+expansion each term acts as $L_+(\omega) C L_-(\omega)^\dagger$,
+with positive integration measure given by the ordered time integrals
+and the sums over strings. Let $P_j$ project onto spinless number $j$.
+By \eqref{charges} the trace at half filling is the sum of the traces
+on the blocks $P_j C P_j$. Thus
+\begin{equation}
+ Z(K_+,K_-)=\int\dd\omega\sum_j\Tr(P_j L_+(\omega))
+                     \overline{\Tr(P_j L_-(\omega))}.
+\end{equation}
+For the full trace there is a single term with $P=\id$ in place
+of the sum. At equal hoppings the antiunitary $C\mapsto C^\dagger$
+commutes with the Hamiltonian and reverses every $Q_x$ by
+\eqref{charges}. Thus the centered full trace has $\av{n_x}=1$.
+Cauchy--Schwarz proves \eqref{partition} in both cases.
+For $K_\pm$ with phases $\pm\theta h$ this gives
+\begin{equation}
+ F_s(-2\theta)\ge\tfrac12\{F_c(\theta)+F_c(-\theta)\}.
+\end{equation}
+Equality holds at zero. Taking two derivatives proves
+\eqref{comparison} without requiring $F_c$ to be even. At fixed
+number away from half filling the two number projections would
+differ. The argument would then lose the equality at the origin.
+
+\subsection{A singlet estimate in a staggered field}\label{field}
+
+There is a useful intermediate case in which the reflection of a
+pair still controls its thermal correlations directly. Add
+$-h M^{\rm st}_z$ to \eqref{H}, where $M^{\rm st}_\alpha=\sum_x\eta_x S_x^\alpha$,
+and fix $h>0$, $T>0$. Use $W\ge0$ and either trace of the preceding
+subsection. No restriction on dimension is needed. Set
+$J_\alpha=M^{\rm st}_\alpha/V$ and $J^\pm=J_x\pm\ii J_y$. We claim that
+the singlet Gram matrix in this state satisfies
+\begin{equation}
+ \frac1V\lam\!\left[\big(\av{b_{ij}^\dagger b_{kl}}_{\beta,h}\big)_{ij,kl}\right]
+          \le\sqrt2\left(\frac{C_{\beta,h}}{V}\right)^{1/4},
+ \qquad C_{\beta,h}=\frac1{2\beta h}+2\beta\Delta t_1+\frac{\beta h}{8}.
+ \label{fieldestimate}
+\end{equation}
+This estimate is singular as $h\downarrow0$.
+
+By \eqref{charges} the field changes both spinless generators by the
+same diagonal term. The expansion above, including the half-filling
+projection when present, now consists of maps $C\mapsto L C L^\dagger$.
+The trace of their composition with $C\mapsto A C B^\dagger$ is
+$\Tr(LA)\overline{\Tr(LB)}$. For coefficients with
+$\sum_j|f_{ij}|^2\le1$ take $\mathcal P_i=\sum_j f_{ij}c_{j\dn}c_{i\up}$,
+acting by $A_i C D_i$ with $A_i=a_i$ and $D_i=\sum_j f_{ij}\eta_j a_j$.
+Since $\mathcal P_i^\dagger \mathcal P_j$ acts by $A_i^\dagger A_j C D_j D_i^\dagger$,
+we may apply Cauchy--Schwarz to its two trace factors.
+With $R_i=\eta_i S_i^-$ and $Y_i(C)=D_i^\dagger C D_i$ it gives
+\begin{equation}
+ |\av{\mathcal P_i^\dagger \mathcal P_j}|^2
+  \le\av{R_i^\dagger R_j}\av{Y_i^\dagger Y_j},\qquad
+ \left\langle\left(V^{-1}\sum_i \mathcal P_i\right)^\dagger
+              \left(V^{-1}\sum_i \mathcal P_i\right)\right\rangle
+          \le\av{J^+J^-}^{1/2}.
+\end{equation}
+Both factors in the first bound are nonnegative by the trace formula.
+The second follows by Cauchy--Schwarz over $i,j$ and $\norm{Y_i}\le1$.
+
+Write $\Da$ for the Duhamel form defined below, here evaluated in
+the field. The partition function for a vector field depends only on
+its length. Two transverse derivatives with respect to the field give
+$\beta^2 V^2\Da(J_x,J_x)=\beta V\av{J_z}/h$, and similarly for $y$.
+For Hermitian $A$ acting within the trace space the spectral inequality
+\begin{equation}
+ \av{A^2}\le\Da(A,A)+\tfrac\beta4\av{[A,[H-hM^{\rm st}_z,A]]}
+\end{equation}
+follows from $1\le(\tanh x)/x+x\tanh x$ at half the dimensionless
+energy difference $x$. In the canonical trace we apply this only
+to $J_x,J_y$, both of which preserve total particle number.
+The density interaction commutes with $J_x$.
+Each ordered spin hopping term contributes at most $4t_1/V^2$
+to the double commutator norm, and the field contributes at most
+$h/(2V)$. Thus $\av{J_x^2},\av{J_y^2}\le C_{\beta,h}/V$, and
+$\av{J^+J^-}\le4 C_{\beta,h}/V$. The estimate holds also at $-h$ with $|h|$ in the constant.
+By a spin flip it therefore bounds the other opposite-spin ordering
+in the original state at $h$.
+The triangle inequality in the thermal norm gives the resulting
+estimate for $V^{-1}\sum_{ij} f_{ij}b_{ij}$.
+
+Finally apply the frame argument of Appendix~\ref{apporder} to
+the Hilbert--Schmidt vectors $b_{ij}\sqrt\rho$ with $\rho$ the
+Gibbs state. In the canonical case these are maps from the
+$V$-particle sector into the $(V-2)$-particle sector. The Gram
+products preserve particle number. The resulting coefficient rows have Euclidean norm
+at most one, and the thermal norm of the last average is at least
+the Gram eigenvalue divided by $V$. This proves \eqref{fieldestimate}.
+For the zero-field problem we turn to the response to a twist.
+\subsection{Spin and particle--hole rotations}
+
+We prove the two logarithmic estimates together. Use one orientation
+of each bond and add its Hermitian conjugate. Bonds are indexed by
+$(x,d)$, retaining distinct periodic images even when their endpoints
+coincide on the $L=2$ torus. Write $a,b,c=-\ii(\sigma_x,\sigma_y,\sigma_z)/2$,
+respectively. For the spin estimate, replace $K_{xy}$ by
+$K_{xy}\exp A_e$ acting on $c_y$, with $A_e\in\su$. Local spin
+rotations leave the density interaction unchanged and preserve the
+trace sector. We will call this the spin case.
+
+For Theorem~\ref{thweak} work on the full Fock space. In terms of
+$\chi_x=(c_{x\up},\eta_x c_{x\dn}^\dagger)^{\mathsf t}$ the hopping
+and chemical potential matrices are
+\begin{equation}
+ L_e^0=\diag(K_{xy},-\eta_x\eta_y K_{yx})=j_e\id+D_e,\qquad
+ V_x^0=-\mu\sigma_z .
+ \label{nambu}
+\end{equation}
+On nearest-neighbor links $j_e=K_{xy}$ and $D_e=0$. On diagonal
+links $j_e=0$ and $D_e=K_{xy}\sigma_z$. The on-site interaction
+is invariant under rotations of $\chi_x$, since
+$Q_x^2=n_x^\chi-2n_{x,1}^\chi n_{x,2}^\chi$ is the single-occupancy
+projector in these variables. On \emph{both} kinds of links a
+physical charge twist multiplies $L_e^0$ by $\exp(-2\theta h_e c)$.
+
+In addition to $A_e$ introduce independent $F_x\in\su$. Replace
+$L_e^0,V_x^0$ by
+\begin{equation}
+ L_e(A,F)=\e^{-F_x}L_e^0\e^{F_x}\e^{A_e},\qquad
+ V_x(F)=\e^{-F_x}V_x^0\e^{F_x}.
+ \label{orientation}
+\end{equation}
+For $\gamma>0$ take $\widehat F=\gamma F$ as the site coordinate.
+In the spin case and for $\epsilon=0$ omit the site coordinate,
+setting $\gamma=0$. Let $\mc K=-\beta H(A,F)$ and
+$\ZZ(A,\widehat F)=\Tr\e^{\mc K}/Z(0,0)$ in the chosen trace.
+Write $(\dd F)_e=F_y-F_x$. Substitute $\chi_x\mapsto\e^{-F_x}\chi_x$
+(or $c_x\mapsto\e^{-F_x}c_x$ in the spin case). Unitary invariance
+of the trace gives the identities near the origin
+\begin{align}
+ \ZZ(\dd F,\gamma F)&=\ZZ(B(F),0),\qquad
+ B_e(F)=\log\big(\e^{F_x}\e^{F_y-F_x}\e^{-F_y}\big),\label{gauge}\\
+ \ZZ((h+\dd f)c,0)&=\ZZ(hc,0).
+ \label{abelian}
+\end{align}
+Indeed in \eqref{orientation} the transformed hopping is
+$L_e^0\e^{F_x}\e^{A_e}\e^{-F_y}$ and the site matrix returns to
+$V_x^0$. In \eqref{abelian} both unperturbed matrices commute with
+$c$. For $F=f g$ along any one fixed axis $g$, $B(F)=0$ identically.
+In general rotations of $\chi$ mix physical particle-number sectors.
+The second construction therefore uses the full trace.
+
+Only derivatives at zero through order four will be used. A coefficient
+of $D^j\mc K$ with $m\ge1$ site derivatives involves $D_e$ or $V_x^0$,
+and has norm at most
+\begin{equation}
+ C_j\beta J\epsilon\gamma^{-m}
+             =C_j\beta J\epsilon^{1-m/4}\le C_j\beta J,\qquad m\le j\le4.
+ \label{scale}
+\end{equation}
+The other coefficients are bounded directly. Each term involves only
+one bond and its endpoint, or one site. These estimates are uniform
+even as $\gamma\downarrow0$. All changes of variables were made for
+real field components. Complex test functions below denote multilinear
+extensions of the derivatives.
+
+\subsection{Second derivatives}
+
+At zero field write $\rho=\e^{\mc K}/Z(0,0)$, $X_v=D\mc K[v]$, and
+\begin{equation}
+ \Da(X,Y)=\int_0^1\Tr(\rho^s X\rho^{1-s}Y)\,\dd s,\qquad
+ \mc R(h,k)=-D^2\ZZ[(hc,0),(kc,0)] .
+\end{equation}
+Differentiating the exponential gives
+\begin{equation}
+ D^2\ZZ[v,w]=\av{D^2\mc K[v,w]}+\Da(X_v,X_w).
+\end{equation}
+In particular $\Da(X^\dagger,X)\ge0$. For a vertex function $f$ put
+$u_f=(\dd f,\gamma f)$. For $v=u_f g$ with $g$ a fixed axis,
+\eqref{gauge} and polarization give $D^2\ZZ[\bar v,v]=0$. By
+locality of $D^2\mc K$ and \eqref{abelian},
+\begin{align}
+ \Da(X_v^\dagger,X_v)&\le\Cst\norm{u_f}_2^2,\qquad
+ \mc R(h,\bar h)\le\Cst\norm h_2^2,\qquad \mc R(h,\dd f)=0 .
+ \label{secondward}
+\end{align}
+For the spin twist a global spin flip makes $Z_s$ even. In
+Theorem~\ref{thweak} complex conjugation in the occupation basis
+makes the physical $Z_c$ even. Thus, in the respective constructions,
+\begin{equation}
+             \beta F_s''=\mc R(h,h),\qquad
+             \beta F_c''=4\mc R(h,h).
+ \label{normalize}
+\end{equation}
+The factor four in the second identity comes from the angle in
+\eqref{nambu}. No sign is assumed for $\mc R$.
+\section{The fourth variation}\label{appfourth}
+
+We need an estimate for a sum of fourth derivatives of the partition
+function. All expectations in this appendix are at zero source.
+The index $\ell$ of a scalar field denotes a bond, or a site when
+there is a site coordinate. Distances between indices are distances
+between their anchor sites. We work on two-dimensional tori with
+a fixed list of finite-range bonds. Uniformly in $L$ the number
+of indices within distance $r$ of any anchor is at most $C(1+r)^2$.
+This growth bound enters the spatial sums below.
+
+\begin{lemma}\label{four}
+For a finite family of complex vertex functions $f_i$ let
+$u_i=(\dd f_i,\gamma f_i)$, $\Tens=\sum_i u_i u_i^\dagger$ and
+$Q=\sum_i S(f_i,\bar f_i)$, with $S$ as in \eqref{wedgeform}.
+Then
+\begin{equation}
+ \mc R(Q,\bar Q)\le\Cst\left(
+ \norm{\Tens}_{\HS}^2+
+ \sum_{ij}\min\big\{\norm{f_i}_\infty^2\norm{\dd f_j}_2^2,
+                     \norm{f_j}_\infty^2\norm{\dd f_i}_2^2\big\}\right).
+ \label{family}
+\end{equation}
+The constant is independent of the number of functions and of the
+volume.
+\end{lemma}
+
+\subsection{Real-time differentiation}
+
+For a direction $v$ at variable base source define
+\begin{align}
+ P_v&=\Phi_{\mc K}(X_v),\qquad
+ \Phi_{\mc K}(X)=\int_{\RR} w(t)\e^{\ii t\mc K}X\e^{-\ii t\mc K}\,\dd t,
+ &w(t)&=\frac2\pi\log\coth\frac{\pi |t|}{2}.
+ \label{qbp}
+\end{align}
+This is the quantum belief propagation kernel~\cite{Hastings,Capel}.
+Its Fourier transform is $\varphi(s)=\tanh(s/2)/(s/2)$ with
+$\varphi(0)=1$, as follows by expanding the logarithm in odd powers
+of $\exp(-\pi|t|)$ and summing the partial fractions. It is a
+nonnegative kernel of unit integral, with an integrable logarithmic
+singularity and an exponential tail. In the eigenbasis of $\mc K$,
+the divided difference of the exponential at $k_m,k_n$ is
+$(\e^{k_m}+\e^{k_n})\varphi(k_m-k_n)/2$. Consequently, for any
+source-dependent $O$,
+\begin{equation}
+ D_v\Tr(O\e^{\mc K})
+  =\Tr\big[(D_v O+\sfield_v O)\e^{\mc K}\big],
+             \qquad \sfield_v O=\tfrac12\{P_v,O\}.
+ \label{qrule}
+\end{equation}
+For $v=u_f g$, Eq.~\eqref{secondward} also controls both orderings
+of the ordinary second moment,
+\begin{equation}
+ \max\{\av{P_v^\dagger P_v},\av{P_v P_v^\dagger}\}
+ \le 2\Da(X_v^\dagger,X_v)\le \Cst\norm{u_f}_2^2 .
+ \label{L2}
+\end{equation}
+Indeed if $p_m$ are the Gibbs probabilities, either
+$p_m\varphi^2$ or $p_n\varphi^2$ is at most $(p_m+p_n)\varphi$,
+since $0<\varphi\le1$.
+
+\subsection{Locality of the derivative kernels}
+
+Use a semicolon for derivatives at the base source, so that
+$P_{1;23}=D_3D_2 P_1$. For $1\le j\le4$ expand
+$P_{1;2\ldots j}$ in scalar field components, keeping the axes fixed.
+Its operator coefficient $A_I$ with indices $I=(\ell_1,\ldots,\ell_j)$
+obeys
+\begin{equation}
+ \norm{A_I}\le\Cst\e^{-c_\beta\diam I},\qquad
+ \norm{A_I-A_I^{(r)}}\le\Cst\e^{-c_\beta r}.
+ \label{local}
+\end{equation}
+Here $c_\beta>0$ and $A_I^{(r)}$ is even and supported in the
+union of the $r$-neighborhoods of the indicated bonds or sites.
+We call a coefficient satisfying these two estimates connected.
+
+To prove \eqref{local}, write $\tau_t(X)=\e^{\ii t\mc K}X\e^{-\ii t\mc K}$
+at zero source. For a perturbation $Y$ the unitary
+$U(t)=\e^{\ii t(\mc K+Y)}\e^{-\ii t\mc K}$ solves
+$\dot U=\ii U\tau_t(Y)$. Expanding the conjugation of $\tau_t(X_v)$
+by $U$ gives time-ordered integrals of nested commutators.
+Distribute the derivatives between $X_v$ and the insertions of $Y$.
+There are at most four evolved local factors at times $|s|\le |t|$.
+Each factor carries a nonempty group of indices lying on one
+bounded support by \eqref{scale}. For fixed indices the sum of the
+integrand norms, including the time integrations, is bounded by
+$\Cst(1+|t|)^3$. This justifies differentiation under \eqref{qbp}.
+
+For each factor restrict the evolution to a neighborhood of its
+initial support of radius $r-r_*$, where $r_*$ bounds the distance
+from each insertion to its anchor, including outgoing bonds from a
+differentiated site. This keeps the approximation inside the stated
+$r$-neighborhoods. At $r<r_*$ use zero as the approximant. The finite-range
+Lieb--Robinson estimate for even fermion operators~\cite{LR} bounds
+the norm error by $\Cst\exp[-\nu(r-v_\beta |t|)]$ after adjusting
+the constants. This follows by integrating the commutator with the
+removed boundary terms. The polynomial growth of the ball can be
+absorbed by decreasing $\nu$. We apply this in the full Fock space
+before restricting to a number sector. Up to
+$|t|=r/(2\max(1,v_\beta))$ use this bound and
+$\int_{\RR}w(t)(1+|t|)^3\,\dd t<\infty$. For larger $|t|$ use
+the polynomial bound and the tail of $w$. The two errors are bounded
+by $\Cst\e^{-\nu r/2}$ and
+$\Cst\exp[-\pi r/(4\max(1,v_\beta))]$, respectively.
+On compact intervals of positive temperature the interaction norms
+of $\mc K$ have a common bound, so the velocity and both error bounds
+can be chosen uniformly. This proves the second estimate in
+\eqref{local}.
+
+For the first, take $r=\lfloor\diam I/(8j)\rfloor$. When $\diam I$
+exceeds a fixed constant the truncated supports cannot form a
+connected overlap graph. A nested commutator of even operators with
+disconnected supports vanishes, since disjoint components commute.
+The case of just one factor already requires bounded diameter.
+The same time split now proves the first estimate. In particular
+the decay rate of $w$ need not exceed a propagation velocity.
+
+If $A_I,A'_{I'}$ satisfy \eqref{local}, their commutator satisfies
+it on $I\cup I'$. The product of the norm estimates gives decay
+in $\diam I+\diam I'$. For anchor separation $D$ and maximal bond length $r_*$,
+truncating at $\lfloor D/3\rfloor-r_*$ gives disjoint supports for
+large $D$, hence exponential decay in $D$. Bounded separations
+are absorbed in the constant. The geometric mean gives
+the required diameter estimate, and truncation of both factors
+gives the support estimate. We will not use this assertion for
+ordinary products.
+
+\subsection{Isolating a positive square}
+
+Use four independent directions and put
+$M_{12}=P_{1;2}+\sfield_2P_1$, with $M_{34}$ defined in the same way.
+Applying \eqref{qrule} four times to the unnormalized trace gives
+\begin{equation}
+ D^4\ZZ[1,2,3,4]=
+ \left\langle \tfrac12\{M_{34},M_{12}\}
+ -\tfrac14[P_3,[P_4,M_{12}]]
+ +\sfield_4 M_{12;3}+\sfield_3 M_{12;4}+M_{12;34}
+ \right\rangle .
+ \label{square}
+\end{equation}
+In fact $\sfield_4\sfield_3 O=\{\sfield_4 P_3,O\}/2
+-[P_3,[P_4,O]]/4$, while differentiating $\sfield_3$ gives
+$\{P_{3;4},O\}/2$. The denominator of $\ZZ$ is constant.
+
+Choose the directions
+\begin{equation}
+              1=u_i a,\quad 2=\bar u_i b,\quad
+              3=\bar u_j a,\quad 4=u_j b .
+ \label{fields}
+\end{equation}
+Then $M_{34}(j)=M_{12}(j)^\dagger$. On summing over $i,j$ the
+first term of \eqref{square} is the expectation of
+$(M^\dagger M+MM^\dagger)/2$ for $M=\sum_i M_{12}(i)$.
+It remains to bound the other four terms.
+
+In the following array, digits in one group belong to a single
+connected coefficient. A lone digit denotes an undifferentiated
+$P$. The vertical bars separate factors, irrespective of operator
+order. The array follows by the product rule and the derivation
+property of a commutator.
+\begin{equation}
+\begin{array}{c|l}
+ \text{Term} &\text{Groups}\\ \hline
+ [P_3,[P_4,M_{12}]]&
+ 1234,\quad 234|1,\quad134|2,\quad24|13,\quad23|14\\
+ \sfield_4 M_{12;3}&123|4,\quad23|1|4,\quad13|2|4\\
+ \sfield_3 M_{12;4}&124|3,\quad24|1|3,\quad14|2|3\\
+ M_{12;34}&1234,\quad234|1,\quad134|2,\quad23|14,\quad24|13
+\end{array}
+ \label{groups}
+\end{equation}
+In particular every group of size two joins the original pair $12$
+to the pair $34$.
+
+
+Write $T_{xy}=\Tens_{xy}$ for entries on source indices, and
+$r_x=(\sum_y|T_{xy}|^2)^{1/2}$. A row $t_x=(T_{xy})_y$ is the
+combined gradient $u_f$ of $f=\sum_i u_i(x)\bar f_i$.
+Equation~\eqref{L2} therefore gives left and right thermal
+$L^2$ norms at most $\Cst r_x$ for $P_{t_x g}$ and its adjoint.
+Below, $x,y,z,w$ denote source indices. We estimate each type of
+term after summing over $i,j$.
+
+\emph{One group of four.}
+The bound is
+$\Cst\sum_{xyzw}\e^{-c_\beta\diam(x,y,z,w)}|T_{xy}T_{wz}|$.
+Using $2|ab|\le|a|^2+|b|^2$ and summing the remaining indices
+bounds this by $\Cst\norm{\Tens}_{\HS}^2$. Exponential diameter
+weights with one anchor fixed are summable uniformly in $L$.
+
+\emph{A group of three and one current.}
+The group contains a complete original pair. Summing the other pair
+leaves a row current. Thermal Cauchy--Schwarz on either side bounds
+the result by
+$\Cst\sum_{xyz}\e^{-c_\beta\diam(x,y,z)}|T_{xy}|r_z
+\le\Cst\norm{\Tens}_{\HS}^2$, since $\sum_z r_z^2=\norm{\Tens}_{\HS}^2$.
+
+\emph{Two groups of two.}
+After relabeling, the bound is
+$\Cst\sum_{xyzw}\e^{-c_\beta[d(x,z)+d(y,w)]}|T_{xy}T_{wz}|$.
+The two independent exponential sums give the same estimate.
+
+\emph{A group of two and two currents.}
+Let $A_{xy}$ be the connected coefficient and $P,P'$ the two row
+currents at $x,y$, with conjugations allowed. For the middle ordering,
+\begin{equation}
+ |\av{P A_{xy} P'}|
+ \le \av{PP^\dagger}^{1/2}\norm{A_{xy}}\av{P'^\dagger P'}^{1/2}
+ \le\Cst\e^{-c_\beta d(x,y)}r_x r_y .
+\end{equation}
+For an endpoint ordering commute $A_{xy}$ past one current. The
+commutator property of \eqref{local} gives, with a possibly smaller
+decay rate,
+\begin{equation}
+ \norm{[A_{xy},P]}\le\Cst\sum_z |T_{xz}|\e^{-c_\beta\diam(x,y,z)}
+            \le\Cst r_x\e^{-c'_\beta d(x,y)} .
+\end{equation}
+Use \eqref{L2} on the remaining current. This covers all orderings,
+and summation again costs at most $\Cst\norm{\Tens}_{\HS}^2$.
+Thus
+\begin{equation}
+ \sum_{ij}D^4\ZZ[u_i a,\bar u_i b,\bar u_j a,u_j b]
+                         \ge-\Cst\norm{\Tens}_{\HS}^2 .
+ \label{quantum}
+\end{equation}
+The sum is real by conjugation and interchange of $i,j$.
+No decay of thermal correlations was used.
+
+\subsection{The rotation identity}
+
+We finish the proof of Lemma~\ref{four}. The logarithm in
+\eqref{gauge} starts with $[F_x,F_y]/2$. Its mixed second
+derivative in $fa,gb$ is $S(f,g)c$. Its fourth derivative on
+the axes $a,b,a,b$ vanishes. Indeed the logarithm is equivariant
+under simultaneous conjugation, and this derivative is invariant
+under half turns about both $a$ and $b$. No nonzero vector in
+$\su$ is fixed by both. This is a property of the map $B$ and
+requires no symmetry of the perturbed Hamiltonian.
+
+Apply the fourth derivative chain rule to \eqref{gauge}. The first
+derivative of $B$ is zero, and of the three second-derivative
+pairings only $12|34$ and $14|23$ survive. The antisymmetry of $S$
+gives
+\begin{equation}
+ D^4\ZZ[1,2,3,4]=
+ -\mc R(S(f_i,\bar f_i),\overline{S(f_j,\bar f_j)})
+ +\mc R(S(f_i,f_j),\overline{S(f_i,f_j)}).
+ \label{chain}
+\end{equation}
+Finally on each bond
+\begin{equation}
+ S(f,g)+\tfrac12\dd(fg)=\tfrac12(f_x+f_y)\dd g,\qquad
+ S(f,g)-\tfrac12\dd(fg)=-\tfrac12(g_x+g_y)\dd f .
+\end{equation}
+Using either representative in \eqref{secondward} bounds the last
+term of \eqref{chain} by the minimum in \eqref{family} times
+$\Cst$. Summation and \eqref{quantum} prove the lemma.
+\section{Construction of a transverse field}\label{appIR}
+
+We adapt the annular Fourier tests of Ref.~\cite{Classical} to
+Lemma~\ref{four}. The site coordinate imposes an infrared cutoff.
+We also match the line integral \eqref{h} on the diagonal bonds.
+Their omission would change the physical current in Theorem~\ref{thweak}.
+
+\subsection{The logarithmic sum}
+
+Put $r_0=\max(1,|n|,\lceil\gamma L\rceil)$,
+$r_1=\lfloor L/8\rfloor$. It suffices to consider $r_0\le L/32$
+and large $L$ by the second bound in \eqref{secondward} and
+$\norm h_2=O(1)$. For $p\in\ZZZ^2$ let $r=\norm p_\infty$ and
+$k_p=2\pi p/L$. Use $r_0\le r\le r_1$ and $p_1>0$. For each such
+$p$ take two functions
+\begin{equation}
+ f_{\pm,p}(x)=r^{-3/2}\phi_\pm(x_2)\e^{\pm\ii k_p\cdot x},
+ \qquad \phi_\pm(y)=\tfrac12[1\pm g(y)],\qquad g(y)=\cos(qy).
+ \label{waves}
+\end{equation}
+Their sup norms are at most $r^{-3/2}$ and
+$\norm{\dd f_{\pm,p}}_2\le C r^{-1/2}$, since the variation of the
+envelope over a bond is at most $C|n|/L$. There are $O(r)$ points
+on a shell. For shells $s\le r$ the second sum in \eqref{family}
+is therefore bounded by
+\begin{equation}
+ C\sum_{r=r_0}^{r_1}\sum_{s=r_0}^r rs\,r^{-3}s^{-1}
+                          \le C[1+\log(L/r_0)] .
+ \label{pairsum}
+\end{equation}
+
+For each sign form the matrix $U$ of columns $r^{1/2}u_{f_{\pm,p}}$.
+Let $E$ have columns $\e^{\pm\ii k_p\cdot x}$, so that
+$\norm E=L$. On bonds of displacement $d$ the corresponding rows
+of $U$ are
+\begin{equation}
+ M_{\phi_d-\phi} E\,\diag_p(1/r)
+  +M_{\phi_d} E\,\diag_p\big((\e^{\pm\ii k_p\cdot d}-1)/r\big).
+ \label{fourier}
+\end{equation}
+Here $M$ denotes multiplication and $\phi_d(y)=\phi(y+d_2)$.
+Both terms have bounded operator norm. The site rows are
+$\gamma M_\phi E\,\diag_p(1/r)$ of norm at most $\gamma L/r_0\le1$.
+This is the reason for the third entry in the cutoff $r_0$.
+Since $\Tens$ is the sum of the two matrices
+$U\diag_p(1/r)U^\dagger$, we obtain
+\begin{equation}
+ \norm{\Tens}_{\HS}^2\le C\sum_p r^{-2}\le C[1+\log(L/r_0)].
+ \label{HSsum}
+\end{equation}
+
+On a bond $(x,x+d)$ the two signs in \eqref{waves} combine to give
+\begin{align}
+ Q_e&=-\ii\,\frac{g(x_2)+g(x_2+d_2)}{2L}\,b_d,
+ & b_d&=L\sum_p r^{-3}\sin(k_p\cdot d).
+ \label{baseQ}
+\end{align}
+By the symmetry $p_2\mapsto-p_2$, $b_{(0,1)}=0$. For the horizontal
+bonds
+\begin{equation}
+ \lambda=b_{(1,0)}\asymp \sum_{r=r_0}^{r_1} r^{-1}
+                       \asymp 1+\log(L/r_0).
+ \label{log}
+\end{equation}
+The lower estimate follows from the face $p_1=r$ and
+$\sin(2\pi r/L)\ge4r/L$ there. This gives $Q=-\ii\lambda h$
+on nearest-neighbor bonds exactly.
+
+\subsection{Matching the line integral on every bond}
+
+Use one representative of each nonzero hopping displacement $d$ up
+to sign. Include the two coordinate bonds in the same linear system.
+The required change of $b_d$ is
+\begin{equation}
+ e_d=\lambda d_1\frac{\tan(qd_2/2)}{qd_2/2}-b_d ,
+ \label{correct}
+\end{equation}
+with ratio one at zero. In particular $e_{(1,0)}=e_{(0,1)}=0$.
+These two rows keep the nearest-neighbor fields unchanged when the
+diagonal fields are corrected. Equation~\eqref{correct} follows by
+integrating the cosine in \eqref{h}. For the diagonal bonds $|n|\le L/16$ suffices to
+keep the ratio regular. For other fixed displacements one takes
+$|q|$ sufficiently small. The error $e_d$ is bounded independently
+of the infrared cutoff. Indeed, after cancellation of the linear
+term in $p_2$, the error in replacing $b_d$ by $d_1\lambda$ is
+at most $C L\sum_r r\,r^{-3}(r/L)^3=O(1)$. The change from the
+tangent factor is $O(\lambda q^2)=O(1)$.
+
+For clarity, one can remove this bounded error exactly. The
+functions $\sin(k\cdot d)$ for distinct representatives are
+linearly independent on any open frequency box. Restrict to a
+generic line through zero and use independence of exponentials,
+with analytic continuation from the box. Hence one can choose as
+many disjoint boxes $B_j$ as displacements, all inside
+$(\pi/8,\pi/4)\times(-\pi/4,\pi/4)$, such that
+\begin{equation}
+             V_{dj}(L)=L^{-2}\sum_{p:\,k_p\in B_j}\sin(k_p\cdot d)
+\end{equation}
+has uniformly bounded inverse for large $L$. Each sum uses all grid
+momenta in its box, automatically in the original range since
+$r_0\le L/32$. First choose evaluation
+points giving full rank, then small boxes about them. The discrete
+sums converge to the integrals divided by $(2\pi)^2$.
+
+Solve $V(L)c=e$ for real $c_j$. For each box add pairs of the form
+\eqref{waves}, with $r^{-3/2}$ replaced by $\sqrt{|c_j|/L^3}$
+and the two carrier signs reversed when $c_j<0$. These functions
+add precisely $e_d$ to $b_d$ in \eqref{baseQ}. The unweighted
+source matrix of each added group has operator norm $O(L^{-1/2})$
+by the Fourier bound and rank $O(L^2)$. Its contribution to
+$\norm{\Tens}_{\HS}$ is $O(1)$. In \eqref{pairsum} the cost of
+two added groups is $O(L^4 L^{-3} L^{-1})$. The mixed cost with
+shell $r$ is $O(L^2 r L^{-3}r^{-1})=O(1/L)$ per shell.
+Thus both estimates retain their previous order.
+
+We now have $Q=-\ii\lambda h$ on every link. Using
+\eqref{family} and dividing by $\lambda^2$ yields
+\begin{equation}
+ \mc R(h,h)\le\frac{\Cst}{1+\log(L/r_0)} .
+\end{equation}
+Since $L\cut\le r_0\le 2L\cut$, \eqref{normalize} proves
+\eqref{spin} and \eqref{weak}. Together with the comparison of
+Appendix~\ref{apptherm} this completes the proofs of
+Theorems~\ref{thT} and \ref{thweak}.
+
+\subsection{An application with imaginary next-neighbor hopping}
+
+The construction also works on a periodic lattice with finitely
+many sites per cell and a finite list of bond vectors. Use cell
+coordinates with fixed orbital offsets in \eqref{waves} and
+\eqref{h}. Each orbital block of $E$ differs from the cell Fourier
+matrix only by column phases. The estimates above change by fixed
+geometric factors. Zero displacement gives zero on both sides.
+For oblique cells let $\bm b_i$ be the dual vectors,
+$\bm b_i\cdot\bm a_j=\delta_{ij}$. At $q\ne0$ the component of
+$\bm b_1\cos(q\bm b_2\cdot\bm r)/L$ parallel to $\bm b_2$ is the
+gradient of the periodic function
+$(\bm b_1\cdot\bm b_2)\sin(q\bm b_2\cdot\bm r)/(qL|\bm b_2|^2)$.
+Its bond integrals drop out by \eqref{abelian}.
+
+For the centered on-site interaction, suppose there are periodic site phases
+$|\eta_x|=1$ with $K_{xy}\eta_y+K_{yx}\eta_x=0$. Then the
+particle--hole spinor has scalar hopping since its second matrix
+entry is $-\eta_x\bar\eta_y K_{yx}=K_{xy}$. In the full trace a
+global rotation flips $Q_x$ and the physical twist, giving half
+filling and an even partition function. The estimate with $\gamma=0$
+therefore applies for either sign of the on-site coupling. For
+example, on the honeycomb lattice it applies to real nearest-neighbor
+and purely imaginary second-neighbor hopping with no sublattice
+potential, taking opposite signs of $\eta$ on the two sublattices.
+This application concerns only the positive-temperature response.
+\section{Mean density and the BKT criterion}\label{appdensity}
+
+We separate the microscopic estimate from the physical criterion used
+to interpret it. We set $m>0$ for the magnitude of the charge in
+electron units. For $q>0$ put $n_L=\lfloor qL/(2\pi)\rfloor$ and
+$q_L=2\pi n_L/L$. As in the formal density theorem, define
+\begin{equation}
+ D_x=\limsup_{q\downarrow0}\limsup_{L\to\infty}
+          2F_c''(q_L,L,T).
+ \label{Dx}
+\end{equation}
+Here $L$ runs over even sizes. Equation~\eqref{weak} holds uniformly
+in the mode, so the same upper estimate applies if the inner limit
+is taken jointly over $L\to\infty$ and allowed $q_L\to q$.
+For prescribed density the curvature is
+taken at the chemical potential selected at zero twist, held fixed
+during differentiation.
+
+\subsection{Stiffness of a conventional phase}
+
+We make two assumptions at each temperature counted as ordered.
+First, the static long-wavelength response of the specified equilibrium
+trace in every direction is described by a single $2\pi$-periodic phase
+$\phi$ with renormalized free-energy density
+\begin{equation}
+  \tfrac12(\nabla\phi-m\bm A)^{\mathsf t}
+    \rho_s(\nabla\phi-m\bm A), \qquad \rho_s>0 ,
+ \label{phaseenergy}
+\end{equation}
+where $\bm A$ is in electron-phase units. Second, we impose stability
+against unit vortices~\cite{KT}. After rescaling the principal
+coordinates, the logarithmic coefficient of the energy of one vortex
+is $\pi\sqrt{\det\rho_s}$. The positional entropy contributes
+$-2T$ to the free-energy coefficient. We require
+$\pi\sqrt{\det\rho_s}\ge 2T$ throughout the phase.
+This is an explicit physical input. The universal jump refers to
+the limit at the transition from below~\cite{NK}.
+In the isotropic case these conditions give
+\begin{equation}
+        D_x=m^2\rho_s,\qquad \rho_s\ge 2T/\pi.
+ \label{NK}
+\end{equation}
+In particular the minimum electron response is $8T/\pi$ for pairs
+and $32T/\pi$ for quartets. For an anisotropic tensor and wave vector along $y$, minimizing
+\eqref{phaseenergy} over the longitudinal phase gradient gives
+\begin{equation}
+ \sqrt{\det\rho_s}\ge 2T/\pi,\qquad
+ D_x=m^2\left(\rho_{s,xx}-\frac{\rho_{s,xy}^2}{\rho_{s,yy}}\right)
+                         \ge m^2\lambda_{\min}(\rho_s).
+ \label{aniso}
+\end{equation}
+There is a temperature-independent upper bound $D_{\max}$ on the
+transverse response in every direction~\cite{Hazra}. Indeed, at finite volume
+$F''=\av{H''}-\beta\Da(H'-\av{H'},H'-\av{H'})\le\norm{H''}$
+for a Hermitian perturbation. Each bond contributes at most its
+hopping magnitude times a constant times $L^{-2}$. For directions
+other than the coordinate axes use
+$h_e=L^{-1}(\hat{\bm e}_L\cdot d)\int_0^1
+\cos[\bm q_L\cdot(x+sd)]\,\dd s$ with allowed wave vectors
+$\bm q_L$ tending to the desired wave vector and unit polarizations
+$\hat{\bm e}_L\perp\bm q_L$ tending to the desired transverse
+direction. The same bound holds. Taking the response along
+a principal axis gives $m^2\lambda_{\max}(\rho_s)\le D_{\max}$.
+Thus in either case
+\begin{equation}
+        D_x\ge m^4(2T/\pi)^2/D_{\max},\qquad
+        T\le \pi D_{\max}/(2m^2).
+ \label{lower}
+\end{equation}
+Here $D_{\max}>0$ can be chosen using only the hopping bounds.
+These inequalities apply to the equilibrium response of the trace
+under consideration.
+
+Define $\tcr$ as the supremum of temperatures with such order,
+or zero if there are none. For any $T_0>0$ it suffices to consider
+a compact interval $[T_0,T_{\max}]$ by \eqref{lower}. All constants
+in Appendices~\ref{apptherm}--\ref{appIR} are bounded on this
+interval. For sufficiently small $|\mu|,|t'|$ the thermodynamic
+upper bound from \eqref{weak} is strictly below the first bound
+of \eqref{lower} throughout the interval. This argument also
+applies when $|\mu_L|$ is eventually bounded by the same small
+constant, whether or not $\mu_L$ converges.
+
+\subsection{Strict convexity of the pressure}
+
+Let $p_L(T,\mu,t')=T L^{-2}\log Z(0,0)$ with the centered
+chemical potential. Then
+\begin{equation}
+ \partial_\mu p_L=L^{-2}\av{\NN}-1,\qquad
+ \partial_\mu^2 p_L=\beta L^{-2}\var(\NN)>0 .
+\end{equation}
+Every number sector has positive Gibbs weight. Thus $\mu_L$ exists
+uniquely for each prescribed mean density in $(0,2)$.
+At $t'=0$ the thermodynamic pressure $p^0(T,\mu)$ exists by the
+lattice fermion variational principle~\cite{AM}. Boundary terms
+between boxes and tori cost $O(L^{-1})$ in the pressure per site.
+Particle--hole symmetry makes $p^0$ even in $\mu$.
+
+For completeness we give the short argument for strict convexity
+at positive temperature. Suppose there were an affine interval
+$[\mu_1,\mu_2]$, $\mu_1<\mu_2$. A translation-invariant equilibrium
+state $\omega$ at an interior point would maximize the variational
+functional at both endpoints. Indeed the functional of this state
+is affine in $\mu$ and bounded above by the pressure. By the
+variational principle and KMS equivalence for the full lattice
+fermion algebra~\cite{AM}, $\omega$ is then a $\beta$-KMS state
+for both dynamics. The interaction is even, translation invariant,
+bounded and finite range. After removal of additive constants this
+is a standard lattice interaction with two fermion modes per site.
+The local algebra lies in the generator domain and is a core.
+Indeed successive commutators of a fixed local observable have at
+most $C_A^{k+1} k!$ norm growth, since each new term must meet the
+existing support and adds only boundedly many sites. Thus the
+local algebra is invariant under the generator
+$\mathfrak d$ and consists of analytic vectors. Since $\tau_{t_0}$
+is isometric, the same radius of convergence works about every
+real $t_0$. To see the core
+property, suppose a bounded linear functional $\ell$ annihilates
+$(1-\mathfrak d)$ applied to this algebra. For local $A$, all
+derivatives of the real analytic function $\ell(\tau_t(A))$ at
+zero equal $\ell(A)$. Thus $\ell(\tau_t(A))=\e^t\ell(A)$ for real
+$t$. Boundedness gives $\ell(A)=0$. The range of the restriction
+of $1-\mathfrak d$ is therefore dense, which implies the core
+property by applying $(1-\mathfrak d)^{-1}$, bounded since
+$\tau_t$ is a strongly continuous group of isometries.
+This verifies the local domain, core
+and translation assumptions in Theorem B of Ref.~\cite{AM}.
+
+Let $a=c_{0\up}$, so $\{a,a^\dagger\}=\id$, and put
+$\Delta\mu=\mu_2-\mu_1$. Number conservation gives
+$\tau_t^{(2)}(a)=\e^{\ii\Delta\mu t}\tau_t^{(1)}(a)$.
+Let $G_j$ be the continuous KMS strip functions, analytic in
+$0<\Im z<\beta$, with boundaries
+\begin{equation}
+ G_j(t)=\omega(a^\dagger\tau_t^{(j)}(a)),\qquad
+ G_j(t+\ii\beta)=\omega(\tau_t^{(j)}(a)a^\dagger).
+\end{equation}
+Uniqueness from the lower boundary gives
+$G_2(z)=\e^{\ii\Delta\mu z}G_1(z)$, by reflection of the zero
+difference. On the upper boundary this is inconsistent with the
+factor $\e^{\ii\Delta\mu t}$ unless $G_1(t+\ii\beta)=0$, since
+$\e^{-\beta\Delta\mu}\ne1$. The same uniqueness gives $G_1=0$,
+contradicting $G_1(0)+G_1(\ii\beta)=1$. Use of the full algebra,
+including charged fields, is essential here.
+
+\subsection{Uniform conversion to a density interval}
+
+For every $\mu_0>0$ strict convexity and evenness give
+\begin{equation}
+            \Delta p(T)=p^0(T,\mu_0)-p^0(T,0)>0 .
+\end{equation}
+On $[T_0,T_{\max}]$ this difference has a positive minimum $d$.
+Indeed $p_L$ is Lipschitz in $T$ with constant $\log4$ by the entropy
+bound per site. Convergence at $\mu=0,\pm\mu_0$ is therefore uniform
+on the interval. Also $|p_L(T,\mu,t')-p_L(T,\mu,0)|\le C|t'|$ by
+the norm bound on diagonal hopping per site. For sufficiently large
+$L$ and sufficiently small $|t'|$ both signs satisfy
+\begin{equation}
+        \frac{p_L(T,\pm\mu_0,t')-p_L(T,0,t')}{\mu_0}
+                     \ge\frac{d}{2\mu_0}.
+ \label{secant}
+\end{equation}
+If $|\mu_L|\ge\mu_0$, convexity at the appropriate endpoint
+forces $|\partial_\mu p_L(T,\mu_L,t')|\ge d/(2\mu_0)$.
+The derivative equals $-\delta$. Choose $\mu_0$ first inside
+the excluded interval from \eqref{lower}, then choose $|t'|$
+and $|\delta|$ small enough using \eqref{secant}. We have excluded
+all temperatures above $T_0$. Since $T_0$ was arbitrary this proves
+Corollary~\ref{cor}.
+
+The argument neither inverts a thermodynamic compressibility nor
+assumes a unique equilibrium phase. It gives a statement about the
+specified grand-canonical response. Equivalence of pressures alone
+cannot transfer a twist cost of order one to a fixed-number trace
+or select an individual phase at coexistence.
+
+\subsection{A finite-volume proof of the density estimate}\label{finitefilter}
+
+One can obtain the pressure gap directly on the torus. The advantage
+is a lower bound on the number fluctuations that is uniform in $L$.
+We give the argument used in the formal proof~\cite{MaLean}.
+Take $t'=0$, $T\in[T_0,T_{\max}]$ and $|\mu|\le\mu_0$.
+Write $Q=\NN-L^2$ and $\mc K=-\beta(H_0-\mu Q)$, where $H_0$ is
+the Hamiltonian at $\mu=t'=0$. Set $R=\e^{\mc K/2}$,
+$Z=\Tr(R^2)$ and $\omega(A)=\Tr(R^2 A)/Z$ on the full Fock space.
+
+The idea is to construct a sum $B$ with extensive covariance with
+$Q$ whose own variance grows at most as the volume. Take the
+$M=2L^2$ site and spin modes. Choose for $a_i$ either all the
+annihilators or all the creators, so that
+$\sum_i\omega(a_i^\dagger a_i)\ge M/2$. Such a choice exists by
+the canonical anticommutation relations. Write $[Q,a_i]=s a_i$,
+with the same $s=\pm1$ for every $i$. In an eigenbasis of $\mc K$
+with eigenvalues $k_n$, define
+\begin{equation}
+ g(u)=\e^{-u/4-u^2},\qquad
+ \mc F(A)_{mn}=g(k_n-k_m)A_{mn},\qquad
+ X_i=\mc F(a_i),\quad Y_i=\mc F(a_i^\dagger).
+\end{equation}
+The filter preserves charge since $[\mc K,Q]=0$.
+The identity $g(-u)=\e^{u/2}g(u)$ gives
+$Y_iR=RX_i^\dagger$ and $X_iR=RY_i^\dagger$. Put
+$B=\sum_i(X_i^\dagger X_i-Y_i^\dagger Y_i)$. For every $C$,
+cyclicity gives
+\begin{equation}
+ \omega(BC)+Z^{-1}\Tr(RBR C)
+   =\sum_i\omega\big(Y_i^\dagger[C,Y_i]-X_i^\dagger[C,X_i]\big).
+ \label{balance}
+\end{equation}
+Indeed $\Tr(R X_i^\dagger X_i R C)/Z=\omega(Y_i^\dagger C Y_i)$,
+and similarly with $X_i,Y_i$ exchanged. Taking $C=\id$ gives
+$\omega(B)=0$. Taking $C=Q$ and using $[R,Q]=0$ then gives
+\begin{equation}
+             \omega(BQ)=-s\sum_i\omega(X_i^\dagger X_i).
+ \label{covbound}
+\end{equation}
+
+Only a bounded number of terms of $\mc K$ meet any one mode,
+so $\norm{[\mc K,a_i]}\le E$ uniformly. With $p_n=\e^{k_n}/Z$,
+\begin{equation}
+ \sum_{mn} p_n(k_n-k_m)^2 |(a_i)_{mn}|^2
+      =\omega\big([\mc K,a_i]^\dagger[\mc K,a_i]\big)\le E^2 .
+\end{equation}
+For $r_E=2(E+1)$ the sum of $p_n|(a_i)_{mn}|^2$ over
+$|k_n-k_m|>r_E$ is at most $E^2/r_E^2\le 1/4$ for each $i$. Summing
+over modes leaves at least $M/2-M/4=M/4$ inside the interval.
+Thus \eqref{covbound} gives
+$|\omega(BQ)|\ge (M/4)\min_{|u|\le r_E}g(u)^2$.
+
+To control $\omega(B^2)$, write the filter as an integral of
+$\e^{-\ii v\mc K}A\e^{\ii v\mc K}$ with a Fourier kernel of modulus
+proportional to $\e^{-v^2/4}$. The filtered modes have uniformly
+bounded norm. Let $P_i$ denote $X_i,Y_i$ or either adjoint,
+and likewise for $P_j$. For distinct sites apply the fermionic
+Lieb--Robinson bound (Theorem~3.1(ii) of Ref.~\cite{LR}) to the
+unfiltered modes at relative time $v-w$. For coincident sites use
+the norm bound. In both cases
+\begin{equation}
+  \norm{\{P_i,P_j\}}\le C_1\e^{-\eta d(i,j)}
+   \int_{\RR^2}\e^{-(v^2+w^2)/4+C_2|v-w|}\,\dd v\,\dd w .
+\end{equation}
+Here $d$ is the distance between the sites and $\eta>0$.
+The integral and the spatial row sum are uniformly bounded.
+Thus $[UV,W]=U\{V,W\}-\{U,W\}V$ gives $\norm{[B,P_j]}\le C_3$.
+With $C=B$ the right side of \eqref{balance} is now $O(M)$, while
+$\Tr(RBRB)=\Tr[(R^{1/2}BR^{1/2})^2]\ge0$. This proves
+$\omega(B^2)=O(M)$. Applying Cauchy--Schwarz to $B$ and
+$Q-\omega(Q)$ and using $\omega(B)=0$ gives
+\begin{equation}
+ \var_\omega(\NN)\ge
+ \frac{|\omega(BQ)|^2}{\omega(B^2)}\ge c L^2,\qquad c>0 .
+ \label{finitevar}
+\end{equation}
+Integrating $\partial_\mu^2p_L\ge c/T_{\max}$ from the symmetry point
+gives a pressure gap of at least $c\mu_0^2/(2T_{\max})$ at either
+endpoint. The same $O(|t'|)$ perturbation estimate as above yields
+\eqref{secant} with this gap in place of $d$.
+\clearpage
+\section{Formal statements and proof strategies in Lean 4}\label{appformal}
+
+The table links the four theorems and Corollary~\ref{cor} to their
+Lean~4 statements at \href{\proofrepo/commit/\proofrev}{\cod{eb9e7ff}}.
+The \href{\proofrepo/tree/\proofrev}{repository}~\cite{MaLean}
+numbers the spin channels separately and distinguishes pure annihilators
+from dressed scalars. Several proofs take different routes to the same
+bounds. We describe the main differences below.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llcl@{}}
+\hline\hline
+Paper & Result & Repository & Lean declaration \\ \hline
+Theorem~\ref{thpair} & Singlet pairs, all distances & 1 &
+ \leantarget{1}{eigenvalue_limit}\\
+ & Triplet pairs, fixed range & 4 &
+ \leantarget{260}{triplet_gram_limit}\\
+Theorem~\ref{thscalar} & Pure local scalars & 2 &
+ \leantarget{117}{pure_sup_limit}\\
+ & Dressed local scalars & 3 &
+ \leantarget{373}{dressed_sup_limit}\\
+Theorem~\ref{thT} & Half-filled charge response & 5 &
+ \leantarget{580}{charge_iterated_physical}\\
+Theorem~\ref{thweak} & Weak symmetry breaking & 6 &
+ \leantarget{675}{actual_weak_microscopic_charge_eps}\\
+Corollary~\ref{cor} & BKT limit at mean density & 6 &
+ \leantarget{786}{actual_mean_density_tBKT_tendsto_zero}\\
+\hline\hline
+\end{tabular*}
+\end{center}
+
+\subsection{Ground states, spin scalars and triplets}
+
+The ground-state limits quantify over every sequence of admissible
+graphs and couplings with the same bounds and $V\to\infty$.
+This gives the uniform statements in Theorems~\ref{thpair}
+and~\ref{thscalar}, since a failure of uniformity would supply a
+violating sequence. The \href{\proofblob/NoGo/SpinComm.lean}{singlet}
+and \href{\proofblob/NoGo/TripletGram.lean}{triplet} Gram matrices use
+the ordered pairs and normalizations of the text. Only the latter
+have a fixed distance cutoff.
+
+In the \href{\proofblob/NoGo/TripletFields.lean}{operator definitions},
+grade $2p$ means $[\NN,O]=-2pO$. A spin scalar commutes with
+the unitaries implementing $\SU$, equivalently with the three
+generators in \eqref{scalar} by exponentiation and differentiation.
+Even charge makes $O$ even in fermion parity. Thus a polynomial
+on the specified ball commutes with all exterior fields and with
+every operator commuting with the fields in the ball. These are
+the two \href{\proofblob/NoGo/Support.lean}{support tests} in Lean.
+
+Appendix~\ref{apporder} counts noncrossing matchings. Lean proves
+\href{\proofblob/NoGo/Matching.lean}{spanning} by subtracting from
+an invariant tensor its image under a transposition. The difference
+factors through the alternating tensor on the exchanged legs,
+reducing the degree by two. The
+\href{\proofblob/NoGo/Invariant.lean}{full symmetrization}
+vanishes in positive degree, so averaging the differences over
+permutations recovers the original tensor. This suffices for the
+\href{\proofblob/NoGo/DressedContract.lean}{CAR reduction}.
+
+The text uses winding to find a zero of the rotated mean for
+all charged scalars. Lean also has a shorter argument for pure
+annihilators, using a \href{\proofblob/NoGo/Tensor.lean}{homogeneous
+polynomial in two complex variables}. For mixed products of creators
+and annihilators the \href{\proofblob/NoGo/TripletWinding.lean}{winding
+argument} applies without holomorphicity.
+
+The proof of \cod{triplet_gram_limit} constructs the
+\href{\proofblob/NoGo/TripletSynth.lean}{two scalar operators}
+in \eqref{two} directly. A second formal proof,
+\leantarget{397}{triplet_via_charge_four}, follows the route in
+Appendix~\ref{apptrip} through the general dressed-scalar estimate
+at $p=2$. Both keep the block length fixed when applying the
+scalar estimate.
+
+\subsection{Reflection and locality at positive temperature}
+
+Appendix~\ref{apptherm} uses a Dyson expansion. In the
+\href{\proofblob/NoGo/Paths.lean}{discrete construction}
+set $s=\beta/N$ and use the same labels for both spin species.
+With $T_\pm$ as in Appendix~\ref{apptherm}, the factors are
+$A_{\pm,\emptyset}=\id-sT_\pm$ and
+$A_{\pm,\alpha}=\sqrt{s}\,M_\alpha$ for the interaction labels.
+One step is
+\[
+ \sum_j A_{+,j} C A_{-,j}^\dagger
+ =C-s\big(T_+ C+C T_--\sum_\alpha M_\alpha C M_\alpha\big)
+   +s^2 T_+ C T_- .
+\]
+Cauchy--Schwarz applies to the finite sum over common label strings
+with the same particle-number projections as in the text.
+The \href{\proofblob/NoGo/Gibbs.lean}{limit of the $N$-fold product}
+at fixed volume gives \eqref{partition}. The comparison
+\eqref{comparison} for arbitrary real bond profiles is
+\href{\proofblob/NoGo/SpinResponseFock.lean}{\cod{fockPeierls_charge_le_four_spin}}.
+
+For the fourth variation the formal proof first solves the
+\href{\proofblob/NoGo/WardSylvester.lean}{Sylvester equation}
+$\{P_v,\e^{\mc K}\}=2D_v\e^{\mc K}$, then identifies its solution
+with the \href{\proofblob/NoGo/LocalityQBP.lean}{real-time integral}
+in \eqref{qbp}. Where Appendix~\ref{appfourth} expands nested
+commutators, the \href{\proofblob/NoGo/LocalityKernels.lean}{formal
+locality estimates} use restricted evolutions and finite differences
+to control mixed derivatives. For Theorem~\ref{thweak} the source
+is replaced locally by its degree-four Taylor polynomial.
+The \leantarget{617}{weakKernels_eq_taylor} identity preserves the
+derivative kernels at zero. The resulting bound is on the exact physical curvature.
+\clearpage
+\subsection{Transverse fields and the range of the bounds}
+
+For Theorem~\ref{thT} the Lean limit uses $n/L$ and $F_c''$.
+The variables in \eqref{no} are $q=2\pi\lim n/L$ and $2F_c''$.
+Both changes preserve the zero upper bound. The
+\href{\proofblob/NoGo/WardShell.lean}{formal Fourier tests} use the
+faces with horizontal frequencies $\pm r$ and vertical frequencies
+$\pm j$, $1\le j\le r$. These already give a harmonic sum.
+Since the field is a cosine we take $n\ge0$.
+
+For Theorem~\ref{thweak}, Appendix~\ref{appIR} corrects the line
+integrals for a finite list of displacements by inverting a matrix.
+The \href{\proofblob/NoGo/WeakInterpolation.lean}{formal construction}
+uses just the two axial and two diagonal directions of the square
+lattice. For $n\le r\le L/8$, write $\alpha_j=2\pi j/L$ and
+$R_q=\tan(q/2)/(q/2)$, with $R_0=1$. Pair vertical frequencies
+$j$ and $j+r$, reversing the horizontal sign in the second term.
+After a common normalization the squared amplitudes are proportional
+to $1+a$ and $a$, where
+\[
+ a=\frac{R_q-\cos\alpha_j}{\cos\alpha_j-\cos\alpha_{j+r}},
+ \qquad 0\le a\le6,\qquad
+ (1+a)\cos\alpha_j-a\cos\alpha_{j+r}=R_q .
+\]
+The horizontal coefficient is unchanged because $(1+a)-a=1$.
+Summing over both vertical signs cancels the vertical component
+and gives the \href{\proofblob/NoGo/WeakProfile.lean}{same factor
+$R_q$ on both diagonals}. This reproduces \eqref{h} exactly.
+The declaration \leantarget{713}{actual_curvature_phys} identifies
+the curvature with that of the physical Peierls Hamiltonian.
+
+The finite-volume theorem \cod{actual_weak_microscopic_charge_eps}
+allows $\cut\le1$ and $|t|\le J$ at fixed $U$. In particular,
+\eqref{weak} holds for the modes $|n|\le L/16$ of Theorem~\ref{thweak}.
+We keep $t>0$ for the density limit.
+The separate compact-temperature statement
+\leantarget{697}{actual_uniform_logBound} uses
+\href{\proofblob/NoGo/WardIR.lean}{\cod{LogBound}}, which supplies
+the inequality for $2F_c''$ when $\cut\le1/16$.
+For $1/16<\cut\le1$, the uniform upper bound from
+\eqref{secondward} and \eqref{normalize} suffices since
+$1+\log(1/\cut)\le1+\log16$.
+
+\subsection{Mean density and the BKT criterion}
+
+For $t'=0$, \leantarget{761}{actual_uniformChargeVariance} proves
+\eqref{finitevar} by the finite-volume argument in
+Appendix~\ref{finitefilter}. The identity in \eqref{balance} is
+\href{\proofblob/NoGo/Compressibility.lean}{\cod{balance_identity}}.
+The alternative KMS argument is outside the formal proof.
+At density $1-\delta$ the
+\href{\proofblob/NoGo/DensityMain.lean}{formal definition} selects
+$\partial_\mu p_L=-\delta$ before taking the curvature.
+The declaration \leantarget{771}{actual_mean_density_stiffness_lt}
+bounds the iterated response \eqref{Dx} with precisely the mode
+choice $n_L=\lfloor q L/(2\pi)\rfloor$.
+
+The \href{\proofblob/NoGo/DensityBKT.lean}{formal criterion}
+requires only $D_x\ge m^2\rho_s$ in the isotropic case or
+$D_x\ge m^2\det(\rho_s)/\rho_{s,yy}$ in the anisotropic case,
+together with vortex stability and the stipulated upper bound
+$D_{\max}$ on the principal response. The equalities in
+\eqref{NK} and \eqref{aniso} imply these inequalities. Hence the
+supremum of compatible temperatures in Lean bounds $\tcr$ from
+above. The microscopic model supplies the curvature bound.
+Identifying an ordered phase with a single compact phase field
+stable against vortices is a physical input. The
+\href{\proofblob/evidence/combined-63-targets.txt\#L795}{charge-$2e$}
+and \href{\proofblob/evidence/combined-63-targets.txt\#L803}{charge-$4e$}
+cases are explicit specializations.
+
+\subsection{Verification record}
+
+We rebuilt all 197 project modules from source on macOS with Lean~4.37.1
+and the pinned dependencies. Lean's \cod{leanchecker} successfully
+\href{\replayblob/replay.txt}{replayed each module} in its imported
+environment. The \href{\replayblob/targets.txt}{types and axioms}
+of all 63 target declarations agreed byte for byte with the
+\href{\proofblob/evidence/combined-63-targets.txt}{Linux output}.
+The only axioms reported were \cod{propext}, \cod{Classical.choice}
+and \cod{Quot.sound}. The \href{\replayblob/README.md}{replay record}
+at \href{\proofrepo/commit/\replayrev}{\cod{df191ef}} gives the
+commands and the scope of the check.
+
+The general spin bound \eqref{spin} beyond the stated Hubbard
+models, the staggered-field example and the imaginary-hopping
+application are analytic extensions outside the formal verification.
+
+The development adapts Benedikt Fauseweh's \cod{FullDensity.lean}~\cite{LeanF}
+under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+The \href{\proofblob/PROVENANCE.md}{provenance record} documents the
+toolchain port, module reorganization and changes to the hopping,
+interaction and reflection arguments.
+\end{document}

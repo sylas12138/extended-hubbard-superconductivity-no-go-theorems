@@ -1,0 +1,48 @@
+License terms for the Hubbard model no-go theorems
+
+Copyright 2026 Xiangyu Ma, for original contributions.
+
+The licenses below apply to different material. They are not alternatives
+for the whole repository.
+
+1. Original software
+
+Xiangyu Ma's original Lean code, including NoGo.lean, original code under
+NoGo/, and the verification script verify.py are licensed under the Apache
+License, Version 2.0 (SPDX: Apache-2.0). This grant applies only to original
+contributions. See section 2 for material derived from the upstream proof.
+
+Full text: LICENSES/Apache-2.0.txt
+https://www.apache.org/licenses/LICENSE-2.0
+
+2. Upstream Lean proof and adaptations
+
+Benedikt Fauseweh's FullDensity.lean and the portions adapted from it
+remain under the Creative Commons Attribution 4.0 International license
+(SPDX: CC-BY-4.0). The adapted modules in NoGo/Original/ and
+NoGo/Upstream.lean are distributed under CC BY 4.0. In other files
+containing both original and upstream material, CC BY 4.0 applies to
+the upstream and adapted portions and Apache-2.0 applies to the original
+code. Preserve the applicable notices for both when sharing mixed files.
+
+Source: Benedikt Fauseweh (2026), Lean Proof for Absence of
+superconductivity in the half-filled Hubbard model.
+https://doi.org/10.5281/zenodo.25394137
+
+LICENSE-UPSTREAM.md, PROVENANCE.md and the notices in the source files
+identify the upstream work, its authorship and modifications.
+
+3. Paper and documentation
+
+The manuscript (paper/hubbard.pdf and paper/main.tex), proof notes under
+proofs/ and original project documentation are licensed under Creative
+Commons Attribution 4.0 International (SPDX: CC-BY-4.0). Credit Xiangyu Ma,
+retain applicable attribution and license notices, and indicate changes.
+
+Full text for sections 2 and 3: LICENSES/CC-BY-4.0.txt
+https://creativecommons.org/licenses/by/4.0/
+
+4. Third-party material
+
+Third-party material, dependencies and license texts retain their
+respective terms. No endorsement by any upstream author is implied.

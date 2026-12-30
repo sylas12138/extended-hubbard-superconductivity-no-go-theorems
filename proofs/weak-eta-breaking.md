@@ -7,11 +7,13 @@ Xiangyu Ma · 29 December 2026
 Let $L\geq2$ be even. Consider the spin-independent real square-torus Hubbard Hamiltonian, including real diagonal hopping $t'$, with full Fock grand-canonical trace,
 
 $$
-H=-\sum_{ij,\sigma}t_{ij}(c_{i\sigma}^\dagger c_{j\sigma}+\mathrm{h.c.})
+H=-\sum_{i,\sigma}\sum_{d\in\mathcal D}t_d(c_{i\sigma}^\dagger c_{i+d,\sigma}+\mathrm{h.c.})
 +\frac U2\sum_i(n_i-1)^2-\mu\sum_i(n_i-1).
 $$
 
-Here $t>0$ is the nearest-neighbor hopping, $U$ is any finite homogeneous onsite interaction of either sign, and $\mu$ is centered. Let $J>0$ with $|t|\leq J$, $\epsilon=\max(|\mu|,|t'|)/J\leq1$, and $\gamma=\epsilon^{1/4}$.
+Take $\mathcal D=\{(1,0),(0,1),(1,1),(1,-1)\}$, with $t_d=t>0$ on axial bonds and $t_d=t'$ on diagonals. The Hermitian conjugate supplies the reverse direction. Index bonds by site and displacement even when distinct periodic images have coincident endpoints at $L=2$.
+
+Here $U$ is any finite homogeneous onsite interaction of either sign, and $\mu$ is centered. Let $J>0$ with $|t|\leq J$, $\epsilon=\max(|\mu|,|t'|)/J\leq1$, and $\gamma=\epsilon^{1/4}$.
 
 The physical probe includes **all** hopping bonds. For an oriented displacement $d$ and wave number $q=2\pi n/L$, its value is
 
@@ -19,15 +21,15 @@ $$
 h_{x,x+d}=\frac{d_x}{L}\int_0^1\cos[q(x_y+s d_y)]\,ds .
 $$
 
-Let $F_c(\theta)$ be the equilibrium free energy of the actual Hamiltonian with charge Peierls phases $\theta h$. For $x=\max(\gamma,n/L,L^{-1})\leq1$, a constant independent of the system size, weak perturbation, and mode number gives
+Let $F_c(\theta)$ be the equilibrium free energy of the actual Hamiltonian with charge Peierls phases $\theta h$. For $x=\max(\gamma,|n|/L,L^{-1})\leq1$, a constant independent of the system size, weak perturbation, and mode number gives
 
 $$
 F_c''(0)\leq \frac{C}{1+\log(1/x)}.\tag{1}
 $$
 
-The constants are uniform over compact positive-temperature intervals. In particular, for every fixed $T_0>0$, a sufficiently small but open neighborhood of $(\mu,t')=(0,0)$ excludes conventional charge-$me$ BKT phases with the standard positive equilibrium stiffness criterion (the [Nelson–Kosterlitz universal jump](https://doi.org/10.1103/PhysRevLett.39.1201)), for all $T\geq T_0$. This statement concerns the thermodynamic transverse response, including the transverse normalization of nonzero modes; it does not require convergence of every finite-volume curvature.
+The constants are uniform over compact positive-temperature intervals. In particular, for every fixed $T_0>0$, a sufficiently small but open neighborhood of $(\mu,t')=(0,0)$ excludes conventional charge-$me$ BKT phases with the [stiffness and vortex stability conditions](../NoGo/DensityBKT.lean#L220-L234) at each temperature counted as ordered, for all $T\geq T_0$. This statement concerns the thermodynamic transverse response, including the transverse normalization of nonzero modes; it does not require convergence of every finite-volume curvature.
 
-The same exclusion can be expressed in grand-canonical mean density: the supremum of temperatures compatible with this conventional BKT criterion tends to zero as $(\delta,t')\to(0,0)$, where $\delta=L^{-2}\langle N-L^2\rangle$. This conclusion uses the finite-volume density conversion in §6.
+The same exclusion can be expressed in grand-canonical mean density: the supremum of temperatures compatible with this conventional BKT criterion tends to zero as $(\delta,t')\to(0,0)$, where $\delta=1-L^{-2}\langle N\rangle$ is the mean hole doping. At zero twist one chooses $\mu_L$ by $\partial_\mu p_L=-\delta$ and holds it fixed during the twist, as in the [formal definition](../NoGo/DensityMain.lean#L90-L92). This conclusion uses the finite-volume density conversion in §6.
 
 The result is asymptotic. No numerical exclusion interval at $U/t=8$, $\delta=1/8$ or $t'/t=-0.2$ is claimed; no fixed-N finite-temperature result, exponential clustering statement, or nonlocal density-interaction extension follows. The conventional BKT criterion assumes the usual compact phase and vortex stiffness relation, including a finite upper bound on the microscopic stiffness.
 
@@ -208,7 +210,7 @@ $$
 \partial_\mu^2p_L=\frac{\operatorname{Var}_\omega(Q)}{TL^2}\geq\frac{c}{T_{\max}}>0.
 $$
 
-At $t'=0$, particle–hole symmetry makes $p_L$ even in centered $\mu$. Thus strong convexity yields a uniform positive secant gap between $p_L(T,\mu_0,0)$ and $p_L(T,0,0)$ for any fixed $\mu_0>0$ in the chemical-potential interval. The pressure change caused by $t'$ is bounded by $8|t'|$ per site, so for sufficiently small $|t'|$ the two secants at $\pm\mu_0$ stay separated from zero. Convexity then forces the chemical potential realizing a sufficiently small mean density deviation $\delta=L^{-2}\omega(Q)$ to satisfy $|\mu|<\mu_0$, uniformly in $L$ and temperature on the compact interval. This is exactly the input required to transfer the microscopic near-symmetry stiffness bound to the mean-density formulation.
+At $t'=0$, particle–hole symmetry makes $p_L$ even in centered $\mu$. Thus strong convexity yields a uniform positive secant gap between $p_L(T,\mu_0,0)$ and $p_L(T,0,0)$ for any fixed $\mu_0>0$ in the chemical-potential interval. The pressure change caused by $t'$ is bounded by $8|t'|$ per site, so for sufficiently small $|t'|$ the two secants at $\pm\mu_0$ stay separated from zero. Convexity then forces the chemical potential realizing a sufficiently small mean hole doping $\delta=-L^{-2}\omega(Q)$ to satisfy $|\mu|<\mu_0$, uniformly in $L$ and temperature on the compact interval. This is exactly the input required to transfer the microscopic near-symmetry stiffness bound to the mean-density formulation.
 
 The remaining high-temperature region is controlled by the finite stiffness upper bound entering the conventional BKT criterion. Hence the supremum of temperatures compatible with the conventional charge-$me$ BKT criterion tends to zero as $(\delta,t')\to(0,0)$, for every fixed positive $m$ and finite onsite $U$ under the model assumptions. This argument concerns grand-canonical mean density, not a fixed-particle-number response.
 

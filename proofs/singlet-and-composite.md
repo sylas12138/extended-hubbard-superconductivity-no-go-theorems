@@ -1,23 +1,30 @@
 # Absence of spin-singlet pair and local even-charge condensates in extended half-filled Hubbard models
 
-Zero-temperature proof of Theorems 1 and 2. These results extend Fauseweh (2026); see [source attribution](../PROVENANCE.md) and [formal statements](../evidence/statements.txt).
+These notes prove repository Theorems 1 and 2, the singlet part of Theorem 1 and the pure-annihilation case of Theorem 2 in the paper. The local labels A and B in the derivation refer to those two statements. See the [full correspondence](../README.md#correspondence-with-the-paper), [formal statements](../evidence/combined-63-targets.txt) and [source attribution](../PROVENANCE.md).
 
 ## 1. Statement, physical scope and prior
 
-Let Λ be finite connected bipartite graph of V vertices, max degree Δ fixed. K is Hermitian one-body hopping matrix, K_ii=0, only opposite-sublattice edges, |K_ij| in [t_min,t_max] on edges, constants positive independent V. Phases arbitrary (orbital Peierls flux, no spin-dependent hopping). Let W be real symmetric charge-interaction matrix of finite range R_W in this graph, uniformly bounded row absolute sums w_max, strictly positive definite uniformly W >= w_min I >0. H is centered:
- H = sum_{ij,σ} K_ij c†_{iσ} c_{jσ} + (1/2) sum_{ij} W_ij (n_i-1)(n_j-1).        (1)
-No electric/Zeeman field in main theorem. H has exact spin SU(2), particle number. Centered background is important; no arbitrary additional scalar potential. Consider arbitrary normalized half-filled canonical (N=V, all spin sectors allowed) ground states ψ. Odd V also allowed. Pure onsite W_ii=U_i yields U_i(n_up-1/2)(n_down-1/2) plus constant U_i/4; site dependence allowed with fixed lower and upper bounds.
+Consider a connected bipartite graph with $V$ vertices and uniformly bounded degree. The Hermitian hopping matrix $K$ is supported on the edges, with $0<t_{\min}\le |K_{ij}|\le t_{\max}$ there. Its phases are arbitrary and spin independent. The real symmetric matrix $W$ has fixed graph range, uniformly bounded absolute row sums and $W\succeq w_{\min}I$ for a fixed $w_{\min}>0$. The centered Hamiltonian is
 
-**Theorem A:** b_ij=(c_{j↓}c_{i↑}-c_{j↑}c_{i↓})/2=b_ji (fixed convention), spin-singlet pair Gram D_ij,kl = <b_ij† b_kl>. Uniformly over such graphs and ground states, λ_max(D)/V ->0. No restriction on internal pair distance. Equiv all spin-singlet 2e macroscopic pair orbitals, including d-wave, chiral singlet, PDW; overall constant normalization immaterial.
-**Theorem B:** Fix p>=1 and radius R independent of V. For each center i choose any spin-SU(2)-scalar pure 2p-electron annihilation operator O_i supported in radius-R ball around i, ||O_i||<=1 (weights/phases allowed). For G_ij=<O_i† O_j>, λ_max(G)/V ->0 uniformly over allowed graphs, states and operators. This excludes spin-singlet local charge-4e order (p=2, product of two nearby singlet bond pairs, including d-wave) and every fixed higher even charge of this *local pure-annihilation* kind, even if pair ODLRO absent. Not a claim about full 4-RDM with unrestricted internal separations or p,R growing with V, spinful quartets, density-dressed operators or exotic charged order with no overlap with any local pure annihilator.
+$$
+H=\sum_{ij,\sigma}K_{ij}c^\dagger_{i\sigma}c_{j\sigma}+
+\frac12\sum_{ij}W_{ij}(n_i-1)(n_j-1). \tag{1}
+$$
 
-Example on square lattice (even periodic geometry when needed): U=8t, centered NN density repulsion W_ii=U,W_ij=V_nn≥0, W_min≥U-4V_nn>0 for 0<=V_nn<2t. This covers real screened-repulsion extended Hubbard with or without arbitrary allowed Hofstadter flux (|K|=t, magnetic boundary consistency), explicit or disordered bond weights allowed by bounds. No U/t threshold; not a claim of an insulating charge gap or conductance. Haldane same-sublattice diagonal hopping, real t'=-.2, ionic/site electrostatic energies not scaled as centered charge, doping δ=1/8, unscreened non-summable Coulomb all outside theorem. Here 'repulsive' means a positive-definite centered charge quadratic form, not elementwise nonnegativity of W. Strict W positivity excluded at U=4V_nn; no attempt to infer SC above. For real onsite-only Hubbard previous result is stronger than A in including triplet pair/no arbitrary-range two-particle ODLRO; B is independent new higher-charge extension. In flux/extended V, η pseudospin SU(2) may break even at half filling, so do not extrapolate original equal-spin proof.
+Take any normalized ground state $\psi$ in the sector $N=V$, with no spin restriction. Odd $V$ is allowed. For purely on-site coupling $W_{ii}=U_i$, the centered term is $U_i(n_{i\uparrow}-1/2)(n_{i\downarrow}-1/2)+U_i/4$.
 
-Primary literature:
-- B. Fauseweh, *Absence of superconductivity in the half-filled Hubbard model*, https://arxiv.org/html/2612.34872v1, Dec 21, 2026. Proves gap-free all 2e ODLRO exclusion for real unit hopping, onsite repulsion, connected bipartite graph; Lean verified. Author expects real nonuniform hopping/onsite extension and explicitly leaves other reflection-positive models, positive T 3D. Our proof credits its crucial weak-measurement variational contradiction and local overlap method.
-- E. Lieb spin-reflection positivity, Tian/Shen charged vs spin gap inequality PRB58,7612 (https://doi.org/10.1103/PhysRevB.58.7612), old Kubo-Kishi charge/on-site pairing susceptibility and ground-state extensions (https://doi.org/10.1016/j.physleta.2010.04.065): not general singlet pair/higher-charge proof. Miyao general Coulomb charge susceptibility https://arxiv.org/abs/1405.0112, no result for arbitrary local charge4. Lieb flux phase theorem https://arxiv.org/abs/cond-mat/9410025 selects optimal flux, not fixed-flux pairing theorem. 
-- Tasaki & Watanabe PRB104,L180501 https://doi.org/10.1103/PhysRevB.104.L180501 establishes ODLRO implies vanishing charge gap; Grover https://arxiv.org/html/2612.19847v1 recently bounds charge gap for U>2(1+sqrt2) hopping norm W_hop, extends to certain density interactions and arbitrary flux. Those gap-based constraints cover very strong coupling but do not imply present theorem at arbitrary U (square U8 vs sufficient U>~19.3 before extended term). 
-- Charge4 models https://arxiv.org/html/2312.13348v1 (negative intra/interorbital attractions) and https://arxiv.org/html/2609.24445v1 (quartet transfer, negative microscopic density interaction and pair hopping, half quartet filling) explicitly realize composite ODLRO without pair ODLRO outside assumptions. These show 2e no-go alone not enough. Targeted search found no previous gap-free no-go for fixed support spin-singlet charge4 in this repulsive class, no formal priority claim.
+**Theorem A (repository 1).** Set $b_{ij}=(c_{j\downarrow}c_{i\uparrow}-c_{j\uparrow}c_{i\downarrow})/2$ and $D_{ij,kl}=\langle b_{ij}^\dagger b_{kl}\rangle_\psi$. Then $\lambda_{\max}(D)/V\to 0$ uniformly over the graphs, couplings and ground states with the stated bounds. All ordered pairs occur, with no restriction on their internal distance.
+
+**Theorem B (repository 2).** Fix $p\ge1$ and radius $r$ as $V$ grows. Let $O_i$ be a spin scalar of norm at most one supported in the ball of radius $r$ about $i$ and composed solely of products of $2p$ annihilation operators. The largest eigenvalue of $(\langle O_i^\dagger O_j\rangle_\psi)_{ij}$ divided by $V$ vanishes uniformly, including over the operator family. The [companion proof](dressed-and-triplet.md) extends the result to dressed operators of nonzero even charge.
+
+On the square lattice the sufficient condition $U>4|V_1|$ includes both attractive and repulsive nearest-neighbor density interactions. It allows $U=8t$, $V_1=-1.5t$ even in the presence of orbital flux. The strict bound leaves equality open. These results decide neither the charge gap nor transport. They do not cover doping, same-sublattice hopping or a growing composite radius.
+
+### Related results
+
+- [Fauseweh](https://arxiv.org/abs/2612.34872v1) excludes pair ODLRO in every spin channel and at arbitrary pair separation for real unit hopping and repulsive on-site interaction on a connected bipartite graph. We use his local overlap and weak measurement arguments. For the extended model, the triplet conclusion retains a fixed internal radius.
+- Related results concern [spin and charge gaps](https://doi.org/10.1103/PhysRevB.58.7612), [charge and pairing susceptibilities](https://doi.org/10.1016/j.physleta.2010.04.065), [charge susceptibility for Coulomb interactions](https://arxiv.org/abs/1405.0112) and [flux selection](https://arxiv.org/abs/cond-mat/9410025).
+- [Tasaki and Watanabe](https://doi.org/10.1103/PhysRevB.104.L180501) relate ODLRO to the charge gap. The sufficient gap condition of [Grover](https://arxiv.org/abs/2612.19847v1) on the square lattice at zero flux and uniform hopping is $U/2-4|V_1|>4(1+\sqrt 2)t$. At $U=8t$ and $V_1=-1.5t$ that condition fails, while the strict positivity bound above holds.
+- For charge-four ordering in other models see [Soldini, Fischer and Neupert](https://doi.org/10.1103/PhysRevB.109.214509) and [Jin, Li and Zhou](https://arxiv.org/abs/2609.24445v2).
 
 ## 2. Reflection positivity generalization (complex hopping, extended W)
 
@@ -37,13 +44,17 @@ For full-Fock ground C, P is PSD nonzero ground matrix. Some positive diagonal <
 ## 3. Local overlap null lemma strengthened to local number-preserving algebra
 
 Let sequence of finite systems and normalized ξ with Γ=<H-E>_ξ=ℰ(C)->0. Work with X,Y above. Define real symmetric bilinear form θ(A,B)=Re Tr(X A Y B†), θ(A)=||X^(1/2) A Y^(1/2)||_2². All A,B lifted as block diagonal. |θ(A,B)|²≤θ(A)θ(B), θ(B)≤4||B||², θ(I)=0. A 'local polynomial' here means bounded number of terms, coefficients and factors of E_xy=a_x†a_y (including I), with bounded cardinality of support; endpoints may be spatially separated. Local polynomial sequences have these bounds uniform in volume, not necessarily fixed positions. Density finite range, hopping bounded degree: [T,A] remains local polynomial (one-body commutator CAR plus number products). For local A,B let 𝒯(M)=A M B†. Then
- [ℒ,𝒯](M)=[T,A] M B† + A M[T,B]†
-             -Σ_ij W_ij (N_i A M B† N_j - A N_i M N_j B†).       (4)
+
+$$
+[\mathcal L,\mathcal T](M)=[T,A]MB^\dagger+AM[T,B]^\dagger
+-\sum_{ij} W_{ij}\big(N_i A M B^\dagger N_j-A N_i M N_j B^\dagger\big). \tag{4}
+$$
+
 Only terms with i touching A support or j touching B support remain; finite interaction-range and bounded graph degree give uniform finite polynomial and superoperator norm bound. (Even row sum bound suffices for norm, but exact closure uses finite range.) This extends source E2 to polynomials and general W.
 
 Fix any site k, 𝒩_k(M)=N_k M N_k, choose b=w_min>0 (or smaller). ℒ_b=ℒ+b𝒩_k nonnegative selfadjoint. It has same sign property (3), because W-b e_ke_k^T≥0. Hence resolvent R_b=(I+sℒ_b)^-1 maps PSD to PSD. Proof: for M≥0 solution Z=R_b M is Hermitian. Decompose Z=Z_+-Z_-; test equation with negative part Z_-. RHS ≥0, LHS ≤-||Z_-||² via orthogonal positivity inequality plus nonnegative ℰ_b, so Z_-=0. Also R_b contraction, and R0 residual by spectral theorem ||(R0-I)X||²≤sℰ(X)≤4sΓ (same Y). Exact identity
  𝒯 R0 - R_b 𝒯 = s R_b ([ℒ,𝒯]+b𝒩_k𝒯) R0 .                    (5)
-With b=0,s=1, test between X,Y and use R0 closeness, bounded commutator (4) to get Re <X,[ℒ,𝒯](Y)> ->0. (Source E4.)
+With b=0,s=1, test between X,Y and use R0 closeness, bounded commutator (4) to get $\operatorname{Re}\langle X,[\mathcal L,\mathcal T]\big(Y\big)\rangle\to 0$. (Source E4.)
 
 Call A null if θ(A)->0. If A is local null, left multiplication by N_k preserves null: 𝒯(M)=A M A†, 𝒦=[ℒ,𝒯]+b𝒩_k𝒯 bounded; (5) gives
  s <R_b X,𝒦 R0 Y>=<X,𝒯 R0 Y>-<X,R_b 𝒯Y> <= θ(A)+o(1)
