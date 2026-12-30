@@ -1,11 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite this release if you use the formal proofs. For the manuscript, see paper/hubbard.pdf. Licensing varies by material as detailed in LICENSE."
+message: "Please cite this revision if you use the formal proofs. For the manuscript, see paper/hubbard.pdf. Licensing varies by material as detailed in LICENSE."
 title: "Superconducting order in the extended half-filled Hubbard model: no-go theorems"
 authors:
   - family-names: Ma
     given-names: Xiangyu
     affiliation: "ByteDance Seed, Beijing 100098, China; School of Physics and Technology, Wuhan University, Wuhan 430072, China"
-version: "1.0.0"
-date-released: 2026-12-30
-url: "https://github.com/sylas12138/extended-hubbard-superconductivity-no-go-theorems/releases/tag/v1.0.0"
+commit: "f36d1ece59d2b572c52f3a75e1f48d2e1dc42d14"
+url: "https://github.com/sylas12138/extended-hubbard-superconductivity-no-go-theorems/tree/f36d1ece59d2b572c52f3a75e1f48d2e1dc42d14"
 repository-code: "https://github.com/sylas12138/extended-hubbard-superconductivity-no-go-theorems"

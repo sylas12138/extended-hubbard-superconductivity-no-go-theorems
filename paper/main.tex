@@ -48,11 +48,11 @@
 \newcommand{\lam}{\lambda_{\max}}
 \newcommand{\cod}[1]{\texttt{\detokenize{#1}}}
 \newcommand{\proofrepo}{https://github.com/sylas12138/extended-hubbard-superconductivity-no-go-theorems}
-\newcommand{\proofrev}{eb9e7ffbf07a211e908697e1c58ceef1cd72bfeb}
+\newcommand{\proofrev}{f36d1ece59d2b572c52f3a75e1f48d2e1dc42d14}
 \newcommand{\proofblob}{\proofrepo/blob/\proofrev}
-\newcommand{\replayrev}{df191ef3e89b76340a99c6d75c140cd18d50b19f}
-\newcommand{\replayblob}{\proofrepo/blob/\replayrev/evidence/replay-macos}
-\newcommand{\leantarget}[2]{\href{\proofblob/evidence/combined-63-targets.txt\#L#1}{\cod{#2}}}
+\newcommand{\replayrev}{24d8bacc503b3176eed00c6a17ff3a471ee81857}
+\newcommand{\replayblob}{\proofrepo/blob/\replayrev/evidence/replay-unrestricted}
+\newcommand{\leantarget}[2]{\href{\replayblob/targets.txt\#L#1}{\cod{#2}}}
 \allowdisplaybreaks[1]
 \setlength{\emergencystretch}{1.5em}
 \begin{document}
@@ -65,8 +65,10 @@ We bound pair condensation and phase rigidity in Hubbard models.
 At zero temperature and half filling, we extend Fauseweh's argument
 to bipartite graphs with orbital flux and uniformly positive definite
 finite-range density interactions. We exclude off-diagonal long-range
-order for singlet pairs of arbitrary size, triplet pairs of fixed
-range, and bounded local spin scalars of fixed nonzero even charge.
+order for the full two-particle density matrix and for bounded
+local spin scalars of fixed nonzero even charge. A measurement on
+distant modes and a positive-energy estimate remove the restriction
+on the size of a triplet pair.
 On the half-filled square lattice with nearest-neighbor hopping
 and positive semidefinite finite-range density interactions, we
 obtain an inverse-logarithmic upper bound on the transverse charge
@@ -111,7 +113,12 @@ Orbital flux and nonlocal density interactions generally break
 the pseudospin symmetry used in Ref.~\cite{Fauseweh} for equal-spin
 pairs. We reflect an equal-spin pair into a neutral spin tensor.
 Contracting this tensor with two pairs gives a charged scalar.
-This controls triplet pairs of fixed internal range.
+This first controls triplet pairs of fixed internal range.
+To treat a pair whose size grows with the sample, we choose
+orthogonal orbitals for its distant partners. A joint measurement
+on these orbitals reveals a short equal-spin pair. We use the
+one-sided excitation spectrum to retain this signal at arbitrarily
+small energy cost.
 
 Known results include susceptibility bounds at half filling~\cite{KuboKishi} and power-law bounds on thermal pair correlations in two dimensions~\cite{KomaTasaki}. We ask whether
 an arbitrarily small change in chemical potential can produce
@@ -153,7 +160,7 @@ We use all ordered site pairs for the singlets
 \begin{equation}
  b_{xy}=\tfrac12(c_{y\dn}c_{x\up}-c_{y\up}c_{x\dn}).
 \end{equation}
-The triplets $D^{(r)}$ use ordered pairs with $d(x,y)\le r$ and three components
+For the triplets $D$ we also use all ordered pairs, with components
 \begin{align}
  D_{xy,-}&=c_{y\up}c_{x\up},\quad
  D_{xy,+}=c_{y\dn}c_{x\dn},\nonumber\\
@@ -161,21 +168,22 @@ The triplets $D^{(r)}$ use ordered pairs with $d(x,y)\le r$ and three components
  \label{pairs}
 \end{align}
 
+Write $\Gamma^{(2)}_\psi$ for the Gram matrix of all
+$c_{y\tau}c_{x\sigma}$, with both orientations counted.
+
 \begin{theorem}[Pair order]\label{thpair}
 For \eqref{H} under the above assumptions, uniformly in the graph,
 the couplings and the half-filled ground state,
 \begin{equation}
- \frac{\lambda_\psi(b)}{V}\longrightarrow0,\qquad
- \frac{\lambda_\psi(D^{(r)})}{V}\longrightarrow0
+ \frac{\lam(\Gamma^{(2)}_\psi)}{V}\longrightarrow0
+ \quad (V\to\infty).
  \label{pairzero}
 \end{equation}
-as $V\to\infty$ for every fixed $r$.
 \end{theorem}
 
-The centers of two triplet pairs may be arbitrarily far apart. Only
-the distance between the electrons of each pair is bounded. For
-example, the theorem includes equal-spin pairs on neighboring sites
-with an arbitrary complex modulation of the condensate.
+The two spins may be in an arbitrary superposition. The pair
+orbital may vary with $V$, including its internal size and
+center-of-mass modulation.
 
 \begin{theorem}[Composite order]\label{thscalar}
 Fix $r<\infty$ and a nonzero integer $p$. At each site $x$ let $O_x$
@@ -225,38 +233,32 @@ charge gap itself undecided.
 \foreach \x in {-2,-1,0,1,2}{\draw (\x,.13)--(\x,-.13) node[below]{$\x$};}
 \foreach \y in {2,4,6,8,10}{\draw (-2.95,\y)--(-3.05,\y) node[left]{$\y$};}
 \node[align=center,text=ink,font=\footnotesize] at (0.18,8.18)
-{No condensate of\\singlet pairs, local triplet\\pairs or local spin scalars};
+{No condensate of\\electron pairs or\\local spin scalars};
 \node[text=teal] at (0,5.7) {$U>4|V_1|$};
 \fill[ink] (-1.5,8) circle(1.55pt);
 \node[font=\footnotesize,anchor=center] at (-1.95,2.25) {Attraction};
 \node[font=\footnotesize,anchor=center] at (1.95,2.25) {Repulsion};
 \end{tikzpicture}
 \caption{Zero-temperature exclusion region for \eqref{pairzero} and
-\eqref{scalarzero} on the half-filled square lattice. The triplet
-restriction is to fixed internal range. The point $(V_1/t,U/t)=(-1.5,8)$
+\eqref{scalarzero} on the half-filled square lattice. The point $(V_1/t,U/t)=(-1.5,8)$
 has attractive bonds and $w_0=2t$. The dashed lines are excluded from
 the hypotheses. Unshaded regions are undecided by this argument.}
 \label{wedge}
 \end{figure}
 
-\pt{Internal size of a putative condensate}
-Let $\Gamma$ be the Gram matrix of $c_{y\tau}c_{x\sigma}$, and
-let $\Gamma\Phi_V=\lambda_V\Phi_V$ with $\norm{\Phi_V}=1$ and
-$\lambda_V\ge cV$ along a subsequence. Let $P_s$ project onto the
-singlet and $P_{t,r}$ onto triplets of internal distance at most $r$.
-For either projector $P$,
+\pt{Spin mixing}
+The pair bound follows from $\lambda_\psi(b)=o(V)$ and
+$\lambda_\psi(D)=o(V)$. In fact
 \begin{equation}
- \lambda_V\norm{P\Phi_V}^2\le\norm{P\Gamma P}.
- \label{proj}
+ \lam(\Gamma^{(2)}_\psi)\le 2\lambda_\psi(b)+\lambda_\psi(D).
+ \label{spinmix}
 \end{equation}
-Indeed $\Gamma\ge\lambda_V|\Phi_V\rangle\langle\Phi_V|$.
-In the normalized spin basis the two compression norms are
-$2\lambda_\psi(b)$ and $\lambda_\psi(D^{(r)})$, respectively.
-Thus both projections vanish in norm in the limit. Any such pair
-would have to be asymptotically triplet, with vanishing probability
-of finding the two electrons within \emph{any} fixed distance.
-This is the remaining distinction from the unrestricted pair theorem
-of Ref.~\cite{Fauseweh} for the on-site model.
+For a common unit vector $\phi$, the sum of
+$|\sprod\phi{c_{y\tau}c_{x\sigma}\psi}|^2$ over all labels
+splits into the weights of $\sqrt2 b$ and $D$ by a unitary
+change of spin basis. Taking the supremum over $\phi$ gives
+\eqref{spinmix}, even when the two spin sectors have nonzero
+cross correlations.
 
 \pt{Phase rigidity}
 Set $k_{\rm B}=1$. Consider an even square torus of side $L$, with
@@ -423,6 +425,19 @@ many such blocks of \emph{fixed} size, since Theorem~\ref{thscalar}
 cannot be applied with a growing radius. We do this by conditioning
 the pair and the neutral tensor simultaneously.
 
+\pt{Pairs of unbounded size}
+A pair orbital can put vanishing weight within every fixed
+distance. We use the far part twice. First, two distant partners
+can be matched while their two near endpoints lie in a common
+short segment. Second, the other terms in the pair average,
+with a neighborhood of this segment deleted, provide a reference
+for the phase. Both operations take place outside the segment.
+By averaging the resulting positive measurement effect in time
+we can make its energy cost small. The ground-state spectral
+condition and locality ensure that this averaging preserves the
+pair signal. Appendix~\ref{appremote} gives the order in which
+the lengths must be chosen.
+
 \pt{Two rotations}
 At positive temperature the energy excess in \eqref{reflect}
 need not be small. Reflection now bounds the partition function
@@ -499,7 +514,7 @@ $U/t=8$, $\delta=1/8$, $t'/t=-0.2$ open.
 \pt{Formal verification}
 We formalized Theorems~\ref{thpair}--\ref{thweak}
 and Corollary~\ref{cor} in Lean~4~\cite{LeanF,MaLean}.
-All 197 modules passed kernel replay.
+All 244 modules passed kernel replay.
 Appendix~\ref{appformal} compares the formal and analytic proofs.
 
 \pt{AI disclosure}
@@ -561,8 +576,8 @@ B. Fauseweh, \emph{Lean Proof for Absence of superconductivity in the half-fille
 \bibitem{MaLean}
 X. Ma, \emph{Superconducting order in the extended half-filled
 Hubbard model: no-go theorems}, GitHub,
-\href{\proofrepo/tree/\proofrev}{proofs \cod{eb9e7ff}} and
-\href{\replayblob/README.md}{replay \cod{df191ef}} (2026).
+\href{\proofrepo/tree/\proofrev}{proofs \cod{f36d1ec}} and
+\href{\replayblob/README.md}{replay \cod{24d8bac}} (2026).
 \bibitem{Sek}
 M. Sekanina, Publ. Fac. Sci. Univ. Brno \textbf{412}, 137 (1960).
 \bibitem{Capel}
@@ -1023,10 +1038,12 @@ exchanges $X_I,Y_I$ and preserves the zero transverse mean.
 We may therefore use $X_I$ in \eqref{reflect} with $A_i=a_i$,
 $B_i=a(\eta f_i)$ and $R_I=J^x-\ii J^y$. Its norm on the rotated
 state is at most $2\sqrt v$ by Lemma~\ref{sharp}. The contradiction
-proves the first part of Theorem~\ref{thpair}.
+proves $\lambda_\psi(b)=o(V)$.
 \section{Triplets of fixed internal range}\label{apptrip}
 
-Suppose the second conclusion of \eqref{pairzero} fails. There are
+Let $D^{(r)}$ be the restriction of $D$ to $d(x,y)\le r$.
+Suppose $\lambda_\psi(D^{(r)})\ge\rho V$ along a sequence
+for some fixed $r$ and $\rho>0$. There are
 boundedly many partners at distance at most $r$ from a given site.
 Enumerate them at each site, padding with zeros. Apply the frame
 argument of Appendix~\ref{apporder} to all three components and
@@ -1131,7 +1148,266 @@ expectation positive. Put zero at all other sites. This is a family
 of scalar contractions with radius at most $3(k-1)+r$ and mean on
 the long segment at least $3b_0/(80k)$. This contradicts
 \eqref{quiet} at $p=2$ with a radius fixed before $m\to\infty$,
-and proves Theorem~\ref{thpair}.
+and proves $\lambda_\psi(D^{(r)})=o(V)$ for each fixed $r$.
+
+\section{Removing the internal distance cutoff}\label{appremote}
+
+We show that a long pair would produce a short equal-spin pair
+in a state with arbitrarily small \emph{total} excitation energy.
+We first record the precise contradiction supplied by
+Appendix~\ref{apptrip}. For any $\sigma>0$ and fixed $r$ there
+are $N(r)$ and $\epsilon(r)>0$ such that
+\begin{equation}
+ \Re\av{\frac1m\sum_{i\in I} z_i c_{is}c_{j(i)s}}_\xi<\sigma
+ \label{shorttest}
+\end{equation}
+for any segment of length $N(r)\le m\le V$, $|z_i|\le1$,
+$d(i,j(i))\le r$, $\norm\xi=1$ and $\Gamma(\xi)\le\epsilon(r)$. Indeed, failure
+would supply arbitrarily long segments at arbitrarily small
+excitation energy. Partition them into blocks of any fixed length
+and discard a remainder. Some block has real mean at least
+$\sigma/2$. This gives exactly the starting bound on
+$\norm{\av{D_I}}_2$ used after \eqref{tensor}, with the order of
+the two annihilators absorbed into $z_i$. That argument uses no
+particle-number constraint on $\xi$.
+
+\subsection{Conditioning at a distance}
+
+Write $G=H-E_0\ge0$, $G\psi=0$, and take expectations in $\psi$.
+Let $S$ be an even Hermitian contraction on at most $m$ sites
+and $0\le F\le\id$ an even observable outside their closed
+$b$-neighborhood. Suppose
+\begin{equation}
+ p=\av F\ge p_*>0,\qquad \av{FS}\ge gp/2,\qquad 0<g\le1 .
+ \label{effect}
+\end{equation}
+Given $\epsilon>0$, for sufficiently large $b$ there is a
+normalized $\xi$ with $\Gamma(\xi)\le\epsilon$ and
+$\av S_\xi\ge g/4$. The required $b$ depends only on
+$m,p_*,g,\epsilon$ and the model bounds. In particular the size
+of the support of $F$ is immaterial.
+
+For $A(t)=\e^{\ii tG}A\e^{-\ii tG}$ we use
+\begin{equation}
+ \norm{[F,S(t)]}\le C_m \e^{v_m|t|-\mu b},
+ \qquad \norm{[G,S]}\le C_m .
+ \label{farLR}
+\end{equation}
+Indeed \eqref{H} is a sum of even terms $h_Z$ on at most two
+sites of diameter at most $R_0=\max(1,R_W)$, with
+$J=\sup_i\sum_{Z\ni i}\norm{h_Z}$ uniformly bounded. In the
+usual commutator iteration, the bound for a contraction on $X$
+starts at $2$ if $X$ meets the support of $F$ and zero otherwise.
+Its integral term sums the bounds for $Z$ meeting $X$ with
+weights $2\norm{h_Z}$. This follows by differentiating the
+commutator and removing the homogeneous commutator with
+$\sum_{Z\cap X\ne\emptyset} h_Z(t)$ by unitary conjugation.
+A chain reaching $F$ needs $nR_0>b$. At fixed length $n$
+the sum over all chains is bounded by
+$2(2\max(m,2)J|t|)^n/n!$. Insert $\exp(n-b/R_0)$
+and sum over $n$ to obtain \eqref{farLR}.
+
+Put $Q=(2T)^{-1}\int_{-T}^T F(t)\,\dd t$.
+It is a positive contraction with $\av Q=p$ and
+$\norm{[G,Q]}\le1/T$ by the endpoint formula. At fixed $T$,
+as $b\to\infty$, uniformly in the volume,
+\begin{equation}
+ \norm{[Q,S]}\to0,\qquad
+ \Re\av{(F-Q)S}\to0 .
+ \label{farfilter}
+\end{equation}
+The first limit follows from \eqref{farLR}. To see the second,
+define $\nu_\omega=\Re\av{F P_\omega S}$ using the spectral
+projections of $G$. Then
+\begin{equation}
+ \sum_\omega|\nu_\omega|\le1,\qquad
+ \sum_{\omega>M}|\nu_\omega|\le C_m/M
+\end{equation}
+by Cauchy--Schwarz and $\norm{GS\psi}\le C_m$.
+Taking the odd part of $\Im\av{F S(t)}$ gives
+\begin{align}
+ \left|\sum_\omega\nu_\omega\sin(t\omega)\right|
+ &\le \tfrac14\big(\norm{[F,S(t)]}+\norm{[F,S(-t)]}\big).
+\end{align}
+We need to integrate $1-\cos(t\omega)$ against $\nu$ and
+average over $|t|\le T$. Here positivity of the excitation
+energies is essential. Put $p_0(x)=0$ and
+\begin{equation}
+ p_{n+1}(x)=p_n(x)+x(1-p_n(x)^2)/2 .
+\end{equation}
+These odd polynomials satisfy $0\le p_n(x)\le1$ and
+$1-p_n(x)\le(1-x/2)^n$ on $[0,1]$, by induction.
+Multiply $1-\cos(t\omega)$ by
+$p_n(\sin(\pi\omega/(2M)))$. Splitting the error at
+$0<\zeta<M$ bounds its integral in absolute value by
+\begin{equation}
+ 4C_m/M+T\zeta+2(1-\zeta/(2M))^n .
+\end{equation}
+Choose $M$, then $\zeta$, then $n$. The product is a finite
+linear combination of sines with bounded coefficients and
+bounded times, uniformly for $|t|\le T$. Its integral tends
+to zero by \eqref{farLR}. This proves \eqref{farfilter}.
+
+Set $a=gp_*/32$, $C=(Q+a\id)^{1/2}$ and
+$\xi=C\psi/\sqrt{p+a}$. As in the proof of Lemma~\ref{sharp},
+\begin{equation}
+ \norm{[C,A]}\le\norm{[Q,A]}/(2\sqrt a).
+\end{equation}
+First choose $T$ so large that $1/(T\sqrt a)\le\epsilon p_*$,
+then $b$ so large that both errors in \eqref{farfilter} are
+at most $a^{3/2}$. Since $\norm C\le2$,
+\begin{align}
+ (p+a)\Gamma(\xi)&\le\norm C\,\norm{[G,C]}\le\epsilon p_* ,\\
+ (p+a)\av S_\xi
+ &\ge gp/2-a^{3/2}-a-\norm C\,\norm{[S,C]}\nonumber\\
+ &\ge gp/2-3a\ge g(p+a)/4.
+\end{align}
+This proves the assertion following \eqref{effect}.
+
+\subsection{Orthogonal partners outside a segment}
+
+Suppose $\lambda_\psi(D)\ge\rho V$, $0<\rho\le1$, along a
+sequence. Put $\eta=\rho/8$. We claim that for any preassigned
+length $L$ and buffer $B$, at sufficiently large $V$ there are
+$L$ consecutive sites, a spin $s$, and $L$ orthonormal one-body
+modes of a common spin $t$ supported outside the $B$-neighborhood
+of the segment, such that, with their annihilators $d_i$,
+\begin{equation}
+ c_i=c_{is},\qquad A_i=d_i c_i,\qquad
+ \Big\|\sum_{i=1}^L A_i\psi\Big\|>\eta L .
+ \label{anchors}
+\end{equation}
+
+Indeed take a common unit vector $\phi$ realizing the dual
+Gram norm, as in Appendix~\ref{apporder}. Its squared triplet transition
+weight from pairs at distance at most $3L+B$ is less than
+$\rho V/2$ by Appendix~\ref{apptrip}. For the remaining
+pairs the sum over the four spin labels dominates the triplet
+weight. Some $s,t$ therefore give weight greater than $\eta V$.
+Average the first site over all cyclic segments of length $L$.
+For one such segment the matrix
+$M_{ji}=\sprod\phi{c_{jt}c_i\psi}$, with $i$ in the segment
+and $j$ outside its buffer, satisfies $\Tr M^\dagger M>\eta L$.
+The cutoff $3L+B$ ensures that the selected far entries are
+included.
+
+The canonical anticommutation relations give $\norm M\le1$ by
+testing against two unit one-body vectors. The exterior has at
+least $L$ sites for large $V$, by the degree bound. Complete the
+polar part of $M$ to an isometry $U$ even on the kernel. Taking
+$d_i=\sum_j\overline{U_{ji}}c_{jt}$ gives
+\begin{equation}
+ \sum_i\sprod\phi{A_i\psi}
+ =\Tr\sqrt{M^\dagger M}\ge\Tr M^\dagger M,
+\end{equation}
+as claimed. All the modes $c_i,d_i$ are mutually orthogonal.
+Thus the contractions $A_i$ commute, and $[A_i,A_j^\dagger]=0$
+for $i\ne j$.
+
+\subsection{A finite choice of scales}
+
+Fix $\sigma=\eta^4/32$, $g=4\sigma$ and $h=\eta^4/16$.
+For a segment $J$ put
+$X_J=|J|^{-1}\sum_{i\in J}A_i$ and $P_J=\norm{X_J\psi}^2$.
+We choose a parent length for each child length $k\ge1$.
+Whenever a parent $J$ has $P_J\ge\eta^2$, either one of its
+children $D'$ has $P_{D'}>P_J+h^2$, or we contradict
+\eqref{shorttest} at $r=3k$.
+
+Choose $m$ a multiple of $k$ at least $N(3k)$ and put
+$p_*=g/(2\cdot2^m)$. Choose $b$ by \eqref{effect} for these
+parameters and $\epsilon(3k)$. Every closed $b$-neighborhood
+of $m$ sites has size bounded by a constant $b_1$.
+Take the parent length $l$ a multiple of $m$ with
+$(2+2b_1)/l\le\eta^4/4$. Require $B\ge b$ in
+\eqref{anchors}. Tile $J$ by intervals $I$ of length $m$,
+each tiled by children of length $k$. For each $I$ obtain
+$Y_I$ from $X_J$ by dropping every term whose site is in the
+$b$-neighborhood of $I$, keeping the denominator $l$.
+Then $\norm{Y_I-X_J}\le b_1/l$ and $Y_I$ is supported
+outside that neighborhood.
+
+Suppose no child gives the stated gain. With an overbar denoting
+the average over children,
+\begin{equation}
+ \overline{\norm{(X_{D'}-X_J)\psi}^2}
+   =\overline{P_{D'}}-P_J\le h^2 .
+\end{equation}
+Since the two means commute, the mean norm of
+$(X_{D'}^2-X_J^2)\psi$ is at most $2h$.
+Also $\norm{[X_J,X_J^\dagger]}\le2/l$, so that
+\begin{align}
+ \norm{X_J^2\psi}^2
+ &\ge\norm{X_J^\dagger X_J\psi}^2-2/l
+ \ge P_J^2-2/l .
+\end{align}
+Replacing the first vector by $Y_{I(D')}^2\psi$ and the second
+by $X_{D'}^2\psi$ in the squared norm therefore gives
+\begin{align}
+ &\overline{\Re\sprod{Y_{I(D')}^2\psi}{X_{D'}^2\psi}}\nonumber\\
+ &\qquad\ge P_J^2-(2+2b_1)/l-2h\ge\eta^4/2 .
+ \label{sqscore}
+\end{align}
+Here $I(D')$ is the interval containing the child. Fix one
+interval whose average attains at least this last lower bound.
+
+\subsection{Reading out an equal-spin pair}
+
+Label the sites within each child by $\ZZZ/k\ZZZ$.
+For $a\in\ZZZ/k\ZZZ$ pair $i$ with $\bar i=a-i$ in its own
+child, using the same $a$ in every child of $I$. Put
+\begin{equation}
+ Z=-(Y_I^\dagger)^2,\qquad B_i=d_i d_{\bar i},
+ \qquad C_i=c_i c_{\bar i}.
+\end{equation}
+Averaging over $a$ gives every ordered pair in a child exactly
+once. Since $A_iA_j=-d_i d_j c_i c_j$, \eqref{sqscore} gives
+for some $a$
+\begin{equation}
+ m^{-1}\sum_{i\in I}\Re\av{Z B_i C_i}\ge\eta^4/2 .
+\end{equation}
+Fixed points of the involution contribute zero.
+
+For any $A$ write $A=A_0+\ii A_1$ with Hermitian parts.
+The orthogonality in \eqref{anchors} and the deletion of all
+sites of $I$ imply that $Z,Z^\dagger$ commute with $B_i,B_i^\dagger$.
+Distinct unoriented edges use disjoint modes, and
+$B_{\bar i}=-B_i$. Hence, for fixed $u,v\in\{0,1\}$,
+\begin{equation}
+ H_i=Z_u(B_i)_v,\qquad T_i=\Re(\ii^{u+v}C_i)
+\end{equation}
+are Hermitian contractions. The $H_i$ commute with one another
+and with every $T_j$. Each $H_i$ is supported outside the
+$b$-neighborhood of $I$. For some common choice of $u,v$,
+$m^{-1}\sum_i\av{H_i T_i}\ge\eta^4/8=g$.
+
+For $y\in\{-1,1\}^I$ form the effects and tests
+\begin{equation}
+ F_y=\prod_{i\in I}\frac{\id+y_i H_i}{2},\qquad
+ S_y=\frac1m\sum_{i\in I}y_i T_i .
+\end{equation}
+The $F_y$ are positive, sum to one, and satisfy
+$\sum_y y_i F_y=H_i$. Thus $\sum_y\av{F_y S_y}\ge g$.
+As $\av{F_y S_y}\le\av{F_y}$, discarding outcomes of
+probability below $p_*$ loses at most $2^m p_*=g/2$.
+Some retained outcome satisfies \eqref{effect}. Conditioning
+at a distance gives a normalized trial with
+$\Gamma(\xi)\le\epsilon(3k)$ and $\av{S_y}_\xi\ge g/4=\sigma$.
+But $S_y$ is the Hermitian part of the mean in
+\eqref{shorttest} with $z_i=y_i\ii^{u+v}$ and
+$j(i)=\bar i$. The two sites are at distance at most $3(k-1)$.
+This is the desired contradiction.
+
+Start at length one and iterate the parent construction
+$n>1/h^2$ times. Use the final length as $L$ and the maximum
+of these finitely many buffers as $B$ in \eqref{anchors}.
+Descending from that segment would raise $P_J$ by more than
+$nh^2$, although $P_J\le1$. This proves Theorem~\ref{thpair}.
+All lengths and buffers have been fixed before taking the
+large-volume limit.
+
+
+
 \section{Comparison of twists and local rotations}\label{apptherm}
 
 \subsection{A partition function inequality}
@@ -2009,7 +2285,7 @@ endpoint. The same $O(|t'|)$ perturbation estimate as above yields
 \section{Formal statements and proof strategies in Lean 4}\label{appformal}
 
 The table links the four theorems and Corollary~\ref{cor} to their
-Lean~4 statements at \href{\proofrepo/commit/\proofrev}{\cod{eb9e7ff}}.
+Lean~4 statements at \href{\proofrepo/commit/\proofrev}{\cod{f36d1ec}}.
 The \href{\proofrepo/tree/\proofrev}{repository}~\cite{MaLean}
 numbers the spin channels separately and distinguishes pure annihilators
 from dressed scalars. Several proofs take different routes to the same
@@ -2022,8 +2298,10 @@ bounds. We describe the main differences below.
 Paper & Result & Repository & Lean declaration \\ \hline
 Theorem~\ref{thpair} & Singlet pairs, all distances & 1 &
  \leantarget{1}{eigenvalue_limit}\\
- & Triplet pairs, fixed range & 4 &
- \leantarget{260}{triplet_gram_limit}\\
+ & Triplet pairs, all distances & 4 &
+ \leantarget{842}{unrestricted_triplet_gram_limit}\\
+ & Full two-particle matrix & 1, 4 &
+ \leantarget{897}{unrestricted_full_gram_limit}\\
 Theorem~\ref{thscalar} & Pure local scalars & 2 &
  \leantarget{117}{pure_sup_limit}\\
  & Dressed local scalars & 3 &
@@ -2045,9 +2323,12 @@ graphs and couplings with the same bounds and $V\to\infty$.
 This gives the uniform statements in Theorems~\ref{thpair}
 and~\ref{thscalar}, since a failure of uniformity would supply a
 violating sequence. The \href{\proofblob/NoGo/SpinComm.lean}{singlet}
-and \href{\proofblob/NoGo/TripletGram.lean}{triplet} Gram matrices use
-the ordered pairs and normalizations of the text. Only the latter
-have a fixed distance cutoff.
+and \href{\proofblob/NoGo/TripletEscape.lean}{triplet} Gram matrices
+use all ordered pairs and the normalizations of the text.
+The \href{\proofblob/NoGo/TripletFull.lean}{full-matrix proof}
+combines the two estimates by \eqref{spinmix}. Its eigenvalue
+is \cod{largestFullEigenvalue}, defined on all ordered pairs
+of spin orbitals.
 
 In the \href{\proofblob/NoGo/TripletFields.lean}{operator definitions},
 grade $2p$ means $[\NN,O]=-2pO$. A spin scalar commutes with
@@ -2075,13 +2356,30 @@ polynomial in two complex variables}. For mixed products of creators
 and annihilators the \href{\proofblob/NoGo/TripletWinding.lean}{winding
 argument} applies without holomorphicity.
 
-The proof of \cod{triplet_gram_limit} constructs the
+The fixed-range lemma \leantarget{260}{triplet_gram_limit} constructs the
 \href{\proofblob/NoGo/TripletSynth.lean}{two scalar operators}
 in \eqref{two} directly. A second formal proof,
 \leantarget{397}{triplet_via_charge_four}, follows the route in
 Appendix~\ref{apptrip} through the general dressed-scalar estimate
 at $p=2$. Both keep the block length fixed when applying the
-scalar estimate.
+scalar estimate. In \eqref{tensor} we include $z_x$ in the
+left multiplication operator, giving the factor $|z_x|^2$
+in its reflection. The formal local-word estimate keeps the
+coefficient outside the word and uses the unweighted reflected
+tensor.
+
+In Appendix~\ref{appremote} the time average is an integral.
+The \href{\proofblob/NoGo/TripletSpectralFilter.lean}{finite
+filter} instead averages over the two grids $\pm jT/n$,
+$0\le j<n$. The mesh may depend on the volume. The maximal
+time needed to estimate the signal by \eqref{farLR}, and hence
+the buffer, do not. The
+\href{\proofblob/NoGo/TripletAmplify.lean}{trial-state estimate}
+uses a square root proportional to $(2\id+\alpha Q)^{1/2}$
+and controls double commutators. The
+\href{\proofblob/NoGo/TripletCutFilter.lean}{window estimate}
+and \href{\proofblob/NoGo/TripletUnrestricted.lean}{finite-scale
+argument} then give the uniform triplet bound.
 
 \subsection{Reflection and locality at positive temperature}
 
@@ -2189,16 +2487,16 @@ cases are explicit specializations.
 
 \subsection{Verification record}
 
-We rebuilt all 197 project modules from source on macOS with Lean~4.37.1
-and the pinned dependencies. Lean's \cod{leanchecker} successfully
-\href{\replayblob/replay.txt}{replayed each module} in its imported
-environment. The \href{\replayblob/targets.txt}{types and axioms}
-of all 63 target declarations agreed byte for byte with the
-\href{\proofblob/evidence/combined-63-targets.txt}{Linux output}.
+We built the 244 project modules on macOS with Lean~4.37.1
+and the pinned dependencies. Lean's \cod{leanchecker}
+\href{\replayblob/replay.txt}{replayed each module} in its
+imported environment. The \href{\replayblob/targets.txt}{types
+and axioms} of the 70 target declarations include the original
+63, which agree byte for byte with the earlier
+\href{\proofblob/evidence/combined-63-targets.txt}{Linux record}.
 The only axioms reported were \cod{propext}, \cod{Classical.choice}
 and \cod{Quot.sound}. The \href{\replayblob/README.md}{replay record}
-at \href{\proofrepo/commit/\replayrev}{\cod{df191ef}} gives the
-commands and the scope of the check.
+gives the commands and scope of the check.
 
 The general spin bound \eqref{spin} beyond the stated Hubbard
 models, the staggered-field example and the imaginary-hopping

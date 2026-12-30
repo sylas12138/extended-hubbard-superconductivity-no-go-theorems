@@ -5,17 +5,19 @@
 *ByteDance Seed, Beijing 100098, China*<br>
 *School of Physics and Technology, Wuhan University, Wuhan 430072, China*
 
-[v1.0.0](https://github.com/sylas12138/extended-hubbard-superconductivity-no-go-theorems/releases/tag/v1.0.0) · 30 December 2026
+[Earlier release v1.0.0](https://github.com/sylas12138/extended-hubbard-superconductivity-no-go-theorems/releases/tag/v1.0.0) · 30 December 2026
+
+**Update on main.** The triplet result now covers all internal distances. Theorem 1 of the revised paper gives the [full two-particle density matrix limit](evidence/replay-unrestricted/targets.txt#L897), including arbitrary spin mixing. The tagged release retains the earlier fixed-range statement.
 
 **[Rigorous constraints on superconductivity in Hubbard models at and near half filling](paper/hubbard.pdf)**
 
-[Read the paper (PDF)](paper/hubbard.pdf) · [LaTeX source](paper/main.tex) · [Theorem correspondence](#correspondence-with-the-paper) · [Kernel replay](evidence/replay-macos/README.md) · [Licensing](#licensing)
+[Read the paper (PDF)](paper/hubbard.pdf) · [LaTeX source](paper/main.tex) · [Theorem correspondence](#correspondence-with-the-paper) · [Kernel replay](evidence/replay-unrestricted/README.md) · [Licensing](#licensing)
 
-Appendix H compares the analytic and formal proofs. The manuscript builds from the single file [paper/main.tex](paper/main.tex) with pdfLaTeX.
+Appendix I compares the analytic and formal proofs. The manuscript builds from the single file [paper/main.tex](paper/main.tex) with pdfLaTeX.
 
 ## Abstract
 
-We extend the zero-temperature exclusion of superconducting off-diagonal long-range order in the half-filled repulsive Hubbard model to a class of bipartite Hamiltonians with complex hopping amplitudes and finite-range density interactions. Spin-singlet pair condensation is excluded without a restriction on the internal pair distance. We also exclude condensation of local charged spin scalars, including charge-$4e$ and higher even-charge composites, and triplet pairs of fixed internal range. The results do not require a charge gap, magnetic order, or translation invariance. At every fixed positive temperature, we also bound the equilibrium transverse charge stiffness on the half-filled square torus by zero in the thermodynamic long-wavelength limit. Finally, for the real square-lattice Hubbard model near the eta-symmetric point, including small diagonal hopping and small density deviations, the conventional BKT transition temperature must tend to zero on approaching half filling and zero diagonal hopping. The main statements have been formalized in Lean 4.
+We extend the zero-temperature exclusion of superconducting off-diagonal long-range order in the half-filled repulsive Hubbard model to a class of bipartite Hamiltonians with complex hopping amplitudes and finite-range density interactions. For a uniformly positive definite charge interaction we exclude pair condensation for every spin and orbital wavefunction, including orbitals whose size grows with the sample. We also exclude condensation of local charged spin scalars, including charge-$4e$ and higher even-charge composites. The results do not require a charge gap, magnetic order, or translation invariance. At every fixed positive temperature, we also bound the equilibrium transverse charge stiffness on the half-filled square torus by zero in the thermodynamic long-wavelength limit. Finally, for the real square-lattice Hubbard model near the eta-symmetric point, including small diagonal hopping and small density deviations, the conventional BKT transition temperature must tend to zero on approaching half filling and zero diagonal hopping. The main statements have been formalized in Lean 4.
 
 | Regime | Hamiltonian | Ensemble |
 |---|---|---|
@@ -25,17 +27,17 @@ We extend the zero-temperature exclusion of superconducting off-diagonal long-ra
 
 ## Correspondence with the paper
 
-The paper groups the results by observable. The links below open the exact Lean statements in the [verified source revision](https://github.com/sylas12138/extended-hubbard-superconductivity-no-go-theorems/tree/eb9e7ffbf07a211e908697e1c58ceef1cd72bfeb).
+The paper groups the results by observable. The links below open the exact Lean statements in the [verified source revision](https://github.com/sylas12138/extended-hubbard-superconductivity-no-go-theorems/tree/f36d1ece59d2b572c52f3a75e1f48d2e1dc42d14).
 
 | Paper | Repository | Lean statements |
 | --- | --- | --- |
-| Theorem 1 | 1 and 4 | [Singlets at all distances](evidence/combined-63-targets.txt#L1) and [triplets of fixed range](evidence/combined-63-targets.txt#L260) |
-| Theorem 2 | 2 and 3 | [Pure annihilators](evidence/combined-63-targets.txt#L117) and [dressed charged spin scalars](evidence/combined-63-targets.txt#L373) |
-| Theorem 3 | 5 | [Half-filled transverse charge response](evidence/combined-63-targets.txt#L580) |
-| Theorem 4 | 6 | [Finite-volume charge curvature near half filling](evidence/combined-63-targets.txt#L675) |
-| Corollary 1 | 6 | [BKT temperature limit at prescribed mean density](evidence/combined-63-targets.txt#L786) |
+| Theorem 1 | 1 and 4 | [Singlets at all distances](evidence/replay-unrestricted/targets.txt#L1), [unrestricted triplets](evidence/replay-unrestricted/targets.txt#L842) and [the full matrix](evidence/replay-unrestricted/targets.txt#L897) |
+| Theorem 2 | 2 and 3 | [Pure annihilators](evidence/replay-unrestricted/targets.txt#L117) and [dressed charged spin scalars](evidence/replay-unrestricted/targets.txt#L373) |
+| Theorem 3 | 5 | [Half-filled transverse charge response](evidence/replay-unrestricted/targets.txt#L580) |
+| Theorem 4 | 6 | [Finite-volume charge curvature near half filling](evidence/replay-unrestricted/targets.txt#L675) |
+| Corollary 1 | 6 | [BKT temperature limit at prescribed mean density](evidence/replay-unrestricted/targets.txt#L786) |
 
-The manuscript and Lean sometimes prove the same estimate differently. Examples include the [discrete product for the thermal trace](NoGo/Gibbs.lean), the [two-frequency interpolation for diagonal hopping](NoGo/WeakInterpolation.lean) and the [finite-volume number variance bound](NoGo/ActualCompressibility.lean). Appendix H of the paper compares the approaches. The [kernel replay](evidence/replay-macos/README.md) covers the Lean declarations. The physical criterion identifying a conventional BKT phase is an input to the [temperature bound](NoGo/DensityBKT.lean).
+The manuscript and Lean sometimes prove the same estimate differently. Examples include the [discrete product for the thermal trace](NoGo/Gibbs.lean), the [two-frequency interpolation for diagonal hopping](NoGo/WeakInterpolation.lean) and the [finite-volume number variance bound](NoGo/ActualCompressibility.lean). Appendix I of the paper compares the approaches. The [kernel replay](evidence/replay-unrestricted/README.md) covers the Lean declarations. The physical criterion identifying a conventional BKT phase is an input to the [temperature bound](NoGo/DensityBKT.lean).
 
 ## Model
 
@@ -80,11 +82,15 @@ $$
 
 **Theorem 3 (Dressed local charged scalars).** Fix a nonzero integer $p$ and a radius $r$. The Gram-matrix limit in Theorem 2 also holds for local spin-scalar operators with particle-number change $-2p$ and operator norm at most one, allowing both creation and annihilation operators.
 
-**Theorem 4 (Local triplet pairs).** Fix an internal pair radius $r$. The maximal occupation of spin-triplet pair orbitals with internal graph distance at most $r$, including all three triplet components, is $o(V)$, uniformly over admissible ground states.
+**Theorem 4 (Triplet pairs of arbitrary extent).** The joint Gram matrix of the three spin-triplet components on all ordered site pairs has largest eigenvalue $o(V)$, uniformly over admissible ground states. Neither a pair radius nor a common orbital profile is required.
 
-In particular, excluding conventional pair condensation need not be the end of the argument: local quartet and higher even-charge condensates are excluded as well.
+For the full spin-orbital two-particle density matrix, set $A_{i\sigma,j\tau}=c_{j\tau}c_{i\sigma}$ and $\Gamma^{(2)}_{ab}=\langle A_a^\dagger A_b\rangle_\psi$. With both orientations counted, Theorems 1 and 4 give
 
-The latter results do not assert bounds on unrestricted nonlocal triplet or higher-particle density matrices. Same-sublattice hopping and doping are outside these results.
+$$
+\lim_{V\to\infty}\sup_\psi\frac{\lambda_{\max}(\Gamma^{(2)})}{V}=0.
+$$
+
+The [spin decomposition](NoGo/TripletFull.lean) permits singlet–triplet mixing. The fixed support assumption still applies to the higher-charge composites of Theorems 2 and 3. These zero-temperature statements require half filling, bipartite hopping and $W\ge w_0 I$ with a uniform $w_0>0$.
 
 ## Positive-temperature result
 
@@ -142,7 +148,8 @@ The density statement uses the conventional compact-phase stiffness criterion wi
 The argument develops the spin-reflection and variational approach of [Fauseweh (2026)](https://arxiv.org/abs/2612.34872). Bipartiteness and the positivity of the charge-interaction matrix yield the reflection structure even for complex hopping. The corresponding low-energy charged trial states, local overlaps, and spin fluctuations are used to exclude macroscopic pair occupation. The local higher-charge and triplet results require additional operator-algebra and compactness arguments.
 
 - [Theorems 1–2: singlet pairs and composite condensates](proofs/singlet-and-composite.md)
-- [Theorems 3–4: dressed operators and triplet pairs](proofs/dressed-and-triplet.md)
+- [Dressed operators and the fixed-range triplet lemma](proofs/dressed-and-triplet.md)
+- [From fixed range to the full two-particle density matrix](proofs/unrestricted-pairs.md)
 - [Theorem 5: finite-temperature non-Abelian Ward identity and charge stiffness](proofs/finite-temperature-stiffness.md)
 - [Theorem 6: weak eta-breaking and the mean-density BKT limit](proofs/weak-eta-breaking.md)
 
@@ -150,7 +157,7 @@ The positive-temperature argument instead uses uniform real-time locality to con
 
 ## Formal verification
 
-The [formal statements and axioms](evidence/combined-63-targets.txt) give the hypotheses and conclusions of all 63 target declarations. The [Linux build](evidence/all-four-linux.json) and a fresh macOS build produced byte-identical output for these declarations. Lean 4.37.1's `leanchecker` successfully replayed all 197 project modules on macOS. See the [kernel replay record](evidence/replay-macos/README.md) and [verification history](evidence/README.md).
+The [formal statements and axioms](evidence/replay-unrestricted/targets.txt) give the hypotheses and conclusions of all 70 target declarations. Lean 4.37.1’s kernel checker replayed all 244 project modules on macOS. The original 63 target queries match the [earlier Linux output](evidence/combined-63-targets.txt) byte for byte. The seven new target queries are covered by the [macOS verification](evidence/replay-unrestricted/README.md). See the [verification history](evidence/README.md).
 
 To verify the current checkout with the pinned dependencies, run
 
