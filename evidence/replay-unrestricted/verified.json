@@ -1,0 +1,12 @@
+{
+  "lean": "Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)",
+  "modules": 244,
+  "targets": 70,
+  "leanchecker_exit": 0,
+  "same_modules": true,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

@@ -1,6 +1,8 @@
 # Formal verification
 
-**Full replay passed.** The [macOS record](replay-macos/README.md) covers all 197 project modules and [63 target declarations](combined-63-targets.txt). The following sections distinguish the historical builds and the completed replay.
+**Unrestricted-pair extension.** The [macOS replay](replay-unrestricted/README.md) covers all 244 project modules. The [70 target declarations](replay-unrestricted/targets.txt) include the [unrestricted triplet limit](replay-unrestricted/targets.txt#L842) and the [full two-particle density matrix](replay-unrestricted/targets.txt#L897). The first 63 queries agree byte for byte with the historical Linux output.
+
+The remaining sections document the earlier verification history, including the fixed-range triplet theorem.
 
 ## Initial zero-temperature release
 

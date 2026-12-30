@@ -1,0 +1,10 @@
+start 2026-12-30T07:10:25Z
+f36d1ece59d2b572c52f3a75e1f48d2e1dc42d14
+Lake version 5.0.0-src+6be762c (Lean version 4.37.1)
+Python 3.12.8
+LEAN_NUM_THREADS=3 python3 -B verify.py --snapshot
+Building 244 local modules
+Checked 70 targets, replaying project with leanchecker
+{"lean": "Lean (version 4.37.1, arm64-apple-darwin24.6.0, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)", "modules": 244, "targets": 70, "leanchecker_exit": 0, "same_modules": true, "allowed_axioms": ["Classical.choice", "Quot.sound", "propext"]}
+exit 0
+finish 2026-12-30T07:25:26Z

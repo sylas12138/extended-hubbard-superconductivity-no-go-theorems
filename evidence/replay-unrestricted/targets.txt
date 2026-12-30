@@ -1,0 +1,914 @@
+@Hubbard.GraphPair.Singlet.eigenvalue_limit : ∀ {Δ R : ℕ} {t₀ u₀ b₀ w₀ : ℝ},
+  0 < t₀ →
+    0 < b₀ →
+      ∀ (G : ℕ → Hubbard.GraphPair.Graph Δ) (C : (n : ℕ) → Hubbard.GraphPair.Reflect.Couplings (G n) t₀ u₀ b₀ w₀ R),
+        (∀ (n : ℕ), (G n).Bipartite) →
+          Filter.Tendsto (fun n => (G n).n) Filter.atTop Filter.atTop →
+            Filter.Tendsto
+              (fun n =>
+                sSup
+                    {y |
+                      ∃ x,
+                        Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys (C n).K (C n).K (C n).W) x ∧
+                          y = Hubbard.GraphPair.Singlet.lambda x} /
+                  ↑(G n).n)
+              Filter.atTop (nhds 0)
+'Hubbard.GraphPair.Singlet.eigenvalue_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Singlet.pair_form_bound : ∀ (Δ R : ℕ) {t₀ u₀ b₀ w₀ ε : ℝ},
+  0 < t₀ →
+    0 < b₀ →
+      0 < ε →
+        ∃ N,
+          ∀ {L : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings L t₀ u₀ b₀ w₀ R),
+            N ≤ L.n →
+              L.Bipartite →
+                ∀ (x : Hubbard.GraphPair.State L),
+                  Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                    ∀ (a : Hubbard.GraphPair.Site L × Hubbard.GraphPair.Site L → ℂ),
+                      have y := ∑ p, a p • (Hubbard.GraphPair.Rotation.singletBond p.1 p.2) x;
+                      Hubbard.GraphPair.dotR y y ≤ ε * ↑L.n * ∑ p, ‖a p‖ ^ 2
+'Hubbard.GraphPair.Singlet.pair_form_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Singlet.eigenvalue_bound : ∀ (Δ R : ℕ) {t₀ u₀ b₀ w₀ ε : ℝ},
+  0 < t₀ →
+    0 < b₀ →
+      0 < ε →
+        ∃ N,
+          ∀ {L : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings L t₀ u₀ b₀ w₀ R),
+            N ≤ L.n →
+              L.Bipartite →
+                ∀ (x : Hubbard.GraphPair.State L),
+                  Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                    0 ≤ Hubbard.GraphPair.Singlet.lambda x ∧ Hubbard.GraphPair.Singlet.lambda x < ε * ↑L.n
+'Hubbard.GraphPair.Singlet.eigenvalue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.pure_dominated : ∀ (Δ p r : ℕ),
+  ∃ D,
+    0 < D ∧
+      ∀ {G : Hubbard.GraphPair.Graph Δ} (o : Hubbard.GraphPair.Site G) (A : Hubbard.GraphPair.Op G),
+        Hubbard.GraphPair.Reflect.Extended.Pure (Hubbard.GraphPair.Reflect.Extended.ball r o) (2 * p) A →
+          Hubbard.GraphPair.Reflect.Extended.SpinScalar A →
+            Hubbard.GraphPair.Contract A → Hubbard.GraphPair.Reflect.Extended.Dominated o p r A D
+'Hubbard.GraphPair.Reflect.Extended.pure_dominated' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_bound : ∀ (Δ p r R : ℕ) {l u b w ε : ℝ},
+  0 < l →
+    0 < b →
+      0 < p →
+        0 < ε →
+          ∃ N,
+            ∀ {G : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings G l u b w R)
+              (x : Hubbard.GraphPair.State G) (O : Hubbard.GraphPair.Site G → Hubbard.GraphPair.Op G),
+              N ≤ G.n →
+                G.Bipartite →
+                  Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                    (∀ (i : Hubbard.GraphPair.Site G), Hubbard.GraphPair.Reflect.Extended.PureSinglet i p r (O i)) →
+                      0 ≤ Hubbard.GraphPair.Reflect.Extended.occupation O x ∧
+                        Hubbard.GraphPair.Reflect.Extended.occupation O x < ε * ↑G.n
+'Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.pure_uniform : ∀ (Δ p r R : ℕ) {l u b w ε : ℝ},
+  0 < l →
+    0 < b →
+      0 < p →
+        0 < ε →
+          ∃ N,
+            ∀ {G : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings G l u b w R)
+              (x : Hubbard.GraphPair.State G) (O : Hubbard.GraphPair.Site G → Hubbard.GraphPair.Op G),
+              N ≤ G.n →
+                G.Bipartite →
+                  Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                    (∀ (i : Hubbard.GraphPair.Site G),
+                        Hubbard.GraphPair.Reflect.Extended.Pure (Hubbard.GraphPair.Reflect.Extended.ball r i) (2 * p)
+                          (O i)) →
+                      (∀ (i : Hubbard.GraphPair.Site G), Hubbard.GraphPair.Reflect.Extended.SpinScalar (O i)) →
+                        (∀ (i : Hubbard.GraphPair.Site G), Hubbard.GraphPair.OpBound (O i) 1) →
+                          0 ≤ Hubbard.GraphPair.Reflect.Extended.occupation O x ∧
+                            Hubbard.GraphPair.Reflect.Extended.occupation O x < ε * ↑G.n
+'Hubbard.GraphPair.Reflect.Extended.pure_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.pure_form_bound : ∀ (Δ p r R : ℕ) {l u b w ε : ℝ},
+  0 < l →
+    0 < b →
+      0 < p →
+        0 < ε →
+          ∃ N,
+            ∀ {G : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings G l u b w R)
+              (x : Hubbard.GraphPair.State G) (O : Hubbard.GraphPair.Site G → Hubbard.GraphPair.Op G),
+              N ≤ G.n →
+                G.Bipartite →
+                  Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                    (∀ (i : Hubbard.GraphPair.Site G), Hubbard.GraphPair.Reflect.Extended.PureSinglet i p r (O i)) →
+                      ∀ (a : Hubbard.GraphPair.Site G → ℂ),
+                        have y := ∑ i, a i • (O i) x;
+                        Hubbard.GraphPair.dotR y y ≤ ε * ↑G.n * ∑ i, ‖a i‖ ^ 2
+'Hubbard.GraphPair.Reflect.Extended.pure_form_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_limit : ∀ {Δ p r R : ℕ} {l u b w : ℝ}
+  {G : ℕ → Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Extended.Sequence G l u b w R)
+  (x : (n : ℕ) → Hubbard.GraphPair.State (G n))
+  (O : (n : ℕ) → Hubbard.GraphPair.Site (G n) → Hubbard.GraphPair.Op (G n)),
+  0 < l →
+    0 < b →
+      0 < p →
+        Filter.Tendsto (fun n => (G n).n) Filter.atTop Filter.atTop →
+          (∀ (n : ℕ), (G n).Bipartite) →
+            (∀ (n : ℕ),
+                Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys (C n).K (C n).K (C n).W) (x n)) →
+              (∀ (n : ℕ) (i : Hubbard.GraphPair.Site (G n)),
+                  Hubbard.GraphPair.Reflect.Extended.PureSinglet i p r (O n i)) →
+                Filter.Tendsto (fun n => Hubbard.GraphPair.Reflect.Extended.occupation (O n) (x n) / ↑(G n).n)
+                  Filter.atTop (nhds 0)
+'Hubbard.GraphPair.Reflect.Extended.pure_eigenvalue_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.GraphPair.Reflect.Extended.pure_sup_limit : ∀ {Δ p r R : ℕ} {l u b w : ℝ} {G : ℕ → Hubbard.GraphPair.Graph Δ}
+  (C : Hubbard.GraphPair.Reflect.Extended.Sequence G l u b w R),
+  0 < l →
+    0 < b →
+      0 < p →
+        Filter.Tendsto (fun n => (G n).n) Filter.atTop Filter.atTop →
+          (∀ (n : ℕ), (G n).Bipartite) →
+            Filter.Tendsto
+              (fun n =>
+                sSup
+                    {y |
+                      ∃ x O,
+                        Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys (C n).K (C n).K (C n).W) x ∧
+                          (∀ (i : Hubbard.GraphPair.Site (G n)),
+                              Hubbard.GraphPair.Reflect.Extended.PureSinglet i p r (O i)) ∧
+                            y = Hubbard.GraphPair.Reflect.Extended.occupation O x} /
+                  ↑(G n).n)
+              Filter.atTop (nhds 0)
+'Hubbard.GraphPair.Reflect.Extended.pure_sup_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.GraphPair.Reflect.Extended.PureSinglet.of_quartet : ∀ {Δ r : ℕ} {G : Hubbard.GraphPair.Graph Δ}
+  {o i j k l : Hubbard.GraphPair.Site G},
+  i ∈ Hubbard.GraphPair.Reflect.Extended.ball r o →
+    j ∈ Hubbard.GraphPair.Reflect.Extended.ball r o →
+      k ∈ Hubbard.GraphPair.Reflect.Extended.ball r o →
+        l ∈ Hubbard.GraphPair.Reflect.Extended.ball r o →
+          Hubbard.GraphPair.Reflect.Extended.PureSinglet o 2 r
+            (Hubbard.GraphPair.Rotation.singletBond i j * Hubbard.GraphPair.Rotation.singletBond k l)
+'Hubbard.GraphPair.Reflect.Extended.PureSinglet.of_quartet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_quartic : ∀ (Δ R r m : ℕ),
+  0 < m →
+    ∀ {l u b w δ : ℝ},
+      0 < l →
+        0 < b →
+          0 < δ →
+            ∃ ε,
+              0 < ε ∧
+                ∀ {G : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings G l u b w R)
+                  (x z : Hubbard.GraphPair.State G) (i : Hubbard.GraphPair.Site G)
+                  (F : Hubbard.GraphPair.Reflect.Extended.Triplet.TripFamily G r),
+                  G.Bipartite →
+                    Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                      Hubbard.GraphPair.overlap z z = 1 →
+                        Hubbard.GraphPair.Reflect.deltaE C.K C.W x z ≤ ε →
+                          ‖Hubbard.GraphPair.Reflect.Extended.expect (Hubbard.GraphPair.Reflect.lineOp (F.D (0, 0)) m i)
+                                  z‖ ^
+                              4 ≤
+                            2 *
+                                Hubbard.GraphPair.dotR ((Hubbard.GraphPair.Reflect.lineOp (F.R ((0, 0), 0, 0)) m i) z)
+                                  ((Hubbard.GraphPair.Reflect.lineOp (F.R ((0, 0), 0, 0)) m i) z) +
+                              δ
+'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.rank_one_rotate : ∀ (d : Hubbard.GraphPair.Reflect.Extended.Index → ℂ),
+  d (0, 1) = d (1, 0) →
+    Hubbard.GraphPair.Reflect.Extended.Triplet.Bpoly d = 0 →
+      ∃ S lam,
+        ‖lam‖ ^ 2 = ∑ i, ‖d i‖ ^ 2 ∧
+          ∀ (i : Hubbard.GraphPair.Reflect.Extended.Index),
+            Hubbard.GraphPair.Reflect.Extended.Triplet.act (Hubbard.GraphPair.Reflect.Extended.Triplet.U2 S) d i =
+              if i = (0, 0) then lam else 0
+'Hubbard.GraphPair.Reflect.Extended.Triplet.rank_one_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.GraphPair.Reflect.Extended.Triplet.compact_gap : ∀ {d0 : ℝ},
+  0 < d0 →
+    ∃ c1,
+      0 < c1 ∧
+        ∀ (d : Hubbard.GraphPair.Reflect.Extended.Index → ℂ) (r : Hubbard.GraphPair.Reflect.Extended.Triplet.Quad → ℂ),
+          (d, r) ∈ Hubbard.GraphPair.Reflect.Extended.Triplet.Kset d0 →
+            c1 ≤ ‖Hubbard.GraphPair.Reflect.Extended.Triplet.Bpoly d‖ ∨
+              c1 ≤ ‖Hubbard.GraphPair.Reflect.Extended.Triplet.Cpoly d r‖
+'Hubbard.GraphPair.Reflect.Extended.Triplet.compact_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.GraphPair.Reflect.Extended.Triplet.detOp_block_synth : ∀ {Δ r : ℕ}
+  {D : Hubbard.GraphPair.Reflect.Extended.Triplet.Bundle Δ} (k : ℕ) (x y : Fin k → D.Loc r) (c : Fin k → D.Scalars),
+  (∀ (t : Fin k), Hubbard.GraphPair.Reflect.Extended.Triplet.Bundle.Bounded (c t)) →
+    D.Synth r 2 fun i =>
+      Hubbard.GraphPair.Reflect.Extended.Triplet.detOp fun a =>
+        (↑k)⁻¹ • ∑ t, c t i • Hubbard.GraphPair.Reflect.Extended.Triplet.tripOp (↑(x t i)) (↑(y t i)) a
+'Hubbard.GraphPair.Reflect.Extended.Triplet.detOp_block_synth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Hubbard.GraphPair.Reflect.Extended.Triplet.cop_block_synth : ∀ {Δ r : ℕ}
+  {D : Hubbard.GraphPair.Reflect.Extended.Triplet.Bundle Δ} (k : ℕ) (x y : Fin k → D.Loc r) (c : Fin k → D.Scalars),
+  (∀ (t : Fin k), Hubbard.GraphPair.Reflect.Extended.Triplet.Bundle.Bounded (c t)) →
+    D.Synth r 2 fun i =>
+      Hubbard.GraphPair.Reflect.Extended.Triplet.cop
+        (fun a => (↑k)⁻¹ • ∑ t, c t i • Hubbard.GraphPair.Reflect.Extended.Triplet.tripOp (↑(x t i)) (↑(y t i)) a)
+        fun q => (↑k)⁻¹ • ∑ t, Hubbard.GraphPair.Reflect.Extended.Triplet.refOp (↑(x t i)) (↑(y t i)) q
+'Hubbard.GraphPair.Reflect.Extended.Triplet.cop_block_synth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.blockLaw_quiet : ∀ (Δ R r k : ℕ) (hk : 0 < k) {l u b w : ℝ},
+  0 < l → 0 < b → (Hubbard.GraphPair.Reflect.Extended.Triplet.blockLaw Δ r k hk).QuietMeans R l u b w
+'Hubbard.GraphPair.Reflect.Extended.Triplet.blockLaw_quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_start : ∀ (Δ R r : ℕ) {l u b w c0 : ℝ},
+  0 < l →
+    0 < b →
+      0 < c0 →
+        (∀ (m : ℕ),
+            0 < m →
+              ∀ (ε : ℝ),
+                0 < ε →
+                  ∃ G C x z i F,
+                    m ≤ G.n ∧
+                      G.Bipartite ∧
+                        Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x ∧
+                          Hubbard.GraphPair.overlap z z = 1 ∧
+                            Hubbard.GraphPair.Reflect.deltaE C.K C.W x z ≤ ε ∧
+                              c0 ≤
+                                ∑ a,
+                                  ‖Hubbard.GraphPair.Reflect.Extended.expect
+                                        (Hubbard.GraphPair.Reflect.lineOp (F.D a) m i) z‖ ^
+                                    2) →
+          False
+'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_large_signal : ∀ (Δ R r : ℕ) {l u b w σ : ℝ},
+  0 < l →
+    0 < b →
+      0 < σ →
+        ∃ N,
+          ∀ {G : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings G l u b w R)
+            (x : Hubbard.GraphPair.State G) (F : Hubbard.GraphPair.Reflect.Extended.Triplet.TripFamily G r)
+            (a : Hubbard.GraphPair.Reflect.Extended.Index),
+            N ≤ G.n →
+              G.Bipartite →
+                Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                  Hubbard.GraphPair.dotR ((Hubbard.GraphPair.Reflect.Extended.whole (F.D a)) x)
+                      ((Hubbard.GraphPair.Reflect.Extended.whole (F.D a)) x) <
+                    σ
+'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_no_large_signal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_form_bound : ∀ (Δ R r : ℕ) {l u b w ρ : ℝ},
+  0 < l →
+    0 < b →
+      0 < ρ →
+        ∃ N,
+          ∀ {G : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings G l u b w R)
+            (x : Hubbard.GraphPair.State G),
+            N ≤ G.n →
+              G.Bipartite →
+                Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                  ∀ (a : Hubbard.GraphPair.Reflect.Extended.Triplet.TripletMode G r → ℂ),
+                    have y := ∑ p, a p • (Hubbard.GraphPair.Reflect.Extended.Triplet.tripletBonds G r p) x;
+                    Hubbard.GraphPair.dotR y y ≤ ρ * ↑G.n * ∑ p, ‖a p‖ ^ 2
+'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_form_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_gram_limit : ∀ {Δ R : ℕ} {l u b w : ℝ} (r : ℕ),
+  0 < l →
+    0 < b →
+      ∀ (G : ℕ → Hubbard.GraphPair.Graph Δ) (C : (n : ℕ) → Hubbard.GraphPair.Reflect.Couplings (G n) l u b w R),
+        (∀ (n : ℕ), (G n).Bipartite) →
+          Filter.Tendsto (fun n => (G n).n) Filter.atTop Filter.atTop →
+            Filter.Tendsto
+              (fun n =>
+                sSup
+                    {y |
+                      ∃ x,
+                        Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys (C n).K (C n).K (C n).W) x ∧
+                          y = Hubbard.GraphPair.Reflect.Extended.Triplet.tripletLambda r x} /
+                  ↑(G n).n)
+              Filter.atTop (nhds 0)
+'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_gram_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_gram_limit : ∀ {Δ R : ℕ} {l u b w : ℝ} (r : ℕ) {M : ℝ},
+  0 < l →
+    0 < b →
+      ∀ (G : ℕ → Hubbard.GraphPair.Graph Δ) (C : (n : ℕ) → Hubbard.GraphPair.Reflect.Couplings (G n) l u b w R)
+        (x : (n : ℕ) → Hubbard.GraphPair.State (G n))
+        (O : (n : ℕ) → Hubbard.GraphPair.Site (G n) → Hubbard.GraphPair.Op (G n)),
+        Filter.Tendsto (fun n => (G n).n) Filter.atTop Filter.atTop →
+          (∀ (n : ℕ), (G n).Bipartite) →
+            (∀ (n : ℕ),
+                Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys (C n).K (C n).K (C n).W) (x n)) →
+              (∀ (n : ℕ) (i : Hubbard.GraphPair.Site (G n)),
+                  Hubbard.GraphPair.Reflect.Extended.Triplet.LocalTriplet i r M (O n i)) →
+                Filter.Tendsto (fun n => Hubbard.GraphPair.Reflect.Extended.occupation (O n) (x n) / ↑(G n).n)
+                  Filter.atTop (nhds 0)
+'Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_gram_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_unit_gram_limit : ∀ {Δ R : ℕ} {l u b w : ℝ} (r : ℕ),
+  0 < l →
+    0 < b →
+      ∀ (G : ℕ → Hubbard.GraphPair.Graph Δ) (C : (n : ℕ) → Hubbard.GraphPair.Reflect.Couplings (G n) l u b w R)
+        (x : (n : ℕ) → Hubbard.GraphPair.State (G n))
+        (O : (n : ℕ) → Hubbard.GraphPair.Site (G n) → Hubbard.GraphPair.Op (G n)),
+        Filter.Tendsto (fun n => (G n).n) Filter.atTop Filter.atTop →
+          (∀ (n : ℕ), (G n).Bipartite) →
+            (∀ (n : ℕ),
+                Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys (C n).K (C n).K (C n).W) (x n)) →
+              (∀ (n : ℕ) (i : Hubbard.GraphPair.Site (G n)),
+                  Hubbard.GraphPair.Reflect.Extended.Triplet.LocalTripletUnit i r (O n i)) →
+                Filter.Tendsto (fun n => Hubbard.GraphPair.Reflect.Extended.occupation (O n) (x n) / ↑(G n).n)
+                  Filter.atTop (nhds 0)
+'Hubbard.GraphPair.Reflect.Extended.Triplet.local_triplet_unit_gram_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Hubbard.GraphPair.Reflect.Extended.Triplet.bundle_dressed_synth : ∀ {Δ r : ℕ}
+  {D : Hubbard.GraphPair.Reflect.Extended.Triplet.Bundle Δ} {k : ℤ} {A : D.Ops},
+  (∀ (i : D.I), Hubbard.GraphPair.Reflect.Extended.LocalUnit (D.center i) r (A i)) →
+    (∀ (i : D.I), Hubbard.GraphPair.Reflect.Extended.Triplet.Grade (2 * k) (A i)) →
+      (∀ (i : D.I), Hubbard.GraphPair.Reflect.Extended.Triplet.Scalar (A i)) → D.Synth r k A
+'Hubbard.GraphPair.Reflect.Extended.Triplet.bundle_dressed_synth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_synth : ∀ (Δ r : ℕ) (k : ℤ),
+  (Hubbard.GraphPair.Reflect.Extended.Triplet.context
+        (Hubbard.GraphPair.Reflect.Extended.Triplet.dressed Δ r k).tag).Synth
+    r k (Hubbard.GraphPair.Reflect.Extended.Triplet.dressed Δ r k).X
+'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_synth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_quiet : ∀ (Δ r R : ℕ) {k : ℤ},
+  k ≠ 0 →
+    ∀ {l u b w : ℝ}, 0 < l → 0 < b → (Hubbard.GraphPair.Reflect.Extended.Triplet.dressed Δ r k).QuietMeans R l u b w
+'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_strong : ∀ (Δ r R : ℕ) {k : ℤ},
+  k ≠ 0 →
+    ∀ {l u b w : ℝ},
+      0 < l →
+        0 < b →
+          ∀ {σ : ℝ},
+            0 < σ →
+              ∃ N ε,
+                0 < ε ∧
+                  ∀ {G : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings G l u b w R)
+                    (x z : Hubbard.GraphPair.State G) (i : Hubbard.GraphPair.Site G)
+                    (F : Hubbard.GraphPair.Site G → Hubbard.GraphPair.Op G) {m : ℕ},
+                    (∀ (j : Hubbard.GraphPair.Site G),
+                        (Hubbard.GraphPair.Reflect.Extended.Triplet.dressed Δ r k).allows G j (F j)) →
+                      N ≤ m →
+                        m ≤ G.n →
+                          G.Bipartite →
+                            Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                              Hubbard.GraphPair.overlap z z = 1 →
+                                Hubbard.GraphPair.Reflect.deltaE C.K C.W x z ≤ ε →
+                                  Hubbard.GraphPair.dotR ((Hubbard.GraphPair.Reflect.lineOp F m i) z)
+                                      ((Hubbard.GraphPair.Reflect.lineOp F m i) z) <
+                                    σ
+'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_gram_small : ∀ (Δ r R : ℕ) {k : ℤ},
+  k ≠ 0 →
+    ∀ {l u b w : ℝ},
+      0 < l →
+        0 < b →
+          ∀ {ρ : ℝ},
+            0 < ρ →
+              ∃ N,
+                ∀ {G : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings G l u b w R)
+                  (x : Hubbard.GraphPair.State G) (F : Hubbard.GraphPair.Site G → Hubbard.GraphPair.Op G),
+                  N ≤ G.n →
+                    G.Bipartite →
+                      Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                        (∀ (j : Hubbard.GraphPair.Site G),
+                            (Hubbard.GraphPair.Reflect.Extended.Triplet.dressed Δ r k).allows G j (F j)) →
+                          0 ≤ Hubbard.GraphPair.Reflect.Extended.occupation F x ∧
+                            Hubbard.GraphPair.Reflect.Extended.occupation F x / ↑G.n < ρ
+'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_gram_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_sup_limit : ∀ {Δ R : ℕ} {l u b w : ℝ} (r : ℕ) (k : ℤ),
+  k ≠ 0 →
+    0 < l →
+      0 < b →
+        ∀ (G : ℕ → Hubbard.GraphPair.Graph Δ) (C : (n : ℕ) → Hubbard.GraphPair.Reflect.Couplings (G n) l u b w R),
+          (∀ (n : ℕ), (G n).Bipartite) →
+            Filter.Tendsto (fun n => (G n).n) Filter.atTop Filter.atTop →
+              Filter.Tendsto
+                (fun n =>
+                  sSup
+                      {y |
+                        ∃ x O,
+                          Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys (C n).K (C n).K (C n).W)
+                              x ∧
+                            (∀ (i : Hubbard.GraphPair.Site (G n)),
+                                Hubbard.GraphPair.Reflect.Extended.LocalUnit i r (O i) ∧
+                                  Hubbard.GraphPair.Reflect.Extended.Triplet.Grade (2 * k) (O i) ∧
+                                    Hubbard.GraphPair.Reflect.Extended.Triplet.Scalar (O i)) ∧
+                              y = Hubbard.GraphPair.Reflect.Extended.occupation O x} /
+                    ↑(G n).n)
+                Filter.atTop (nhds 0)
+'Hubbard.GraphPair.Reflect.Extended.Triplet.dressed_sup_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_via_charge_four : ∀ (Δ R r : ℕ) {l u b w ρ : ℝ},
+  0 < l →
+    0 < b →
+      0 < ρ →
+        ∃ N,
+          ∀ {G : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings G l u b w R)
+            (x : Hubbard.GraphPair.State G),
+            N ≤ G.n →
+              G.Bipartite →
+                Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                  0 ≤ Hubbard.GraphPair.Reflect.Extended.Triplet.tripletLambda r x ∧
+                    Hubbard.GraphPair.Reflect.Extended.Triplet.tripletLambda r x < ρ * ↑G.n
+'Hubbard.GraphPair.Reflect.Extended.Triplet.triplet_via_charge_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Hubbard.Ward.Locality.LocalGaugeFamily.kernels_contacts : ∀ {V E ι : Type} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : Fintype E] [inst_3 : DecidableEq E] [inst_4 : Fintype ι] [inst_5 : DecidableEq ι]
+  {G : Hubbard.Ward.Locality.MetricGraph V} {LA : Hubbard.Ward.Locality.LocalAlgebra V ι} {p : ℕ}
+  (F : Hubbard.Ward.Locality.LocalGaugeFamily G LA E p) {R K d deg : ℕ} {J₀ C_vol L_loc : ℝ},
+  F.UniformBound R K d deg J₀ C_vol L_loc →
+    ∀ {v₁ v₂ v₃ v₄ : Fin p → ℝ},
+      Hubbard.Ward.Locality.LocalGaugeFamily.UnitAxis v₁ →
+        Hubbard.Ward.Locality.LocalGaugeFamily.UnitAxis v₂ →
+          Hubbard.Ward.Locality.LocalGaugeFamily.UnitAxis v₃ →
+            Hubbard.Ward.Locality.LocalGaugeFamily.UnitAxis v₄ →
+              (F.kernels v₁ v₂ v₃ v₄).Contacts (F.contactWeight R K d p J₀ C_vol L_loc)
+'Hubbard.Ward.Locality.LocalGaugeFamily.kernels_contacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Locality.LocalGaugeFamily.kernels_schur : ∀ {V E ι : Type} [inst : Fintype V] [inst_1 : DecidableEq V]
+  [inst_2 : Fintype E] [inst_3 : DecidableEq E] [inst_4 : Fintype ι] [inst_5 : DecidableEq ι]
+  {G : Hubbard.Ward.Locality.MetricGraph V} {LA : Hubbard.Ward.Locality.LocalAlgebra V ι} {p : ℕ}
+  (F : Hubbard.Ward.Locality.LocalGaugeFamily G LA E p) {R K d deg : ℕ} {J₀ C_vol L_loc : ℝ},
+  F.UniformBound R K d deg J₀ C_vol L_loc →
+    Hubbard.Ward.Schur (F.contactWeight R K d p J₀ C_vol L_loc)
+      (Hubbard.Ward.Locality.LocalGaugeFamily.contactSchurBound R K d deg p J₀ C_vol L_loc)
+'Hubbard.Ward.Locality.LocalGaugeFamily.kernels_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Locality.torus_locality : ∀ {L R K p : ℕ} [inst : NeZero L] {ι : Type} [inst_1 : Fintype ι]
+  [inst_2 : DecidableEq ι] {LA : Hubbard.Ward.Locality.LocalAlgebra (Hubbard.Ward.Torus.Cell L) ι}
+  (F : Hubbard.Ward.Locality.LocalGaugeFamily (Hubbard.Ward.Locality.torusGraph L) LA (Hubbard.Ward.Torus.Bond L) p)
+  {J₀ L_loc : ℝ},
+  0 < L_loc →
+    1 ≤ R →
+      2 ≤ K →
+        Hubbard.Ward.Locality.LocalHam.UniformBound (Hubbard.Ward.Locality.torusGraph L) F.base R K J₀ →
+          (∀ (e : Hubbard.Ward.Torus.Bond L),
+              F.edgeSupp e = {(Hubbard.Ward.Torus.G L).tail e, (Hubbard.Ward.Torus.G L).head e}) →
+            (∀ (e : Hubbard.Ward.Torus.Bond L), F.anchor e = e.1) →
+              (∀ (e : Hubbard.Ward.Torus.Bond L) (z : Fin p → ℂ) (r : ℝ),
+                  0 ≤ r → r ≤ 1 → (∀ (j : Fin p), ‖z j‖ ≤ r) → ‖F.Δ e z‖ ≤ L_loc * r) →
+                ∀ {v₁ v₂ : Fin p → ℝ},
+                  Hubbard.Ward.Locality.LocalGaugeFamily.UnitAxis v₁ →
+                    Hubbard.Ward.Locality.LocalGaugeFamily.UnitAxis v₂ →
+                      have w := F.contactWeight R K 2 p J₀ 4 L_loc;
+                      have M := Hubbard.Ward.Locality.LocalGaugeFamily.contactSchurBound R K 2 2 p J₀ 4 L_loc;
+                      (F.kernels v₁ v₂ v₁ v₂).Contacts w ∧
+                        (F.kernels v₁ v₂ v₁ v₂).Conjugate ∧
+                          Hubbard.Ward.Schur w M ∧
+                            ∀ (a b c d : Hubbard.Ward.Torus.Bond L → ℝ),
+                              ((F.kernels v₁ v₂ v₁ v₂).eval (fun e => ↑(a e)) (fun e => ↑(b e)) (fun e => ↑(c e))
+                                  fun e => ↑(d e)) =
+                                Hubbard.Ward.TraceJet.taps F.H (Hubbard.Ward.Locality.linField v₁ a)
+                                  (Hubbard.Ward.Locality.linField v₂ b) (Hubbard.Ward.Locality.linField v₁ c)
+                                  (Hubbard.Ward.Locality.linField v₂ d) 0
+'Hubbard.Ward.Locality.torus_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.SpinResponse.actualGaugeModel : {Δ : ℕ} →
+  {Gph : Hubbard.GraphPair.Graph Δ} →
+    {V E : Type} →
+      [inst : Fintype E] →
+        [inst_1 : DecidableEq E] →
+          (G : Hubbard.Ward.Links V E) →
+            V ≃ Hubbard.GraphPair.Site Gph →
+              (κ : E → ℂ) →
+                (W : Matrix (Hubbard.GraphPair.Site Gph) (Hubbard.GraphPair.Site Gph) ℝ) →
+                  W.IsHermitian →
+                    (P : Finset (Hubbard.GraphPair.Mode Gph) → Prop) →
+                      [inst_2 : DecidablePred P] →
+                        [Nonempty (Hubbard.Ward.SpinResponse.SecConfig Gph P)] →
+                          Hubbard.Ward.SpinResponse.SpinSector Gph P →
+                            (b : ℝ) → 0 ≤ b → (∀ (e : E), ‖κ e‖ ≤ b) → {β : ℝ} → 0 ≤ β → Hubbard.Ward.GaugeModel G
+'Hubbard.Ward.SpinResponse.actualGaugeModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Locality.PhysicalGauge.physicalFamily : {N L : ℕ} →
+  {Gph : Hubbard.GraphPair.Graph N} →
+    [inst : NeZero L] →
+      {b : ℝ} →
+        (H : Hubbard.Ward.SpinResponse.TorusHubbard N Gph L b) →
+          (P : Finset (Hubbard.GraphPair.Mode Gph) → Prop) →
+            [inst_1 : DecidablePred P] →
+              (hP : Hubbard.Ward.SpinResponse.SpinSector Gph P) →
+                ℝ →
+                  Hubbard.Ward.Locality.LocalGaugeFamily (Hubbard.Ward.Locality.torusGraph L)
+                    (Hubbard.Ward.Locality.PhysicalGauge.physLA H P hP) (Hubbard.Ward.Torus.Bond L) 3
+'Hubbard.Ward.Locality.PhysicalGauge.physicalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Locality.PhysicalGauge.physicalFamily_eq : ∀ {N L : ℕ} {Gph : Hubbard.GraphPair.Graph N} [inst : NeZero L]
+  {b : ℝ} (H : Hubbard.Ward.SpinResponse.TorusHubbard N Gph L b) (P : Finset (Hubbard.GraphPair.Mode Gph) → Prop)
+  [inst_1 : DecidablePred P] (hP : Hubbard.Ward.SpinResponse.SpinSector Gph P) (β : ℝ)
+  (θ : Hubbard.Ward.Lie (Hubbard.Ward.Torus.Bond L)),
+  (Hubbard.Ward.Locality.PhysicalGauge.physicalFamily H P hP β).H θ =
+    Hubbard.Ward.SpinResponse.su2K (Hubbard.Ward.Torus.G L) H.σ H.κ H.W P β (Hubbard.Ward.linkExp θ)
+'Hubbard.Ward.Locality.PhysicalGauge.physicalFamily_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Locality.PhysicalGauge.physicalFamily_uniformBound : ∀ {N L : ℕ} {Gph : Hubbard.GraphPair.Graph N}
+  [inst : NeZero L] {b : ℝ} (H : Hubbard.Ward.SpinResponse.TorusHubbard N Gph L b)
+  (P : Finset (Hubbard.GraphPair.Mode Gph) → Prop) [inst_1 : DecidablePred P]
+  (hP : Hubbard.Ward.SpinResponse.SpinSector Gph P) (β : ℝ) {R : ℕ},
+  1 ≤ R →
+    0 ≤ β →
+      ∀ {w : ℝ},
+        0 ≤ w →
+          (∀ (x y : Hubbard.Ward.Torus.Cell L),
+              H.W (H.σ x) (H.σ y) ≠ 0 → (Hubbard.Ward.Locality.torusGraph L).dist x y ≤ R) →
+            (∀ (x : Hubbard.Ward.Torus.Cell L), ∑ y, |H.W (H.σ x) (H.σ y)| ≤ w) →
+              ∀ {C : ℝ},
+                0 < C →
+                  (∀ (z : Fin 3 → ℂ) (r : ℝ),
+                      0 ≤ r →
+                        r ≤ 1 →
+                          (∀ (j : Fin 3), ‖z j‖ ≤ r) →
+                            ‖Hubbard.Ward.Locality.PhysicalGauge.matPlus z‖ ≤ C * r ∧
+                              ‖Hubbard.Ward.Locality.PhysicalGauge.matMinus z‖ ≤ C * r) →
+                    (Hubbard.Ward.Locality.PhysicalGauge.physicalFamily H P hP β).UniformBound R 2 2 2
+                      (64 * β * b + 2 * β * w) 4 (8 * β * b * C + 1)
+'Hubbard.Ward.Locality.PhysicalGauge.physicalFamily_uniformBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Hubbard.Ward.Locality.PhysicalGauge.onsite_range_row : ∀ {N L : ℕ} {Gph : Hubbard.GraphPair.Graph N} [inst : NeZero L]
+  {b : ℝ} (H : Hubbard.Ward.SpinResponse.TorusHubbard N Gph L b) (U : ℝ),
+  0 ≤ U →
+    (∀ (i j : Hubbard.GraphPair.Site Gph), H.W i j = if i = j then U else 0) →
+      (∀ (x y : Hubbard.Ward.Torus.Cell L),
+          H.W (H.σ x) (H.σ y) ≠ 0 → (Hubbard.Ward.Locality.torusGraph L).dist x y ≤ 1) ∧
+        ∀ (x : Hubbard.Ward.Torus.Cell L), ∑ y, |H.W (H.σ x) (H.σ y)| ≤ U
+'Hubbard.Ward.Locality.PhysicalGauge.onsite_range_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.SpinResponse.TorusHubbard.actualChargeContract : {Δ L : ℕ} →
+  {G : Hubbard.GraphPair.Graph Δ} →
+    [inst : NeZero L] →
+      {b : ℝ} →
+        (H : Hubbard.Ward.SpinResponse.TorusHubbard Δ G L b) →
+          G.Bipartite →
+            (half : Bool) →
+              {β : ℝ} →
+                (hβ : 0 ≤ β) → (n : ℕ) → Hubbard.Ward.ChargeContract (H.gaugeModel half hβ) β n (H.chargeCurv half β n)
+'Hubbard.Ward.SpinResponse.TorusHubbard.actualChargeContract' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Locality.gaugeModel_locality_of_family : {V E ι : Type} →
+  [inst : Fintype V] →
+    [inst_1 : DecidableEq V] →
+      [inst_2 : Fintype E] →
+        [inst_3 : DecidableEq E] →
+          [inst_4 : Fintype ι] →
+            [inst_5 : DecidableEq ι] →
+              [Nonempty ι] →
+                {G : Hubbard.Ward.Links V E} →
+                  {MG : Hubbard.Ward.Locality.MetricGraph V} →
+                    {LA : Hubbard.Ward.Locality.LocalAlgebra V ι} →
+                      (m : Hubbard.Ward.GaugeModel G) →
+                        (F : Hubbard.Ward.Locality.LocalGaugeFamily MG LA E 3) →
+                          F.H = m.Hlie →
+                            {R K d deg : ℕ} →
+                              {J₀ C_vol L_loc : ℝ} →
+                                F.UniformBound R K d deg J₀ C_vol L_loc → Hubbard.Ward.LocalityContract m
+'Hubbard.Ward.Locality.gaugeModel_locality_of_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.SpinResponse.TorusHubbard.actualLocality : {Δ L : ℕ} →
+  {G : Hubbard.GraphPair.Graph Δ} →
+    [inst : NeZero L] →
+      {b : ℝ} →
+        (H : Hubbard.Ward.SpinResponse.TorusHubbard Δ G L b) →
+          (half : Bool) →
+            {β : ℝ} →
+              (hβ : 0 ≤ β) →
+                {R : ℕ} →
+                  1 ≤ R →
+                    {w : ℝ} →
+                      0 ≤ w →
+                        (∀ (x y : Hubbard.Ward.Torus.Cell L),
+                            H.W (H.σ x) (H.σ y) ≠ 0 → (Hubbard.Ward.Locality.torusGraph L).dist x y ≤ R) →
+                          (∀ (x : Hubbard.Ward.Torus.Cell L), ∑ y, |H.W (H.σ x) (H.σ y)| ≤ w) →
+                            {C : ℝ} →
+                              0 < C →
+                                (∀ (z : Fin 3 → ℂ) (r : ℝ),
+                                    0 ≤ r →
+                                      r ≤ 1 →
+                                        (∀ (j : Fin 3), ‖z j‖ ≤ r) →
+                                          ‖Hubbard.Ward.Locality.PhysicalGauge.matPlus z‖ ≤ C * r ∧
+                                            ‖Hubbard.Ward.Locality.PhysicalGauge.matMinus z‖ ≤ C * r) →
+                                  Hubbard.Ward.LocalityContract (H.gaugeModel half hβ)
+'Hubbard.Ward.SpinResponse.TorusHubbard.actualLocality' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.SpinResponse.charge_iterated_physical : ∀ {α κ : Type} {l : Filter α} [l.NeBot] {m_f : Filter κ}
+  [m_f.NeBot] {β b w : ℝ},
+  0 < β →
+    0 ≤ b →
+      0 ≤ w →
+        ∀ {R : ℕ},
+          1 ≤ R →
+            ∀ {Δ : ℕ} {size mode : α → κ → ℕ} [inst : ∀ (i : α) (k : κ), NeZero (size i k)]
+              (Gph : α → κ → Hubbard.GraphPair.Graph Δ)
+              (H : (i : α) → (k : κ) → Hubbard.Ward.SpinResponse.TorusHubbard Δ (Gph i k) (size i k) b),
+              (∀ (i : α) (k : κ), (Gph i k).Bipartite) →
+                ∀ (half : Bool),
+                  (∀ (i : α) (k : κ) (x y : Hubbard.Ward.Torus.Cell (size i k)),
+                      (H i k).W ((H i k).σ x) ((H i k).σ y) ≠ 0 →
+                        (Hubbard.Ward.Locality.torusGraph (size i k)).dist x y ≤ R) →
+                    (∀ (i : α) (k : κ) (x : Hubbard.Ward.Torus.Cell (size i k)),
+                        ∑ y, |(H i k).W ((H i k).σ x) ((H i k).σ y)| ≤ w) →
+                      ∀ {q : α → ℝ},
+                        Filter.Tendsto q l (nhds 0) →
+                          (∀ᶠ (i : α) in l, 0 ≤ q i) →
+                            (∀ᶠ (i : α) in l, Filter.Tendsto (size i) m_f Filter.atTop) →
+                              (∀ᶠ (i : α) in l, Filter.Tendsto (fun k => ↑(mode i k) / ↑(size i k)) m_f (nhds (q i))) →
+                                Filter.limsup
+                                    (fun i => Filter.limsup (fun k => ↑((H i k).chargeCurv half β (mode i k))) m_f) l ≤
+                                  0
+'Hubbard.Ward.SpinResponse.charge_iterated_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Weak.weakTaylorFamily_realJet : ∀ {L : ℕ} [inst : NeZero L] (β t t' U_int μ γ : ℝ)
+  (z : Hubbard.Ward.Torus.Cell L),
+  Hubbard.Ward.TraceJet.JetEq 4
+    (fun u => (Hubbard.Ward.Weak.weakTaylorFamily β t t' U_int μ γ).Δ z (Hubbard.Ward.Locality.ofRealVec u))
+    (Hubbard.Ward.Weak.realGroupedDelta β t t' U_int μ γ z) 0
+'Hubbard.Ward.Weak.weakTaylorFamily_realJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Weak.weakTaylorFamily_globalJet : ∀ {L : ℕ} [inst : NeZero L] (β t t' U_int μ γ : ℝ),
+  Hubbard.Ward.TraceJet.JetEq 4
+    ((Hubbard.Ward.Weak.weakTaylorFamily β t t' U_int μ γ).H ∘ ⇑↑Hubbard.Ward.Weak.groupParamLinear)
+    (Hubbard.Ward.Weak.K_diag β t t' U_int μ γ) 0
+'Hubbard.Ward.Weak.weakTaylorFamily_globalJet' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Weak.weakKernels_eq_taylor : ∀ {L : ℕ} [inst : NeZero L] (β t t' U_int μ γ : ℝ),
+  Hubbard.Ward.Weak.weakKernels L β t t' U_int μ γ =
+    Hubbard.Ward.TraceJet.kernelsOf (Hubbard.Ward.Weak.weakTaylorFamily β t t' U_int μ γ).H
+      (fun a => Hubbard.Ward.Locality.edgeDir a.1 (Hubbard.Ward.Weak.groupedBasis false a))
+      (fun a => Hubbard.Ward.Locality.edgeDir a.1 (Hubbard.Ward.Weak.groupedBasis true a))
+      (fun a => Hubbard.Ward.Locality.edgeDir a.1 (Hubbard.Ward.Weak.groupedBasis false a))
+      (fun a => Hubbard.Ward.Locality.edgeDir a.1 (Hubbard.Ward.Weak.groupedBasis true a)) 0
+'Hubbard.Ward.Weak.weakKernels_eq_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Weak.weakTaylorFamily_uniform : ∀ {L : ℕ} [inst : NeZero L] {β βmax t t' U_int μ γ J : ℝ},
+  0 ≤ β →
+    β ≤ βmax →
+      0 ≤ γ →
+        γ ≤ 1 →
+          |t| ≤ J →
+            |t'| ≤ J * γ ^ 4 →
+              |μ| ≤ J * γ ^ 4 →
+                (Hubbard.Ward.Weak.weakTaylorFamily β t t' U_int μ γ).UniformBound 4 5 2 1
+                  (Hubbard.Ward.Weak.weakTaylorJ0 βmax J U_int) 4 (Hubbard.Ward.Weak.weakTaylorL βmax J)
+'Hubbard.Ward.Weak.weakTaylorFamily_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Weak.weakTaylor_contacts_schur : ∀ {L : ℕ} [inst : NeZero L] {β βmax t t' U_int μ γ J : ℝ},
+  0 ≤ β →
+    β ≤ βmax →
+      0 ≤ γ →
+        γ ≤ 1 →
+          |t| ≤ J →
+            |t'| ≤ J * γ ^ 4 →
+              |μ| ≤ J * γ ^ 4 →
+                Hubbard.Ward.Schur (Hubbard.Ward.Weak.weakTaylorWeight L βmax J U_int)
+                    (Hubbard.Ward.Weak.weakTaylorSchurConst βmax J U_int) ∧
+                  (Hubbard.Ward.Weak.weakKernels L β t t' U_int μ γ).Contacts
+                    (Hubbard.Ward.Weak.weakTaylorWeight L βmax J U_int)
+'Hubbard.Ward.Weak.weakTaylor_contacts_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Weak.actualWeakCurv_phys : ∀ {L : ℕ} [inst : NeZero L],
+  Even L →
+    2 ≤ L →
+      ∀ {β : ℝ},
+        0 < β →
+          ∀ (t t' U_int μ : ℝ) (n : ℕ),
+            Hubbard.Ward.Curvature
+              (Hubbard.Ward.free β (Hubbard.Ward.Weak.Z_phys β t t' U_int μ (Hubbard.Ward.Weak.peierls L n)))
+              (Hubbard.Ward.Weak.actualWeakCurv β t t' U_int μ n)
+'Hubbard.Ward.Weak.actualWeakCurv_phys' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Weak.actual_weak_microscopic_finite_charge : ∀ {L : ℕ} [inst : NeZero L],
+  Even L →
+    2 ≤ L →
+      ∀ {β βmax t t' U_int μ γ J : ℝ} (n : ℕ),
+        0 < β →
+          β ≤ βmax →
+            0 ≤ γ →
+              γ ≤ 1 →
+                Hubbard.Ward.Weak.cut L n γ ≤ 1 →
+                  |t| ≤ J →
+                    |t'| ≤ J * γ ^ 4 →
+                      |μ| ≤ J * γ ^ 4 →
+                        Hubbard.Ward.Weak.actualWeakCurv β t t' U_int μ n ≤
+                          Hubbard.Ward.Weak.weakChargeConst (Hubbard.Ward.Weak.weakTaylorSchurConst βmax J U_int) β J /
+                            (1 + Real.log (1 / Hubbard.Ward.Weak.cut L n γ))
+'Hubbard.Ward.Weak.actual_weak_microscopic_finite_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Weak.actual_weak_microscopic_charge_eps : ∀ {L : ℕ} [inst : NeZero L],
+  Even L →
+    2 ≤ L →
+      ∀ {β βmax t t' U_int μ ε J : ℝ} (n : ℕ),
+        0 < β →
+          β ≤ βmax →
+            0 ≤ ε →
+              ε ≤ 1 →
+                Hubbard.Ward.Weak.cut L n (ε ^ (1 / 4)) ≤ 1 →
+                  |t| ≤ J →
+                    |t'| ≤ J * ε →
+                      |μ| ≤ J * ε →
+                        Hubbard.Ward.Weak.actualWeakCurv β t t' U_int μ n ≤
+                          Hubbard.Ward.Weak.weakChargeConst (Hubbard.Ward.Weak.weakTaylorSchurConst βmax J U_int) β J /
+                            (1 + Real.log (1 / Hubbard.Ward.Weak.cut L n (ε ^ (1 / 4))))
+'Hubbard.Ward.Weak.actual_weak_microscopic_charge_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Density.uniformMicroscopicContacts_of_hopping : ∀ {t U J : ℝ},
+  0 < J → |t| ≤ J → Hubbard.Density.UniformMicroscopicContacts t U J
+'Hubbard.Density.uniformMicroscopicContacts_of_hopping' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Density.physicalMicroscopicWardBound : {t U J : ℝ} →
+  0 < J → |t| ≤ J → Hubbard.Density.MicroscopicWardBound t U J
+'Hubbard.Density.physicalMicroscopicWardBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Density.actual_uniform_logBound : ∀ {t U J : ℝ},
+  0 < J →
+    |t| ≤ J →
+      ∀ {T₀ Tmax : ℝ},
+        0 < T₀ →
+          T₀ ≤ Tmax →
+            ∃ K ≥ 0,
+              ∀ (k n : ℕ),
+                ∀ T ∈ Set.Icc T₀ Tmax,
+                  ∀ (μ t' : ℝ),
+                    |μ| ≤ J →
+                      |t'| ≤ J →
+                        Hubbard.Ward.LogBound K
+                          (Hubbard.Ward.Weak.cut (Hubbard.Density.evenSize k) n (Hubbard.Density.gammaBreak J μ t'))
+                          (2 * Hubbard.Density.microscopicCurvature t U (Hubbard.Density.evenSize k) n T μ t')
+'Hubbard.Density.actual_uniform_logBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Density.actual_curvature_phys : ∀ {t U J : ℝ} (hJ : 0 < J) (ht : |t| ≤ J) (k n : ℕ) {T : ℝ},
+  0 < T →
+    ∀ (μ t' : ℝ),
+      Hubbard.Ward.Curvature
+        (Hubbard.Ward.free (1 / T)
+          (Hubbard.Ward.Weak.Z_phys (1 / T) t t' U μ (Hubbard.Ward.Weak.peierls (Hubbard.Density.evenSize k) n)))
+        ((Hubbard.Density.physicalMicroscopicWardBound hJ ht).curvature (Hubbard.Density.evenSize k) n T μ t')
+'Hubbard.Density.actual_curvature_phys' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Density.actual_open_neighborhood_excludes_bkt : ∀ {t U J m Dmax T₀ : ℝ} (hJ : 0 < J) (ht : |t| ≤ J),
+  0 < m →
+    0 < Dmax →
+      0 < T₀ →
+        ∃ ε₀ > 0,
+          ε₀ ≤ 1 ∧
+            ∀ T ≥ T₀,
+              ∀ (μ t' : ℝ),
+                max |μ| |t'| / J ≤ ε₀ →
+                  ¬Hubbard.Density.ConventionalBKT m Dmax T
+                      (Hubbard.Density.stiffnessGC (Hubbard.Density.physicalMicroscopicWardBound hJ ht) T μ t')
+'Hubbard.Density.actual_open_neighborhood_excludes_bkt' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Density.densityOdd_energy_bound : ∀ {L : ℕ} [inst : NeZero L] (t U μ : ℝ) (d : Bool)
+  (a : Hubbard.Density.Mode L),
+  ‖(Hubbard.Density.hubbardH0 L t U - μ • Hubbard.Density.totalCharge L) * Hubbard.Density.densityOdd d a -
+        Hubbard.Density.densityOdd d a * (Hubbard.Density.hubbardH0 L t U - μ • Hubbard.Density.totalCharge L)‖ ≤
+    32 * |t| + 9 * |U| + 6 * |μ|
+'Hubbard.Density.densityOdd_energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Ward.Compressibility.Physical.hubbard_endpoint_bound : ∀ {L : ℕ} [inst : NeZero L] (t U T μ T₀ μ₀ : ℝ),
+  0 < T₀ →
+    T₀ ≤ T →
+      |μ| ≤ μ₀ →
+        ∀ (d₀ d s e : Bool) (i j : Hubbard.Density.Mode L),
+          ‖Hubbard.Ward.Compressibility.anti
+                (Hubbard.Ward.Compressibility.endpoint (Hubbard.Ward.Compressibility.Physical.hubbardK t U T μ)
+                  (Hubbard.Ward.Compressibility.Physical.spectralOdd t U T μ d₀) d s i)
+                (Hubbard.Ward.Compressibility.member (Hubbard.Ward.Compressibility.Physical.hubbardK t U T μ)
+                  (Hubbard.Ward.Compressibility.Physical.spectralOdd t U T μ d₀) e j)‖ ≤
+            2 * Real.exp (-↑((Hubbard.Ward.Locality.torusGraph L).dist i.1 j.1)) *
+              Hubbard.Ward.Compressibility.kernelMoment
+                  (Hubbard.Ward.Compressibility.Physical.endpointVelocity t U μ₀ T₀) ^
+                2
+'Hubbard.Ward.Compressibility.Physical.hubbard_endpoint_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Hubbard.Ward.Compressibility.Physical.actual_uniformPhysicalFilteredBounds : ∀ (t U : ℝ),
+  Hubbard.Ward.Compressibility.Physical.UniformPhysicalFilteredBounds t U
+'Hubbard.Ward.Compressibility.Physical.actual_uniformPhysicalFilteredBounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Hubbard.Ward.Compressibility.Physical.actual_uniformChargeVariance : ∀ (t U : ℝ),
+  Hubbard.Density.UniformChargeVariance t U
+'Hubbard.Ward.Compressibility.Physical.actual_uniformChargeVariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Hubbard.Ward.Compressibility.Physical.actual_uniformQuadraticConvexity : ∀ (t U : ℝ),
+  Hubbard.Density.UniformQuadraticConvexity t U
+'Hubbard.Ward.Compressibility.Physical.actual_uniformQuadraticConvexity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Hubbard.Density.actual_mean_density_stiffness_lt : ∀ {t U J : ℝ} (hJ : 0 < J) (htJ : |t| ≤ J) {T₀ Tmax B : ℝ},
+  0 < T₀ →
+    T₀ ≤ Tmax →
+      0 < B →
+        ∃ δ₀ > 0,
+          ∃ t'₀ > 0,
+            δ₀ ≤ 1 ∧
+              ∃ B' < B,
+                ∀ T ∈ Set.Icc T₀ Tmax,
+                  ∀ (δ t' : ℝ),
+                    |δ| < δ₀ →
+                      |t'| ≤ t'₀ →
+                        Hubbard.Density.stiffnessDensity (Hubbard.Density.physicalMicroscopicWardBound hJ htJ) T δ t' ≤
+                          ↑B'
+'Hubbard.Density.actual_mean_density_stiffness_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Density.actual_mean_density_tBKT_tendsto_zero : ∀ {t U J m Dmax : ℝ},
+  0 < t →
+    ∀ (hJ : 0 < J) (htJ : |t| ≤ J),
+      0 < m →
+        0 < Dmax →
+          Filter.Tendsto
+            (fun p => Hubbard.Density.hubbardTBKT (Hubbard.Density.physicalMicroscopicWardBound hJ htJ) m Dmax p.1 p.2)
+            (nhds (0, 0)) (nhds 0)
+'Hubbard.Density.actual_mean_density_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Density.actual_charge2e_tBKT_tendsto_zero : ∀ {t U J Dmax : ℝ},
+  0 < t →
+    ∀ (hJ : 0 < J) (htJ : |t| ≤ J),
+      0 < Dmax →
+        Filter.Tendsto
+          (fun p => Hubbard.Density.hubbardTBKT (Hubbard.Density.physicalMicroscopicWardBound hJ htJ) 2 Dmax p.1 p.2)
+          (nhds (0, 0)) (nhds 0)
+'Hubbard.Density.actual_charge2e_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Hubbard.Density.actual_charge4e_tBKT_tendsto_zero : ∀ {t U J Dmax : ℝ},
+  0 < t →
+    ∀ (hJ : 0 < J) (htJ : |t| ≤ J),
+      0 < Dmax →
+        Filter.Tendsto
+          (fun p => Hubbard.Density.hubbardTBKT (Hubbard.Density.physicalMicroscopicWardBound hJ htJ) 4 Dmax p.1 p.2)
+          (nhds (0, 0)) (nhds 0)
+'Hubbard.Density.actual_charge4e_tBKT_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_triplet_gram_bound : ∀ (Δ R : ℕ) {l u b w ρ : ℝ},
+  0 < l →
+    0 < b →
+      0 < ρ →
+        ∃ V,
+          ∀ {G : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings G l u b w R)
+            (x : Hubbard.GraphPair.State G),
+            V ≤ G.n →
+              G.Bipartite →
+                Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                  0 ≤ Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted x ∧
+                    Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted x < ρ * ↑G.n
+'Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_triplet_gram_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_triplet_form_bound : ∀ (Δ R : ℕ) {l u b w ρ : ℝ},
+  0 < l →
+    0 < b →
+      0 < ρ →
+        ∃ N,
+          ∀ {G : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings G l u b w R)
+            (x : Hubbard.GraphPair.State G),
+            N ≤ G.n →
+              G.Bipartite →
+                Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                  ∀ (a : Hubbard.GraphPair.Reflect.Extended.Triplet.AllMode G → ℂ),
+                    have y := ∑ p, a p • (Hubbard.GraphPair.Reflect.Extended.Triplet.allBonds G p) x;
+                    Hubbard.GraphPair.dotR y y ≤ ρ * ↑G.n * ∑ p, ‖a p‖ ^ 2
+'Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_triplet_form_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_triplet_gram_limit : ∀ {Δ R : ℕ} {l u b w : ℝ},
+  0 < l →
+    0 < b →
+      ∀ (G : ℕ → Hubbard.GraphPair.Graph Δ) (C : (n : ℕ) → Hubbard.GraphPair.Reflect.Couplings (G n) l u b w R),
+        (∀ (n : ℕ), (G n).Bipartite) →
+          Filter.Tendsto (fun n => (G n).n) Filter.atTop Filter.atTop →
+            Filter.Tendsto
+              (fun n =>
+                sSup
+                    {y |
+                      ∃ x,
+                        Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys (C n).K (C n).K (C n).W) x ∧
+                          y = Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted x} /
+                  ↑(G n).n)
+              Filter.atTop (nhds 0)
+'Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_triplet_gram_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Hubbard.GraphPair.Reflect.Extended.Triplet.full_pair_le_channels : ∀ {Δ : ℕ} {G : Hubbard.GraphPair.Graph Δ}
+  (x : Hubbard.GraphPair.State G),
+  Hubbard.GraphPair.largestFullEigenvalue x ≤
+    2 * Hubbard.GraphPair.Singlet.lambda x + Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted x
+'Hubbard.GraphPair.Reflect.Extended.Triplet.full_pair_le_channels' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_full_gram_bound : ∀ (Δ R : ℕ) {l u b w ρ : ℝ},
+  0 < l →
+    0 < b →
+      0 < ρ →
+        ∃ V,
+          ∀ {G : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings G l u b w R)
+            (x : Hubbard.GraphPair.State G),
+            V ≤ G.n →
+              G.Bipartite →
+                Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                  0 ≤ Hubbard.GraphPair.largestFullEigenvalue x ∧ Hubbard.GraphPair.largestFullEigenvalue x < ρ * ↑G.n
+'Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_full_gram_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_full_form_bound : ∀ (Δ R : ℕ) {l u b w ρ : ℝ},
+  0 < l →
+    0 < b →
+      0 < ρ →
+        ∃ V,
+          ∀ {G : Hubbard.GraphPair.Graph Δ} (C : Hubbard.GraphPair.Reflect.Couplings G l u b w R)
+            (x : Hubbard.GraphPair.State G),
+            V ≤ G.n →
+              G.Bipartite →
+                Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys C.K C.K C.W) x →
+                  ∀ (a : Hubbard.GraphPair.PairIndex G → ℂ),
+                    Hubbard.GraphPair.dotR (Hubbard.GraphPair.combination x a) (Hubbard.GraphPair.combination x a) ≤
+                      ρ * ↑G.n * ∑ p, ‖a p‖ ^ 2
+'Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_full_form_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_full_gram_limit : ∀ {Δ R : ℕ} {l u b w : ℝ},
+  0 < l →
+    0 < b →
+      ∀ (G : ℕ → Hubbard.GraphPair.Graph Δ) (C : (n : ℕ) → Hubbard.GraphPair.Reflect.Couplings (G n) l u b w R),
+        (∀ (n : ℕ), (G n).Bipartite) →
+          Filter.Tendsto (fun n => (G n).n) Filter.atTop Filter.atTop →
+            Filter.Tendsto
+              (fun n =>
+                sSup
+                    {y |
+                      ∃ x,
+                        Hubbard.GraphPair.Reflect.Canonical (Hubbard.GraphPair.Reflect.phys (C n).K (C n).K (C n).W) x ∧
+                          y = Hubbard.GraphPair.largestFullEigenvalue x} /
+                  ↑(G n).n)
+              Filter.atTop (nhds 0)
+'Hubbard.GraphPair.Reflect.Extended.Triplet.unrestricted_full_gram_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
